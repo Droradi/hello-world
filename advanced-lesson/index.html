@@ -52,10 +52,10 @@
   <h2>מה נלמד היום</h2>
   <div class="body">
     <div class="tl compact">
-      <div class="it m2"><span class="t">01</span><span class="n">הרבה MCPים במקביל</span><span class="badge demo">דמו + תרגיל</span></div>
-      <div class="it m1"><span class="t">02</span><span class="n">דיון: האם עוד צריך מסכים וכפתורים?</span><span class="badge">דיון</span></div>
+      <div class="it m2"><span class="t">01</span><span class="n">Multiple MCPs</span><span class="badge demo">דמו</span></div>
+      <div class="it m1"><span class="t">02</span><span class="n">UI is dead</span><span class="badge">דיון</span></div>
       <div class="it m2"><span class="t">03</span><span class="n">סוכני-משנה: עוזרים ש-Claude מפעיל</span><span class="badge demo">דמו + תרגיל</span></div>
-      <div class="it m4"><span class="t">04</span><span class="n">Swarms: כשהסוכנים מדברים ביניהם</span><span class="badge">מושג + תרגיל</span></div>
+      <div class="it m4"><span class="t">04</span><span class="n">Swarms: כשהסוכנים מדברים ביניהם</span><span class="badge">מושג</span></div>
       <div class="it m1"><span class="t">05</span><span class="n">הוקים: כללים ש-Claude לא יכול לעקוף</span><span class="badge work">תרגיל</span></div>
       <div class="it m1"><span class="t">06</span><span class="n">לולאה ומטרה: <span class="en">/loop</span> ו-<span class="en">/goal</span></span><span class="badge work">תרגיל</span></div>
       <div class="it m3"><span class="t">07</span><span class="n">משימות מתוזמנות (Schedule)</span><span class="badge work">תרגיל</span></div>
@@ -68,26 +68,22 @@
 <!-- ===================== 01 MCP ===================== -->
 <section class="slide divider" data-mod="6">
   <div class="num">01</div>
-  <h1>הרבה MCPים במקביל</h1>
-  <p class="lead">איך Claude עובד עם כמה מערכות (יומן, מייל, monday, סלאק) בבקשה אחת.</p>
+  <h1>Multiple MCPs</h1>
   <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>מתחילים ממה שהם כבר מכירים: MCP הוא התקע שמחבר את Claude לשירות.</li><li>החידוש היום: לא שירות אחד, אלא כמה בבת אחת, ו-Claude מחליט בעצמו את הסדר.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="6">
-  <div class="kicker"><span class="mod">תזכורת</span> · MCP</div>
-  <h2>מה זה MCP</h2>
+  <div class="kicker"><span class="mod">Multiple MCPs</span> · מהחיים האמיתיים</div>
+  <h2>Multiple MCPs בעבודה</h2>
   <div class="body">
-    <div class="flow">
-      <div class="step"><div class="ico">🧠</div><b>Claude</b><span>מבין מה ביקשתם ובוחר באיזה כלי להשתמש</span></div>
-      <div class="arrow">←</div>
-      <div class="step"><div class="ico">🔌</div><b>MCP</b><span>חיבור סטנדרטי בין Claude לשירות חיצוני</span></div>
-      <div class="arrow">←</div>
-      <div class="step"><div class="ico">🗂️</div><b>השירותים</b><span>יומן, מייל, monday, סלאק, Drive</span></div>
+    <div class="ex-grid">
+      <div class="ex"><span class="tag">Gmail → monday</span><b>🧾 חשבוניות מהמייל לבורד</b><span>כל חשבונית שמגיעה במייל נרשמת בבורד עם ספק, סכום ותאריך תשלום.</span></div>
+      <div class="ex"><span class="tag">Calendar + Gmail</span><b>📅 תיאום פגישה</b><span>מוצא חלון פנוי לכל המשתתפים, ומנסח הזמנה עם סדר יום מהמיילים האחרונים.</span></div>
+      <div class="ex"><span class="tag">monday → Slack</span><b>📊 עדכון שבועי למנהל</b><span>מסכם מה נסגר ומה תקוע בבורד, ושולח הודעה מסודרת לערוץ הצוות.</span></div>
+      <div class="ex"><span class="tag">Drive + Gmail</span><b>📎 מענה ללקוח עם מסמך</b><span>מוצא ב-Drive את החוזה הנכון ומכין טיוטת תשובה עם קישור אליו.</span></div>
     </div>
-    <div class="chips mt"><b>Google Calendar</b><b>Gmail</b><b>monday</b><b>Slack</b><b>Drive</b><span>ועוד</span></div>
-    <p class="lead mt"><strong>החידוש היום:</strong> כשכמה MCPים מחוברים, Claude לוקח מידע מכלי אחד ומשתמש בו בכלי הבא, הכול בבקשה אחת.</p>
   </div>
-  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>דימוי: מתאם חשמל אוניברסלי. Claude לא צריך ללמוד כל שירות מחדש, הוא מדבר MCP.</li><li>הנקודה החדשה: כשיש כמה תקעים מחוברים, Claude יכול לשלב ביניהם בבקשה אחת. מידע מכלי אחד הופך לקלט לכלי הבא.</li></ul></aside>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>מבקשים מהקהל: איזה שילוב של שני כלים אתם עושים ידנית כל שבוע? מעתיקים מכלי אחד לשני?</li><li>כל העתק-הדבק בין שתי מערכות הוא מועמד טוב לשילוב MCPים.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="6">
@@ -108,40 +104,10 @@
   <aside class="notes"><p class="time">⏱ כ-7 דק׳</p><ul><li>מריצים חי. כל לחיצה חושפת שלב, אבל בדמו עצמו Claude קובע את הסדר לבד.</li><li>מה להראות: (1) Claude בוחר את הכלי הנכון בכל שלב, בלי שאמרנו לו איזה. (2) מידע מכלי אחד הופך לקלט לכלי הבא. (3) לפני פעולה שיוצרת או שולחת משהו, הוא עוצר ומבקש אישור.</li><li>שאלה לקהל: כמה אפליקציות הייתם פותחים כדי לעשות את זה ידנית? כמה זמן?</li><li>[לוודא שכל ארבעת החיבורים מאושרים ופעילים בחשבון ההדגמה, ושיש פגישה אמיתית ביומן]</li><li>גיבוי: אם חיבור נופל, ממשיכים עם השלושה האחרים, ומראים ש-Claude מדווח מה לא הצליח.</li></ul></aside>
 </section>
 
-<section class="slide" data-mod="6">
-  <div class="kicker"><span class="mod">MCP</span> · מהחיים האמיתיים</div>
-  <h2>דוגמאות: שילוב של כמה MCPים בעבודה</h2>
-  <div class="body">
-    <div class="ex-grid">
-      <div class="ex"><span class="tag">Gmail → monday</span><b>🧾 חשבוניות מהמייל לבורד</b><span>כל חשבונית שמגיעה במייל נרשמת בבורד עם ספק, סכום ותאריך תשלום.</span></div>
-      <div class="ex"><span class="tag">Calendar + Gmail</span><b>📅 תיאום פגישה</b><span>מוצא חלון פנוי לכל המשתתפים, ומנסח הזמנה עם סדר יום מהמיילים האחרונים.</span></div>
-      <div class="ex"><span class="tag">monday → Slack</span><b>📊 עדכון שבועי למנהל</b><span>מסכם מה נסגר ומה תקוע בבורד, ושולח הודעה מסודרת לערוץ הצוות.</span></div>
-      <div class="ex"><span class="tag">Drive + Gmail</span><b>📎 מענה ללקוח עם מסמך</b><span>מוצא ב-Drive את החוזה הנכון ומכין טיוטת תשובה עם קישור אליו.</span></div>
-    </div>
-  </div>
-  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>מבקשים מהקהל: איזה שילוב של שני כלים אתם עושים ידנית כל שבוע? מעתיקים מכלי אחד לשני?</li><li>כל העתק-הדבק בין שתי מערכות הוא מועמד טוב לשילוב MCPים.</li></ul></aside>
-</section>
-
-<section class="slide workshop" data-mod="6">
-  <div class="kicker"><span class="badge work">תרגיל</span> · מדביקים ב-Claude, בסדר הזה</div>
-  <h2>תרגיל: מכלי אחד, לשניים, לשלושה</h2>
-  <div class="body pc">
-    <div class="lbl">1 · מה מחובר אצלי</div>
-    <div class="code he xs"><button class="copy">העתק</button>אילו MCPים מחוברים אליי עכשיו? תן טבלה: שם החיבור, מה הוא יודע לעשות, ודוגמה לבקשה אחת שאפשר לבקש ממנו.</div>
-    <div class="lbl">2 · שני כלים</div>
-    <div class="code he xs"><button class="copy">העתק</button>תסתכל ביומן שלי על מחר. לכל פגישה, מצא ב-Gmail את המייל האחרון מהמשתתפים, ותגיד לי איזו פגישה הכי צריכה הכנה ולמה.</div>
-    <div class="lbl">3 · שלושה כלים, עם אישור</div>
-    <div class="code he xs"><button class="copy">העתק</button>מצא ב-Gmail שלושה מיילים מהשבוע שמחכים לתשובה ממני. לכל אחד, בדוק ב-monday אם יש פריט קשור, והכן טיוטת תשובה. אל תשלח כלום: תראה לי את הטיוטות.</div>
-  </div>
-  <aside class="notes"><p class="time">⏱ כ-6 דק׳</p><ul><li>שלוש מדרגות: לראות מה מחובר, לשלב שניים, לשלב שלושה.</li><li>אצל מי שאין חיבור מסוים: מחליפים בחיבור שיש לו. העיקרון זהה.</li><li>שימו לב ל״אל תשלח כלום״ בבקשה השלישית. בהמשך נראה איך הופכים את זה לכלל קבוע עם הוק.</li></ul></aside>
-</section>
-
 <!-- ===================== 02 UI ===================== -->
 <section class="slide center" data-mod="5">
-  <div class="kicker"><span class="mod">02 · דיון</span> · בדמו אף אחד לא לחץ על כפתור</div>
   <div class="body center">
-    <div class="big-q">UI is dead?</div>
-    <p class="lead mt">בדמו אף אחד לא פתח אפליקציה ולא לחץ על כפתור. אם אפשר פשוט לבקש במילים, האם עדיין צריך מסכים, תפריטים וכפתורים?</p>
+    <div class="big-q">UI is dead</div>
   </div>
   <aside class="notes"><p class="time">⏱ כ-8 דק׳ (דיון)</p><ul><li>נותנים לשקף לשבת שנייה בשקט לפני שמדברים.</li><li>בעד ״מת״: מתארים תוצאה במקום ללמוד תפריטים. הסוכן לוחץ בשבילנו בעשר מערכות במקביל. האפליקציה הופכת לשרת שהסוכן מדבר איתו.</li><li>נגד: צריך לראות מה קרה לפני שמאשרים. ממשק מראה אפשרויות שלא ידעתם שקיימות. ויש דברים שמהר יותר לגרור מאשר להסביר.</li><li>שאלות לדיון: בעוד חמש שנים, תפתחו את ה-CRM בכלל? מי אחראי כשהסוכן טועה? מה קורה לחברות שהערך שלהן הוא הממשק? איך לומדים מערכת שלא רואים?</li><li>כיוון לסיכום: גם בדמו הייתה UI, רק שונה: חלון שיחה ואישורים. ה-UI לא מת, הוא זז מ״איך עושים״ ל״מה לאשר״. זה מוביל ישר להוקים, שבהם אנחנו מגדירים בדיוק איפה מאשרים.</li></ul></aside>
 </section>
@@ -158,11 +124,13 @@
   <div class="kicker"><span class="mod">סוכני-משנה</span> · מה זה</div>
   <h2>מה זה סוכן-משנה</h2>
   <div class="body tight">
-    <div class="grid g3">
-      <div class="card"><div class="icon">🪟</div><h3>עובד בשיחה נפרדת</h3><p>קורא ועובד בחלון משלו. ל-Claude הראשי חוזר רק הסיכום, והשיחה הראשית נשארת נקייה.</p></div>
-      <div class="card"><div class="icon">🔒</div><h3>מקבל רק את הכלים שהגדרתם</h3><p>למשל: מותר לו לקרוא ולחפש, אבל לא לערוך או למחוק.</p></div>
-      <div class="card acc"><div class="icon">🧭</div><h3>נבחר לפי התיאור</h3><p>בשדה description כותבים מתי להשתמש בו. לפי זה Claude מחליט למי להעביר משימה.</p></div>
-    </div>
+    <p class="lead" style="color:var(--ink);max-width:none;margin-top:14px"><strong>סוכן-משנה</strong> הוא עוזר ש-Claude מפעיל כדי לבצע משימה אחת. יש לו הוראות משלו, כלים משלו ושיחה נפרדת משלו. הוא עושה את העבודה, ומחזיר ל-Claude הראשי רק את התוצאה.</p>
+    <div class="mt" style="font-size:24px;font-weight:700;color:var(--acc)">למה זה טוב</div>
+    <ul class="clean" style="gap:10px;margin-top:10px;font-size:28px">
+      <li><strong>השיחה הראשית נשארת נקייה:</strong> כל הקריאה והחיפוש קורים אצל הסוכן, ול-Claude חוזר רק סיכום קצר.</li>
+      <li><strong>בטוח יותר:</strong> נותנים לו רק את הכלים שהוא צריך. למשל: לקרוא ולחפש, בלי לערוך או למחוק.</li>
+      <li><strong>מומחה לתפקיד אחד:</strong> הוראות ממוקדות (ספקן, בודק, חוקר) נותנות תוצאה חדה יותר מ-Claude כללי.</li>
+    </ul>
     <div class="code sm mt" style="font-size:21px;padding:16px 26px">.claude/agents/skeptic.md
 ---
 name: skeptic
@@ -264,36 +232,6 @@ Find the 3 strongest reasons this idea will fail.</div>
     </div>
   </div>
   <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>סוכני-משנה: מבנה כוכב. מנהל פרויקט שמדבר עם כל עובד בנפרד.</li><li>Swarm: מבנה רשת. צוות בחדר ישיבות. המנהל מגדיר מטרה, והם מתאמים בינם לבין עצמם.</li><li>ב-Claude Code הגרסה הזאת נקראת Agent Teams: ראש צוות, חברי צוות שכל אחד הוא סשן מלא, רשימת משימות משותפת, והודעות ישירות ביניהם. [לוודא שהתכונה זמינה ומופעלת בגרסה המותקנת. היא בגרסת ניסוי ועשויה לדרוש הפעלה בהגדרות]</li></ul></aside>
-</section>
-
-<section class="slide" data-mod="4">
-  <div class="kicker"><span class="mod">Swarms</span> · מתי מה</div>
-  <h2>מתי בוחרים סוכני-משנה, ומתי Swarm</h2>
-  <div class="body">
-    <table class="cmp">
-      <tr><th></th><th>סוכני-משנה</th><th>Swarm</th></tr>
-      <tr><td>מי מדבר עם מי</td><td>רק עם הסוכן הראשי</td><td>כולם עם כולם</td></tr>
-      <tr><td>מתאים ל</td><td>משימות נפרדות: לקרוא, לסכם, לבדוק</td><td>משימות שתלויות זו בזו: ויכוח, תכנון, פרויקט גדול</td></tr>
-      <tr><td>עלות</td><td>נמוכה יחסית</td><td>גבוהה: כל חבר צוות הוא סשן מלא</td></tr>
-      <tr><td>שליטה</td><td>קל לעקוב: הכול עובר במרכז</td><td>קשה יותר: הרבה שיחות במקביל</td></tr>
-    </table>
-    <div class="example mt"><div class="who">מהחיים האמיתיים</div><p>תכנון השקה: מוצר, פיתוח ושיווק. השיווק שואל את הפיתוח ישירות ״זה יהיה מוכן עד ה-15?״, ומעדכן את התוכנית בלי לחכות למנהל.</p></div>
-  </div>
-  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>כלל אצבע: מתחילים מסוכני-משנה. עוברים ל-Swarm רק כשהסוכנים חייבים לשמוע זה את זה.</li><li>עוד דוגמאות ל-Swarm: חקירת באג מכמה כיוונים במקביל (כל אחד בודק השערה אחרת ומפריך את האחרים), סקירת קוד שבה בודק אבטחה ובודק ביצועים מתווכחים, בניית פיצ׳ר שבו צד שרת וצד לקוח מתאמים ממשק.</li><li>העלות חשובה: Swarm של חמישה סוכנים צורך בערך כמו חמש שיחות נפרדות.</li></ul></aside>
-</section>
-
-<section class="slide workshop" data-mod="4">
-  <div class="kicker"><span class="badge work">תרגיל</span> · צוות שמדבר בתוכו</div>
-  <h2>תרגיל: צוות סוכנים שמתכנן השקה</h2>
-  <div class="body">
-    <div class="code he sm"><button class="copy">העתק</button>צור צוות סוכנים (agent team) של שלושה חברים: product, engineer ו-marketing.
-המשימה: לתכנן השקה של [מוצר] בעוד חודש.
-כל חבר צוות יכול לשלוח הודעה ישירות לאחרים ולאתגר אותם. ראש הצוות רק מגדיר את המשימה ומסכם.
-סיימו כשיש תוכנית אחת מוסכמת עם לוח זמנים ושלושה סיכונים, או אחרי שלושה סבבים.
-בסוף הראה לי אילו הודעות עברו ישירות בין חברי הצוות, ומה השתנה בגללן.</div>
-    <div class="done-when">✅ מצליחים כש: רואים הודעות ישירות בין חברי הצוות, ולא רק דרך ראש הצוות.</div>
-  </div>
-  <aside class="notes"><p class="time">⏱ כ-6 דק׳</p><ul><li>[דורש שהתכונה Agent Teams מופעלת. אם היא לא זמינה, מריצים את אותה בקשה עם סוכני-משנה ומשווים: מה חסר כשאין הודעות ישירות?]</li><li>השורה האחרונה בבקשה חשובה: היא הופכת את ה״קסם״ לגלוי, ורואים בדיוק איפה התקשורת הישירה שינתה את התוכנית.</li></ul></aside>
 </section>
 
 <!-- ===================== 05 hooks ===================== -->
