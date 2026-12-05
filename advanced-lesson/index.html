@@ -300,7 +300,7 @@ Find the 3 strongest reasons this idea will fail.</div>
 <section class="slide divider" data-mod="8">
   <div class="num">05</div>
   <h1>הוקים</h1>
-  <p class="lead">הוק הוא פקודה שרצה אוטומטית בכל פעם שקורה משהו מסוים, למשל לפני ש-Claude שולח מייל. Claude לא יכול לדלג עליה.</p>
+  <p class="lead">הוק הוא פקודה שרצה אוטומטית בכל פעם שקורה משהו מסוים, למשל לפני ש-Claude קובע פגישה ביומן. Claude לא יכול לדלג עליה.</p>
   <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>יש לנו צוות שעושה הרבה לבד. השאלה עכשיו: מי שומר עליו, ואיך אנחנו מאשרים בדיוק את מה שחשוב.</li></ul></aside>
 </section>
 
@@ -309,7 +309,7 @@ Find the 3 strongest reasons this idea will fail.</div>
   <h2>שלוש דרכים להפעיל את Claude בלי לבקש כל פעם</h2>
   <div class="body">
     <div class="grid g3">
-      <div class="card acc"><div class="icon">🪝</div><h3>הוק</h3><p>רץ <strong>כשקורה אירוע</strong>. דוגמה: לפני כל מייל ש-Claude שולח, בדוק למי הוא הולך.</p></div>
+      <div class="card acc"><div class="icon">🪝</div><h3>הוק</h3><p>רץ <strong>כשקורה אירוע</strong>. דוגמה: לפני כל פגישה ש-Claude קובע ביומן, בקש ממני אישור.</p></div>
       <div class="card"><div class="icon">⏰</div><h3>לולאה · <span class="en">/loop</span></h3><p>רצה <strong>כל פרק זמן קבוע</strong>. דוגמה: כל 10 דקות, בדוק אם הגיע מייל מלקוח.</p></div>
       <div class="card"><div class="icon">🎯</div><h3>מטרה · <span class="en">/goal</span></h3><p>Claude ממשיך לעבוד <strong>עד שתנאי מתקיים</strong>. דוגמה: עד שלכל לקוח יש טיוטה.</p></div>
     </div>
@@ -325,28 +325,28 @@ Find the 3 strongest reasons this idea will fail.</div>
     <div class="vs">
       <div class="vs-card">
         <div class="vs-label">CLAUDE.md</div>
-        <h3>בקשה: ״אל תשלח מיילים בלי לשאול״</h3>
+        <h3>בקשה: ״אל תקבע פגישות בלי לשאול״</h3>
         <p>Claude קורא את הבקשה ומשתדל לקיים אותה. אבל בשיחה ארוכה הוא עלול לשכוח, וסוכן-משנה אולי בכלל לא קיבל אותה.</p>
       </div>
       <div class="vs-arrow">←</div>
       <div class="vs-card dark">
         <div class="vs-label">הוק</div>
-        <h3>כלל: אין שליחה בלי אישור</h3>
-        <p>קוד שרץ במחשב, מחוץ ל-Claude, לפני כל שליחה. Claude לא מחליט אם להפעיל אותו, ולכן לא יכול לשכוח או לדלג.</p>
+        <h3>כלל: אין פגישה בלי אישור</h3>
+        <p>קוד שרץ במחשב, מחוץ ל-Claude, לפני כל קביעת פגישה. Claude לא מחליט אם להפעיל אותו, ולכן לא יכול לשכוח או לדלג.</p>
       </div>
     </div>
-    <p class="hint">⚡ מתי צריך הוק: כשטעות אחת עולה ביוקר. מייל ללקוח, מחיקת קובץ, שינוי בדוח שכבר נסגר.</p>
+    <p class="hint">⚡ מתי צריך הוק: כשטעות אחת עולה ביוקר. פגישה עם לקוח בשעה הלא נכונה, מייל ללקוח, מחיקת קובץ, שינוי בדוח שכבר נסגר.</p>
   </div>
   <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>המשפט לזכור: CLAUDE.md זה שלט, הוק זה מנעול.</li><li>דימוי: דלת אוטומטית בחנות. אף אחד לא מחליט לפתוח אותה בכל פעם. יש חיישן (האירוע) ויש כלל (הפקודה).</li><li>מתי צריך הוק: כל דבר שאם יקרה פעם אחת בטעות, זה כואב. מייל ללקוח, מחיקת קובץ, שינוי בדוח סגור.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="8">
-  <div class="kicker"><span class="mod">הוק</span> · דוגמה: Claude רוצה לשלוח מייל</div>
+  <div class="kicker"><span class="mod">הוק</span> · דוגמה: Claude רוצה לקבוע פגישה ביומן</div>
   <h2>איך הוק עובד, צעד אחר צעד</h2>
   <div class="body">
     <div class="flow g">
-      <div class="step"><b>1 · Claude רוצה לפעול</b><span>למשל: לשלוח מייל</span></div><div class="arrow">←</div>
-      <div class="step"><b>2 · הפעולה נעצרת</b><span>ההוק מקבל את הפרטים: איזה כלי, למי, מה התוכן</span></div><div class="arrow">←</div>
+      <div class="step"><b>1 · Claude רוצה לפעול</b><span>למשל: לקבוע פגישה ביומן</span></div><div class="arrow">←</div>
+      <div class="step"><b>2 · הפעולה נעצרת</b><span>ההוק מקבל את הפרטים: איזה כלי, מתי הפגישה, מי מוזמן</span></div><div class="arrow">←</div>
       <div class="step"><b>3 · ההוק בודק</b><span>סקריפט קצר שאתם (או Claude) כתבתם</span></div><div class="arrow">←</div>
       <div class="step ro"><b>4 · ההוק מחליט</b><span>אחת משלוש תשובות ⬇</span></div>
     </div>
@@ -369,10 +369,10 @@ Find the 3 strongest reasons this idea will fail.</div>
   "hooks": {
     "PreToolUse": [            ← 1
       {
-        "matcher": "Edit|Write",  ← 2
+        "matcher": "mcp__.*[Cc]alendar.*_event",  ← 2
         "hooks": [{
           "type": "command",
-          "command": ".claude/hooks/guard.sh"  ← 3
+          "command": ".claude/hooks/meeting.sh"  ← 3
         }]
       }
     ]
@@ -380,11 +380,11 @@ Find the 3 strongest reasons this idea will fail.</div>
 }</div>
       <div class="callouts">
         <div class="callout"><strong>1 · מתי ההוק רץ</strong><span><span class="en">PreToolUse</span> = רגע לפני ש-Claude מפעיל כלי.</span></div>
-        <div class="callout"><strong>2 · על איזה כלי</strong><span><span class="en">Edit|Write</span> = רק כשהוא עורך קובץ או כותב קובץ חדש.</span></div>
-        <div class="callout"><strong>3 · מה להריץ</strong><span>הסקריפט <span class="en">guard.sh</span>. הוא בודק את הפרטים ומחליט: להמשיך, לחסום או לשאול.</span></div>
+        <div class="callout"><strong>2 · על איזה כלי</strong><span>כל כלי של Google Calendar (חיבור MCP) שיוצר, משנה או מוחק פגישה.</span></div>
+        <div class="callout"><strong>3 · מה להריץ</strong><span>הסקריפט <span class="en">meeting.sh</span>. הוא מקבל את פרטי הפגישה ומחליט: להמשיך, לחסום או לשאול.</span></div>
       </div>
     </div>
-    <div class="formula mt"><b>בעברית פשוטה:</b> ״לפני ש-Claude עורך או כותב קובץ, הרץ את guard.sh״</div>
+    <div class="formula mt"><b>בעברית פשוטה:</b> ״לפני ש-Claude קובע או משנה פגישה ביומן, הרץ את meeting.sh״</div>
     <p class="hint">⚡ לא צריך לכתוב את זה לבד: מבקשים מ-Claude ״צור הוק ש...״, קוראים מה הוא כתב, ובודקים עם <span class="en">/hooks</span> שההוק נקלט.</p>
   </div>
   <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>matcher הוא שם הכלי, ואפשר להשתמש ב-| (״או״) או בתבנית. matcher ריק = כל הכלים. זו מלכודת: matcher ריק עם חסימה חוסם הכול.</li><li>כלים של MCP נקראים בתבנית mcp__שם-החיבור__שם-הכלי. ככה אפשר לתפוס, למשל, כל כלי שליחה של Gmail (בשקף הבא).</li><li>/hooks מציג את כל ההוקים שמוגדרים כרגע. ככה בודקים שהוק נקלט.</li><li>בטיחות: הוק רץ עם ההרשאות שלכם. קוראים לפני שמוסיפים, ובודקים .claude/settings.json בכל פרויקט שמורידים מאחרים.</li></ul></aside>
@@ -396,7 +396,7 @@ Find the 3 strongest reasons this idea will fail.</div>
   <div class="body">
     <table class="cmp">
       <tr><th>אירוע</th><th>מתי הוא רץ</th><th>דוגמה לשימוש</th></tr>
-      <tr><td><span class="en">PreToolUse</span></td><td>רגע לפני ש-Claude מפעיל כלי. <strong>רק הוא יכול לחסום</strong></td><td>לחסום עריכה של חוזים חתומים</td></tr>
+      <tr><td><span class="en">PreToolUse</span></td><td>רגע לפני ש-Claude מפעיל כלי. <strong>רק הוא יכול לחסום</strong></td><td>לבקש אישור לפני קביעת פגישה ביומן</td></tr>
       <tr><td><span class="en">PostToolUse</span></td><td>אחרי שכלי סיים בהצלחה</td><td>להריץ בדיקות אחרי כל שינוי בקוד</td></tr>
       <tr><td><span class="en">Notification</span></td><td>כש-Claude מחכה לאישור או לתשובה שלכם</td><td>התראה על המסך או בסלאק</td></tr>
       <tr><td><span class="en">Stop</span></td><td>כש-Claude מסיים לענות</td><td>לוודא שהבדיקות עוברות לפני שהוא מסיים</td></tr>
@@ -422,32 +422,32 @@ Find the 3 strongest reasons this idea will fail.</div>
 </section>
 
 <section class="slide" data-mod="8">
-  <div class="kicker"><span class="mod">הוק + MCP</span> · שום מייל לא יוצא בלי שאישרתי</div>
-  <h2>הוק + MCP: חלון אישור לפני כל מייל שיוצא</h2>
+  <div class="kicker"><span class="mod">הוק + MCP</span> · שום פגישה לא נקבעת בלי שאישרתי</div>
+  <h2>הוק + MCP: אישור לפני כל פגישה ביומן</h2>
   <div class="body">
     <div class="grid g2" style="align-items:center">
       <div class="code xs">.claude/settings.json
 "PreToolUse": [{
-  "matcher": "mcp__.*[Gg]mail.*(send|reply|forward).*",
+  "matcher": "mcp__.*[Cc]alendar.*_event",
   "hooks": [{ "type": "command",
-    "command": ".claude/hooks/confirm-email.sh" }]
+    "command": ".claude/hooks/meeting.sh" }]
 }]
 
-.claude/hooks/confirm-email.sh
+.claude/hooks/meeting.sh
 echo '{"hookSpecificOutput": {
   "hookEventName": "PreToolUse",
   "permissionDecision": "ask",
   "permissionDecisionReason":
-    "Outgoing email: check recipient and text"
+    "New meeting: check date, time, attendees"
 }}'</div>
       <div class="callouts">
-        <div class="callout"><strong>🎯 על איזה כלי</strong><span>כל כלי של Gmail ששמו כולל send, reply או forward.</span></div>
-        <div class="callout"><strong>🙋 מה קורה</strong><span>לפני השליחה קופץ חלון עם הנמען, הנושא והתוכן. לוחצים ״אשר״ או ״בטל״.</span></div>
+        <div class="callout"><strong>🎯 על איזה כלי</strong><span>כל כלי של Google Calendar שיוצר, משנה או מוחק פגישה (create_event, update_event, delete_event).</span></div>
+        <div class="callout"><strong>🙋 מה קורה</strong><span>לפני שהפגישה נקבעת קופץ חלון עם הכותרת, התאריך, השעה והמוזמנים. לוחצים ״אשר״ או ״בטל״.</span></div>
         <div class="callout"><strong>💪 איפה זה עובד</strong><span>בכל מצב: גם במצב אוטומטי, גם בסוכן-משנה וגם במשימה מתוזמנת.</span></div>
       </div>
     </div>
   </div>
-  <aside class="notes"><p class="time">⏱ כ-5 דק׳</p><ul><li>זה החיבור בין התחנה הראשונה (MCP) להוקים. בדמו ביקשנו במילים ״עצור לפני שליחה״. כאן זה כלל שאי אפשר לשכוח.</li><li>matcher: תבנית שתופסת כל כלי MCP ששמו כולל gmail ו-send/reply/forward. [לוודא את שם הכלי בפועל: מבקשים מ-Claude ״מה השם המדויק של כלי שליחת המייל שלך?״ או בודקים ב-/mcp, ומתאימים את התבנית]</li><li>הסקריפט לא בודק כלום, הוא תמיד מחזיר ask. אפשר להחמיר: לאשר לבד מיילים לכתובות בתוך החברה, ולשאול רק על מיילים החוצה.</li><li>אותו רעיון עובד לסלאק (הודעה לערוץ ציבורי), ל-monday (מחיקת פריט), או לכל כלי שעושה משהו בלתי הפיך.</li><li>דמו: מדביקים את הבקשה מתרגיל ההוקים, ואז מבקשים ״שלח לי מייל בדיקה לעצמי״. החלון קופץ.</li></ul></aside>
+  <aside class="notes"><p class="time">⏱ כ-5 דק׳</p><ul><li>זה החיבור בין התחנה הראשונה (MCP) להוקים. בדמו ביקשנו במילים ״עצור לפני כל יצירה״. כאן זה כלל שאי אפשר לשכוח.</li><li>למה דווקא יומן: פגישה שנקבעת שולחת הזמנה לאנשים אחרים מיד. פגישה בשעה הלא נכונה עם לקוח או מנהל היא טעות מביכה שקשה לבטל.</li><li>matcher: תבנית שתופסת כל כלי MCP ששמו כולל calendar ו-create_event או update_event. [לוודא את שם הכלי בפועל: מבקשים מ-Claude ״מה השם המדויק של הכלי שיוצר אירוע ביומן?״ או בודקים ב-/mcp, ומתאימים את התבנית]</li><li>הסקריפט לא בודק כלום, הוא תמיד מחזיר ask. אפשר להחמיר: לחסום (קוד 2) פגישות מחוץ לשעות 9:00-18:00 או בשישי-שבת, ולשאול רק על השאר.</li><li>אותו רעיון עובד ל-Gmail (מייל החוצה), לסלאק (הודעה לערוץ ציבורי), ל-monday (מחיקת פריט), או לכל כלי שעושה משהו בלתי הפיך.</li><li>דמו: מדביקים את הבקשה מתרגיל ההוקים, ואז מבקשים ״קבע לי פגישת בדיקה מחר ב-10:00, רק איתי״. החלון קופץ.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="8">
@@ -474,10 +474,10 @@ echo '{"hookSpecificOutput": {
     <div class="code he xs"><button class="copy">העתק</button>הוסף לקובץ ההגדרות האישי שלי (~/.claude/settings.json) הוק Notification שמציג התראה על המסך "Claude needs your attention". המחשב שלי: [Mac / Windows]. אל תמחק הגדרות קיימות, ועצור כדי שאראה.</div>
     <div class="lbl">2 · שומר תיקייה</div>
     <div class="code he xs"><button class="copy">העתק</button>צור תיקייה protected/ עם קובץ budget.txt. אחר כך צור הוק PreToolUse על Edit ו-Write בהגדרות הפרויקט, שחוסם (קוד יציאה 2) כל עריכה בתוך protected/ עם ההודעה "protected/ is read-only". עצור כדי שאראה, ואז נסה לערוך את budget.txt.</div>
-    <div class="lbl">3 · אישור לפני מייל (MCP)</div>
-    <div class="code he xs"><button class="copy">העתק</button>צור הוק PreToolUse בהגדרות הפרויקט שתופס כל כלי של Gmail ששולח, עונה או מעביר מייל. ההוק מחזיר permissionDecision "ask" עם הסבר "מייל יוצא: לבדוק נמען ותוכן", כך שתמיד יקפוץ לי חלון אישור. קודם בדוק מה השם המדויק של הכלים, ועצור כדי שאראה.</div>
+    <div class="lbl">3 · אישור לפני קביעת פגישה (MCP)</div>
+    <div class="code he xs"><button class="copy">העתק</button>צור הוק PreToolUse בהגדרות הפרויקט שתופס כל כלי של Google Calendar שיוצר או משנה פגישה. ההוק מחזיר permissionDecision "ask" עם הסבר "פגישה חדשה: לבדוק תאריך, שעה ומוזמנים", כך שתמיד יקפוץ לי חלון אישור. קודם בדוק מה השם המדויק של הכלים, ועצור כדי שאראה.</div>
   </div>
-  <aside class="notes"><p class="time">⏱ כ-10 דק׳</p><ul><li>מסלול: כל אחד עושה לפחות את 1 או 2. מי שמחובר ל-Gmail עושה את 3.</li><li>בדיקה ל-2: Claude אמור לומר שהעריכה נחסמה ולהסביר למה. בדיקה הפוכה: לערוך קובץ מחוץ לתיקייה, וזה עובד.</li><li>בדיקה ל-3: ״שלח לי מייל בדיקה לעצמי עם הנושא test״. אמור לקפוץ חלון אישור.</li><li>אם הוק לא עובד: /hooks לראות שהוא רשום, לוודא שהסקריפט הפיך להרצה (chmod +x), ולשאול את Claude ״למה ההוק לא הופעל?״.</li></ul></aside>
+  <aside class="notes"><p class="time">⏱ כ-10 דק׳</p><ul><li>מסלול: כל אחד עושה לפחות את 1 או 2. מי שמחובר ל-Google Calendar עושה את 3.</li><li>בדיקה ל-2: Claude אמור לומר שהעריכה נחסמה ולהסביר למה. בדיקה הפוכה: לערוך קובץ מחוץ לתיקייה, וזה עובד.</li><li>בדיקה ל-3: ״קבע לי פגישת בדיקה מחר ב-10:00, רק איתי, בשם test״. אמור לקפוץ חלון אישור. לוחצים ״בטל״ ובודקים שהפגישה לא נוצרה.</li><li>אם הוק לא עובד: /hooks לראות שהוא רשום, לוודא שהסקריפט הפיך להרצה (chmod +x), ולשאול את Claude ״למה ההוק לא הופעל?״.</li></ul></aside>
 </section>
 
 <!-- ===================== 06 loop + goal ===================== -->
@@ -501,7 +501,7 @@ echo '{"hookSpecificOutput": {
     </div>
     <p class="hint">⚠️ לולאה חיה רק כל עוד החלון פתוח. סוגרים, והיא נעצרת. לולאה חוזרת נמחקת לבד אחרי 7 ימים.</p>
   </div>
-  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>/loop עם מרווח ובקשה: רצה כל X זמן. יחידות: s, m, h, d.</li><li>שימו לב לדוגמה עם Gmail: לולאה ועוד MCP. וההוק מהתחנה הקודמת מבטיח שגם אם הלולאה ״תתלהב״, אף מייל לא יוצא בלי אישור.</li><li>מתי לולאה: כשהשאלה היא ״מה קרה בינתיים?״.</li></ul></aside>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>/loop עם מרווח ובקשה: רצה כל X זמן. יחידות: s, m, h, d.</li><li>שימו לב לדוגמה עם Gmail: לולאה ועוד MCP. והוקים מהתחנה הקודמת מבטיחים שגם אם הלולאה ״תתלהב״, שום דבר בלתי הפיך לא קורה בלי אישור.</li><li>מתי לולאה: כשהשאלה היא ״מה קרה בינתיים?״.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="8">
@@ -593,7 +593,7 @@ echo '{"hookSpecificOutput": {
     <table class="cmp">
       <tr><th>אני רוצה ש...</th><th>הכלי</th></tr>
       <tr><td>Claude לעולם לא ייגע בקבצים מסוימים</td><td>הוק <span class="en">PreToolUse</span> + חסימה</td></tr>
-      <tr><td>אאשר כל מייל לפני שהוא יוצא</td><td>הוק <span class="en">PreToolUse</span> + <span class="en">ask</span></td></tr>
+      <tr><td>אאשר כל פגישה לפני שהיא נקבעת ביומן</td><td>הוק <span class="en">PreToolUse</span> + <span class="en">ask</span></td></tr>
       <tr><td>הוא יבדוק משהו כל כמה דקות</td><td><span class="en">/loop</span></td></tr>
       <tr><td>הוא ימשיך עד שהמשימה גמורה</td><td><span class="en">/goal</span></td></tr>
       <tr><td>זה ירוץ כל בוקר, גם בלי שאני פותח חלון</td><td>Schedule (התחנה הבאה)</td></tr>
@@ -804,7 +804,7 @@ echo '{"hookSpecificOutput": {
       <div class="step ro reveal"><b>💬 Slack</b><span>תקציר מחכה לכם</span></div>
     </div>
     <div class="callouts mt reveal">
-      <div class="callout"><strong>🪝 ולאורך כל הדרך: הוק</strong><span>אף מייל לא יוצא ושום דבר לא נמחק בלי אישור. אתם מאשרים בבוקר, מהטלפון.</span></div>
+      <div class="callout"><strong>🪝 ולאורך כל הדרך: הוק</strong><span>אף פגישה לא נקבעת, אף מייל לא יוצא ושום דבר לא נמחק בלי אישור. אתם מאשרים בבוקר, מהטלפון.</span></div>
     </div>
   </div>
   <aside class="notes"><p class="time">⏱ כ-4 דק׳</p><ul><li>השקף שסוגר את הסיפור. חושפים שלב אחרי שלב ומזכירים מאיזו תחנה כל אחד הגיע.</li><li>שימו לב להוק בסוף: זו התשובה לדיון ״UI is dead״. האדם לא נעלם, הוא עבר לנקודת האישור.</li><li>שאלה לקהל: איזה תהליך שלכם הייתם בונים ככה? מבקשים שתיים-שלוש דוגמאות.</li></ul></aside>
@@ -816,7 +816,7 @@ echo '{"hookSpecificOutput": {
   <div class="flash-grid">
     <div class="fc"><div class="in"><div class="f">MCP</div><div class="b">חיבור בין Claude לשירות חיצוני (Gmail, monday...). עם כמה חיבורים, בקשה אחת עובדת על כמה מערכות.</div></div></div>
     <div class="fc"><div class="in"><div class="f">סוכן-משנה מול Swarm</div><div class="b">סוכן-משנה מדבר רק עם הראשי. ב-Swarm הסוכנים מדברים גם זה עם זה.</div></div></div>
-    <div class="fc"><div class="in"><div class="f">הוק</div><div class="b">פקודה שרצה אוטומטית כשקורה אירוע (למשל לפני שליחת מייל). 0 = להמשיך, 2 = לחסום, ask = לשאול אותי.</div></div></div>
+    <div class="fc"><div class="in"><div class="f">הוק</div><div class="b">פקודה שרצה אוטומטית כשקורה אירוע (למשל לפני קביעת פגישה ביומן). 0 = להמשיך, 2 = לחסום, ask = לשאול אותי.</div></div></div>
     <div class="fc"><div class="in"><div class="f">תנאי טוב ל-<span class="en">/goal</span></div><div class="b">מצב סופי, הוכחה שמוצגת, גבולות, ו״עצור אחרי N תורות״.</div></div></div>
     <div class="fc"><div class="in"><div class="f"><span><span class="en">/loop</span> מול Schedule</span></div><div class="b">לולאה: רק כשהחלון פתוח. תזמון: לפי לוח זמנים, גם כשהוא סגור.</div></div></div>
     <div class="fc"><div class="in"><div class="f">ענן</div><div class="b">מחשב זמני שמקבל עותק מ-GitHub. רץ כשהלפטופ סגור, אבל לא רואה את הקבצים שלכם.</div></div></div>
@@ -827,8 +827,8 @@ echo '{"hookSpecificOutput": {
 <section class="slide" data-mod="8">
   <div class="kicker"><span class="badge quiz">Quiz 1/2</span></div>
   <div class="body">
-    <div class="q">רוצים שכל מייל ש-Claude שולח דרך Gmail יקפיץ חלון אישור, גם במשימה מתוזמנת. מה בונים?</div>
-    <div class="opts" data-quiz><button class="opt"><span class="l">א</span>שורה ב-CLAUDE.md: ״תמיד לשאול לפני מייל״</button><button class="opt" data-correct><span class="l">ב</span>הוק <span class="en">PreToolUse</span> על כלי השליחה של Gmail שמחזיר <span class="en">ask</span></button><button class="opt"><span class="l">ג</span><span class="en">/loop</span> שבודק מיילים שנשלחו</button><button class="opt"><span class="l">ד</span><span class="en">/goal</span> ״אף מייל לא נשלח״</button></div>
+    <div class="q">רוצים שכל פגישה ש-Claude קובע ב-Google Calendar תקפיץ חלון אישור, גם במשימה מתוזמנת. מה בונים?</div>
+    <div class="opts" data-quiz><button class="opt"><span class="l">א</span>שורה ב-CLAUDE.md: ״תמיד לשאול לפני שקובעים פגישה״</button><button class="opt" data-correct><span class="l">ב</span>הוק שמחזיר ask לפני כל יצירת פגישה</button><button class="opt"><span class="l">ג</span><span class="en">/loop</span> שבודק פגישות שנקבעו</button><button class="opt"><span class="l">ד</span><span class="en">/goal</span> ״אף פגישה לא נקבעה בלי אישור״</button></div>
     <div class="explain">CLAUDE.md היא בקשה שאפשר לשכוח. הוק רץ לפני כל קריאה לכלי, ו-ask מקפיץ אישור בכל מצב.</div>
   </div>
   <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>תשובה נכונה: ב.</li></ul></aside>
