@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>סוכנים, אוטומציה וענן</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="deck.css">
+</head>
+<body>
+<div id="stage">
+
+<!-- cover -->
+<section class="slide cover-bg nofoot" data-mod="8">
+  <div class="cover-art"></div>
+  <div class="body cover">
+    <div class="cover-text">
+      <div class="kicker">שיעור מתקדם</div>
+      <h1>מכמה כלים לצוות שעובד לבד</h1>
+      <p class="lead">הרבה MCPים במקביל, סוכנים שמתווכחים, הוקים, לולאות ומטרות, תזמון, ומעבר לענן.</p>
+    </div>
+    <div class="cc-mascot" data-say="היום אני לא לבד|יש לי צוות|ואני עובד גם בלילה"></div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>השיעור בנוי כסיפור אחד: מ-Claude שמחובר להרבה כלים, דרך צוות סוכנים, ועד מערכת שרצה בענן בלי שאנחנו מול המסך.</li><li>בכל נושא: הסבר, דוגמאות מהחיים, ותרגיל עם בקשה שמדביקים ב-Claude.</li><li>מקשים: חצים לניווט, N להערות, F למסך מלא.</li></ul></aside>
+</section>
+
+<!-- intro -->
+<section class="slide ltr" data-mod="8" dir="ltr">
+  <div class="kicker"><span class="badge">Let's start</span></div>
+  <h2>Hi, I'm <span class="acc">Dror</span>.</h2>
+  <div class="body intro">
+    <ul class="clean">
+      <li><strong>Former naval officer.</strong> Still serving in the reserves.</li>
+      <li><strong>Joined monday.com</strong> 7+ years ago.</li>
+      <li><strong>Led Startup for Startup.</strong></li>
+      <li><strong>AI Innovation Lead.</strong> Former Product Lead.</li>
+      <li><strong>Builds products with AI</strong> that reach tens of thousands of people.</li>
+      <li><strong>Anthropic</strong> inner feedback circle.</li>
+      <li><strong>Lecturer</strong></li>
+      <li><strong>MBA</strong> from Tel Aviv University.</li>
+    </ul>
+    <div class="photo"><img src="intro.jpg" alt="Dror speaking on stage"></div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>היכרות קצרה לפני שמתחילים.</li></ul></aside>
+</section>
+
+<!-- agenda -->
+<section class="slide" data-mod="8">
+  <div class="kicker"><span class="mod">המפה</span> · מה עושים היום</div>
+  <h2>שמונה תחנות, סיפור אחד</h2>
+  <div class="body">
+    <div class="tl compact">
+      <div class="it m2"><span class="t">01</span><span class="n">הרבה MCPים במקביל</span><span class="badge demo">דמו + תרגיל</span></div>
+      <div class="it m1"><span class="t">02</span><span class="n">UI is dead?</span><span class="badge">דיון</span></div>
+      <div class="it m2"><span class="t">03</span><span class="n">סוכני-משנה: סוכנים שרבים על סטארט-אפ</span><span class="badge demo">דמו + תרגיל</span></div>
+      <div class="it m4"><span class="t">04</span><span class="n">Swarms: כשהסוכנים מדברים ביניהם</span><span class="badge">מושג + תרגיל</span></div>
+      <div class="it m1"><span class="t">05</span><span class="n">הוקים</span><span class="badge work">תרגיל</span></div>
+      <div class="it m1"><span class="t">06</span><span class="n">לולאות ומטרות</span><span class="badge work">תרגיל</span></div>
+      <div class="it m3"><span class="t">07</span><span class="n">תזמון · Schedule</span><span class="badge work">תרגיל</span></div>
+      <div class="it m2"><span class="t">08</span><span class="n">מעבר לענן, והכול ביחד</span><span class="badge work">תרגיל</span></div>
+    </div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>הקו המחבר: בכל תחנה Claude צריך פחות מאיתנו. קודם מחברים כלים, אחר כך מוסיפים עובדים, ובסוף נותנים למערכת לרוץ לבד.</li><li>השאלה שתלווה אותנו: ככל שהוא עושה יותר לבד, איפה אנחנו מאשרים?</li></ul></aside>
+</section>
+
+<!-- ===================== 01 MCP ===================== -->
+<section class="slide divider" data-mod="6">
+  <div class="num">01</div>
+  <h1>הרבה MCPים במקביל</h1>
+  <p class="lead">בקשה אחת, ארבע מערכות, אף אפליקציה לא נפתחה.</p>
+  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>מתחילים ממה שהם כבר מכירים: MCP הוא התקע שמחבר את Claude לשירות.</li><li>החידוש היום: לא שירות אחד, אלא כמה בבת אחת, ו-Claude מחליט בעצמו את הסדר.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="6">
+  <div class="kicker"><span class="mod">חוזרים רגע</span> · MCP</div>
+  <h2>תקע אחד, הרבה שקעים</h2>
+  <div class="body">
+    <div class="flow">
+      <div class="step"><div class="ico">🧠</div><b>Claude</b><span>מבין מה ביקשתם ובוחר כלי</span></div>
+      <div class="arrow">←</div>
+      <div class="step"><div class="ico">🔌</div><b>MCP</b><span>שפה אחידה לכל שירות</span></div>
+      <div class="arrow">←</div>
+      <div class="step"><div class="ico">🗂️</div><b>השירותים</b><span>יומן, מייל, monday, סלאק, Drive</span></div>
+    </div>
+    <div class="chips mt"><b>Google Calendar</b><b>Gmail</b><b>monday</b><b>Slack</b><b>Drive</b><span>ועוד</span></div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>דימוי: מתאם חשמל אוניברסלי. Claude לא צריך ללמוד כל שירות מחדש, הוא מדבר MCP.</li><li>הנקודה החדשה: כשיש כמה תקעים מחוברים, Claude יכול לשלב ביניהם בבקשה אחת. מידע מכלי אחד הופך לקלט לכלי הבא.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="6">
+  <div class="kicker"><span class="badge demo">דמו חי</span> · ארבעה MCPים בבקשה אחת</div>
+  <h2>״תכין אותי לפגישה הבאה״</h2>
+  <div class="body">
+    <div class="flow g">
+      <div class="step reveal"><b>📅 יומן</b><span>מה הפגישה הבאה, ומי מגיע</span></div>
+      <div class="arrow">←</div>
+      <div class="step reveal"><b>✉️ Gmail</b><span>מיילים אחרונים מהמשתתפים</span></div>
+      <div class="arrow">←</div>
+      <div class="step reveal"><b>📋 monday</b><span>פריטים פתוחים שקשורים אליהם</span></div>
+      <div class="arrow">←</div>
+      <div class="step reveal"><b>💬 Slack</b><span>תדריך בעמוד אחד, ישר אליי</span></div>
+    </div>
+    <div class="code he sm mt"><button class="copy">העתק</button>תסתכל ביומן שלי על הפגישה הבאה. מצא ב-Gmail את המיילים האחרונים מהמשתתפים, ובדוק ב-monday אילו פריטים פתוחים קשורים אליהם. תכין לי תדריך בעמוד אחד: מי, על מה, ומה פתוח. בסוף צור פריט בבורד עם משימות ההמשך, ושלח לי את התדריך בהודעה פרטית בסלאק. לפני כל שליחה או יצירה, עצור ותראה לי.</div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-7 דק׳</p><ul><li>מריצים חי. כל לחיצה חושפת שלב, אבל בדמו עצמו Claude קובע את הסדר לבד.</li><li>מה להראות: (1) Claude בוחר את הכלי הנכון בכל שלב, בלי שאמרנו לו איזה. (2) מידע מכלי אחד הופך לקלט לכלי הבא. (3) לפני פעולה שיוצרת או שולחת משהו, הוא עוצר ומבקש אישור.</li><li>שאלה לקהל: כמה אפליקציות הייתם פותחים כדי לעשות את זה ידנית? כמה זמן?</li><li>[לוודא שכל ארבעת החיבורים מאושרים ופעילים בחשבון ההדגמה, ושיש פגישה אמיתית ביומן]</li><li>גיבוי: אם חיבור נופל, ממשיכים עם השלושה האחרים, ומראים ש-Claude מדווח מה לא הצליח.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="6">
+  <div class="kicker"><span class="mod">MCP</span> · מהחיים האמיתיים</div>
+  <h2>איפה שילוב של כמה MCPים חוסך שעות</h2>
+  <div class="body">
+    <div class="ex-grid">
+      <div class="ex"><span class="tag">Gmail → monday</span><b>🧾 חשבוניות מהמייל לבורד</b><span>כל חשבונית שמגיעה במייל נרשמת בבורד עם ספק, סכום ותאריך תשלום.</span></div>
+      <div class="ex"><span class="tag">Calendar + Gmail</span><b>📅 תיאום פגישה</b><span>מוצא חלון פנוי לכל המשתתפים, ומנסח הזמנה עם סדר יום מהמיילים האחרונים.</span></div>
+      <div class="ex"><span class="tag">monday → Slack</span><b>📊 עדכון שבועי למנהל</b><span>סוכם מה נסגר ומה תקוע בבורד, ושולח הודעה מסודרת לערוץ הצוות.</span></div>
+      <div class="ex"><span class="tag">Drive + Gmail</span><b>📎 מענה ללקוח עם מסמך</b><span>מוצא ב-Drive את החוזה הנכון ומכין טיוטת תשובה עם קישור אליו.</span></div>
+    </div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>מבקשים מהקהל: איזה שילוב של שני כלים אתם עושים ידנית כל שבוע? מעתיקים מכלי אחד לשני?</li><li>כל העתק-הדבק בין שתי מערכות הוא מועמד טוב לשילוב MCPים.</li></ul></aside>
+</section>
+
+<section class="slide workshop" data-mod="6">
+  <div class="kicker"><span class="badge work">תרגיל</span> · מדביקים ב-Claude, בסדר הזה</div>
+  <h2>מכלי אחד לשלושה</h2>
+  <div class="body pc">
+    <div class="lbl">1 · מה מחובר אצלי</div>
+    <div class="code he xs"><button class="copy">העתק</button>אילו MCPים מחוברים אליי עכשיו? תן טבלה: שם החיבור, מה הוא יודע לעשות, ודוגמה לבקשה אחת שאפשר לבקש ממנו.</div>
+    <div class="lbl">2 · שני כלים</div>
+    <div class="code he xs"><button class="copy">העתק</button>תסתכל ביומן שלי על מחר. לכל פגישה, מצא ב-Gmail את המייל האחרון מהמשתתפים, ותגיד לי איזו פגישה הכי צריכה הכנה ולמה.</div>
+    <div class="lbl">3 · שלושה כלים, עם אישור</div>
+    <div class="code he xs"><button class="copy">העתק</button>מצא ב-Gmail שלושה מיילים מהשבוע שמחכים לתשובה ממני. לכל אחד, בדוק ב-monday אם יש פריט קשור, והכן טיוטת תשובה. אל תשלח כלום: תראה לי את הטיוטות.</div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-6 דק׳</p><ul><li>שלוש מדרגות: לראות מה מחובר, לשלב שניים, לשלב שלושה.</li><li>אצל מי שאין חיבור מסוים: מחליפים בחיבור שיש לו. העיקרון זהה.</li><li>שימו לב ל״אל תשלח כלום״ בבקשה השלישית. בהמשך נראה איך הופכים את זה לכלל קבוע עם הוק.</li></ul></aside>
+</section>
+
+<!-- ===================== 02 UI ===================== -->
+<section class="slide center" data-mod="5">
+  <div class="kicker"><span class="mod">02 · דיון</span> · בדמו אף אחד לא לחץ על כפתור</div>
+  <div class="body center">
+    <div class="big-q">UI is dead?</div>
+    <p class="lead mt">אם אפשר פשוט לבקש, למה צריך מסכים, תפריטים וכפתורים?</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-8 דק׳ (דיון)</p><ul><li>נותנים לשקף לשבת שנייה בשקט לפני שמדברים.</li><li>בעד ״מת״: מתארים תוצאה במקום ללמוד תפריטים. הסוכן לוחץ בשבילנו בעשר מערכות במקביל. האפליקציה הופכת לשרת שהסוכן מדבר איתו.</li><li>נגד: צריך לראות מה קרה לפני שמאשרים. ממשק מראה אפשרויות שלא ידעתם שקיימות. ויש דברים שמהר יותר לגרור מאשר להסביר.</li><li>שאלות לדיון: בעוד חמש שנים, תפתחו את ה-CRM בכלל? מי אחראי כשהסוכן טועה? מה קורה לחברות שהערך שלהן הוא הממשק? איך לומדים מערכת שלא רואים?</li><li>כיוון לסיכום: גם בדמו הייתה UI, רק שונה: חלון שיחה ואישורים. ה-UI לא מת, הוא זז מ״איך עושים״ ל״מה לאשר״. זה מוביל ישר להוקים, שבהם אנחנו מגדירים בדיוק איפה מאשרים.</li></ul></aside>
+</section>
+
+<!-- ===================== 03 subagents ===================== -->
+<section class="slide divider" data-mod="7">
+  <div class="num">03</div>
+  <h1>סוכני-משנה</h1>
+  <p class="lead">במקום סוכן אחד שעושה הכול, צוות קטן של מומחים.</p>
+  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>עד עכשיו: Claude אחד עם הרבה כלים. עכשיו: Claude אחד שמנהל כמה Claude-ים.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="7">
+  <div class="kicker"><span class="mod">סוכני-משנה</span> · מה זה</div>
+  <h2>הרעש נשאר אצל המומחה</h2>
+  <div class="body tight">
+    <div class="grid g3">
+      <div class="card"><div class="icon">🪟</div><h3>חלון משלו</h3><p>כל סוכן עובד בשיחה נקייה. לסוכן הראשי חוזר רק הסיכום.</p></div>
+      <div class="card"><div class="icon">🔒</div><h3>כלים משלו</h3><p>חוקר שרק קורא לא יכול למחוק קובץ. נותנים רק מה שצריך.</p></div>
+      <div class="card acc"><div class="icon">🧭</div><h3>תיאור = הגה</h3><p>הסוכן הראשי מחליט למי לשלוח לפי התיאור. כותבים אותו כמו מודעת דרושים.</p></div>
+    </div>
+    <div class="code sm mt" style="font-size:21px;padding:16px 26px">.claude/agents/skeptic.md
+---
+name: skeptic
+description: Hard-nosed VC. Use to attack a startup idea.
+tools: Read, WebSearch
+---
+Find the 3 strongest reasons this idea will fail.</div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>חלון ההקשר הוא שולחן העבודה של Claude. כשהוא מתמלא, איכות העבודה יורדת. סוכן-משנה קורא בחדר אחר ומביא פתק.</li><li>הקובץ: שם, תיאור (הכי חשוב), כלים, והוראות. הוא גר ב-.claude/agents/ בפרויקט, או ב-~/.claude/agents/ אישית.</li><li>שלוש דרכים להפעיל: לפי תיאור, לפי שם, או עם @ שמכריח.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="7">
+  <div class="kicker"><span class="mod">סוכני-משנה</span> · מהחיים האמיתיים</div>
+  <h2>מתי שווה לשכור מומחה</h2>
+  <div class="body">
+    <div class="ex-grid">
+      <div class="ex"><span class="tag">read-only</span><b>📑 קורא חוזים</b><span>עובר על 80 חוזים בחלון משלו ומחזיר טבלה: תאריך חידוש, סכום, וסעיף חריג.</span></div>
+      <div class="ex"><span class="tag">reviewer</span><b>🔍 בודק עצמאי</b><span>סוקר מצגת או דוח בלי לדעת מה כתבתם קודם, ולכן לא ״מתחשב״.</span></div>
+      <div class="ex"><span class="tag">researcher + writer</span><b>📰 חוקר וכותב</b><span>אחד אוסף מידע על מתחרים, השני הופך את זה לעמוד אחד להנהלה.</span></div>
+      <div class="ex"><span class="tag">haiku</span><b>🎙️ מסכם תמלולים</b><span>מסכם עשר הקלטות פגישה במודל זול ומהיר, ומחזיר רק החלטות ומשימות.</span></div>
+    </div>
+    <p class="hint">⚡ כלל אצבע: הרבה קריאה, או צורך להגביל כלים ← סוכן-משנה. עבודה קצרה וחוזרת ← Skill.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>המשותף לכל הדוגמאות: הרבה חומר נכנס, מעט חוזר.</li><li>הבודק העצמאי הוא דוגמה מצוינת לחלון נקי: כי הוא לא ראה את השיחה, הביקורת שלו אובייקטיבית יותר.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="7">
+  <div class="kicker"><span class="badge demo">דמו חי</span> · חדר מלחמה לסטארט-אפ</div>
+  <h2>שלושה סוכנים, רעיון אחד, הרבה ויכוח</h2>
+  <div class="body">
+    <div class="grid g3">
+      <div class="card reveal"><div class="icon">🚀</div><h3>החולמת</h3><p>מציעה רעיון ומגינה עליו. מחפשת למה זה יעבוד.</p></div>
+      <div class="card reveal"><div class="icon">🦈</div><h3>המשקיע הספקן</h3><p>מחפש למה זה ייכשל: שוק, מתחרים, כסף.</p></div>
+      <div class="card reveal"><div class="icon">🧑‍💼</div><h3>הלקוח</h3><p>״הייתי משלם על זה?״. רק כאב אמיתי משכנע אותו.</p></div>
+    </div>
+    <div class="flow g mt reveal">
+      <div class="step"><b>סבב 1</b><span>רעיון</span></div><div class="arrow">←</div>
+      <div class="step"><b>סבב 2</b><span>התקפה ותגובת לקוח</span></div><div class="arrow">←</div>
+      <div class="step"><b>סבב 3</b><span>גרסה משופרת</span></div><div class="arrow">←</div>
+      <div class="step ro"><b>המנצח</b><span>הסוכן הראשי שופט</span></div>
+    </div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>כל סוכן בחלון משלו ועם אופי משלו. הם לא מושפעים זה מזה, אז הביקורת אמיתית ולא מנומסת.</li><li>הסוכן הראשי הוא המנחה: מעביר את הרעיון לספקן, את הביקורת ללקוח, ואת שניהם חזרה לחולמת.</li><li>שימו לב: הם לא מדברים ישירות. כל מסר עובר דרך הסוכן הראשי. זה בדיוק מה ש-Swarm משנה.</li></ul></aside>
+</section>
+
+<section class="slide workshop" data-mod="7">
+  <div class="kicker"><span class="badge work">תרגיל</span> · הדמו, להדבקה</div>
+  <h2>בונים ומריצים במכה אחת</h2>
+  <div class="body">
+    <div class="code he sm"><button class="copy">העתק</button>צור שלושה סוכני-משנה בתיקייה .claude/agents/:
+1. visionary: יזמית אופטימית. מציעה רעיון לסטארט-אפ בתחום [התחום] ומגינה עליו.
+2. skeptic: משקיע ספקן. מוצא את שלוש הסיבות החזקות ביותר שהרעיון ייכשל. מותר לו לחפש ברשת.
+3. customer: לקוח פוטנציאלי. אומר בכנות אם היה משלם, וכמה.
+לכל אחד תיאור חד שמסביר מתי להשתמש בו. עצור כדי שאראה את הקבצים.
+
+אחרי האישור, נהל ויכוח של שלושה סבבים: visionary מציעה, skeptic תוקף, customer מגיב, visionary משפרת.
+בסוף הצג טבלה: הרעיון המקורי, הביקורת החזקה, הגרסה הסופית, וציון 1-10 עם נימוק.</div>
+    <p class="hint">⚡ בקשו מהקהל תחום לרעיון: חינוך, בריאות, נדל״ן. ככה הוויכוח אמיתי ולא מוכן מראש.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-8 דק׳</p><ul><li>מריצים חי. מחכים לרגע שבו Claude מציג שהוא מריץ סוכן-משנה. זה הרגע שבו הקהל מבין שזה לא Claude אחד שמדבר עם עצמו.</li><li>הביקורת של הספקן חדה יותר ממה ש-Claude רגיל היה כותב, כי ההוראות שלו אומרות לו לתקוף.</li><li>אם Claude עושה הכול לבד בלי להפעיל את הסוכנים: מבקשים במפורש ״השתמש בסוכן skeptic״, או מחדדים את התיאור.</li><li>תרגיל המשך למשתתפים: להחליף את שלושת התפקידים בתפקידים מהעבודה שלהם (למשל: מנהל כספים, לקוח, משפטן).</li></ul></aside>
+</section>
+
+<!-- ===================== 04 swarm ===================== -->
+<section class="slide divider" data-mod="4">
+  <div class="num">04</div>
+  <h1>Swarms</h1>
+  <p class="lead">מה אם הסוכנים היו מדברים ישירות אחד עם השני?</p>
+  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>בדמו כל מסר עבר דרך המנחה. שואלים את הקהל: מה היה קורה אם הספקן היה יכול לשאול את הלקוח ישירות?</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="4">
+  <div class="kicker"><span class="mod">Swarms</span> · ההבדל בתמונה אחת</div>
+  <h2>כוכב מול רשת</h2>
+  <div class="body">
+    <div class="grid g2">
+      <div class="card">
+        <h3>סוכני-משנה</h3>
+        <svg class="net" viewBox="0 0 600 300" aria-label="סוכן ראשי במרכז ושלושה סוכנים שמחוברים רק אליו">
+          <line x1="300" y1="150" x2="110" y2="60"/><line x1="300" y1="150" x2="490" y2="60"/><line x1="300" y1="150" x2="300" y2="265"/>
+          <circle class="boss" cx="300" cy="150" r="52"/><text class="w" x="300" y="158">ראשי</text>
+          <circle cx="110" cy="60" r="40"/><text x="110" y="68">A</text>
+          <circle cx="490" cy="60" r="40"/><text x="490" y="68">B</text>
+          <circle cx="300" cy="265" r="32"/><text x="300" y="273">C</text>
+        </svg>
+        <p>כל מסר עובר דרך המנהל. הסוכנים לא יודעים זה על זה.</p>
+      </div>
+      <div class="card acc">
+        <h3>Swarm</h3>
+        <svg class="net" viewBox="0 0 600 300" aria-label="סוכן ראשי ושלושה סוכנים שמחוברים גם זה לזה">
+          <line x1="300" y1="150" x2="110" y2="60"/><line x1="300" y1="150" x2="490" y2="60"/><line x1="300" y1="150" x2="300" y2="265"/>
+          <line x1="110" y1="60" x2="490" y2="60"/><line x1="110" y1="60" x2="300" y2="265"/><line x1="490" y1="60" x2="300" y2="265"/>
+          <circle class="boss" cx="300" cy="150" r="52"/><text class="w" x="300" y="158">ראשי</text>
+          <circle cx="110" cy="60" r="40"/><text x="110" y="68">A</text>
+          <circle cx="490" cy="60" r="40"/><text x="490" y="68">B</text>
+          <circle cx="300" cy="265" r="32"/><text x="300" y="273">C</text>
+        </svg>
+        <p>הסוכנים מדברים ישירות, מחלקים משימות ומאתגרים זה את זה.</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>סוכני-משנה: מבנה כוכב. מנהל פרויקט שמדבר עם כל עובד בנפרד.</li><li>Swarm: מבנה רשת. צוות בחדר ישיבות. המנהל מגדיר מטרה, והם מתאמים בינם לבין עצמם.</li><li>ב-Claude Code הגרסה הזאת נקראת Agent Teams: ראש צוות, חברי צוות שכל אחד הוא סשן מלא, רשימת משימות משותפת, והודעות ישירות ביניהם. [לוודא שהתכונה זמינה ומופעלת בגרסה המותקנת. היא בגרסת ניסוי ועשויה לדרוש הפעלה בהגדרות]</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="4">
+  <div class="kicker"><span class="mod">Swarms</span> · מתי מה</div>
+  <h2>לא תמיד צריך רשת</h2>
+  <div class="body">
+    <table class="cmp">
+      <tr><th></th><th>סוכני-משנה</th><th>Swarm</th></tr>
+      <tr><td>מי מדבר עם מי</td><td>רק עם הסוכן הראשי</td><td>כולם עם כולם</td></tr>
+      <tr><td>מתאים ל</td><td>משימות נפרדות: לקרוא, לסכם, לבדוק</td><td>משימות שתלויות זו בזו: ויכוח, תכנון, פרויקט גדול</td></tr>
+      <tr><td>עלות</td><td>נמוכה יחסית</td><td>גבוהה: כל חבר צוות הוא סשן מלא</td></tr>
+      <tr><td>שליטה</td><td>קל לעקוב: הכול עובר במרכז</td><td>קשה יותר: הרבה שיחות במקביל</td></tr>
+    </table>
+    <div class="example mt"><div class="who">מהחיים האמיתיים</div><p>תכנון השקה: מוצר, פיתוח ושיווק. השיווק שואל את הפיתוח ישירות ״זה יהיה מוכן עד ה-15?״, ומעדכן את התוכנית בלי לחכות למנהל.</p></div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>כלל אצבע: מתחילים מסוכני-משנה. עוברים ל-Swarm רק כשהסוכנים חייבים לשמוע זה את זה.</li><li>עוד דוגמאות ל-Swarm: חקירת באג מכמה כיוונים במקביל (כל אחד בודק השערה אחרת ומפריך את האחרים), סקירת קוד שבה בודק אבטחה ובודק ביצועים מתווכחים, בניית פיצ׳ר שבו צד שרת וצד לקוח מתאמים ממשק.</li><li>העלות חשובה: Swarm של חמישה סוכנים צורך בערך כמו חמש שיחות נפרדות.</li></ul></aside>
+</section>
+
+<section class="slide workshop" data-mod="4">
+  <div class="kicker"><span class="badge work">תרגיל</span> · צוות שמדבר בתוכו</div>
+  <h2>אותו ויכוח, בלי מנחה באמצע</h2>
+  <div class="body">
+    <div class="code he sm"><button class="copy">העתק</button>צור צוות סוכנים (agent team) של שלושה חברים: product, engineer ו-marketing.
+המשימה: לתכנן השקה של [מוצר] בעוד חודש.
+כל חבר צוות יכול לשלוח הודעה ישירות לאחרים ולאתגר אותם. ראש הצוות רק מגדיר את המשימה ומסכם.
+סיימו כשיש תוכנית אחת מוסכמת עם לוח זמנים ושלושה סיכונים, או אחרי שלושה סבבים.
+בסוף הראה לי אילו הודעות עברו ישירות בין חברי הצוות, ומה השתנה בגללן.</div>
+    <div class="done-when">✅ מצליחים כש: רואים הודעות ישירות בין חברי הצוות, ולא רק דרך ראש הצוות.</div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-6 דק׳</p><ul><li>[דורש שהתכונה Agent Teams מופעלת. אם היא לא זמינה, מריצים את אותה בקשה עם סוכני-משנה ומשווים: מה חסר כשאין הודעות ישירות?]</li><li>השורה האחרונה בבקשה חשובה: היא הופכת את ה״קסם״ לגלוי, ורואים בדיוק איפה התקשורת הישירה שינתה את התוכנית.</li></ul></aside>
+</section>
+
+<!-- ===================== 05 hooks ===================== -->
+<section class="slide divider" data-mod="8">
+  <div class="num">05</div>
+  <h1>הוקים</h1>
+  <p class="lead">עד עכשיו ביקשנו יפה. מכאן אנחנו קובעים כללים שאי אפשר לעקוף.</p>
+  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>יש לנו צוות שעושה הרבה לבד. השאלה עכשיו: מי שומר עליו, ואיך אנחנו מאשרים בדיוק את מה שחשוב.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="8">
+  <div class="kicker"><span class="mod">המפה</span> · מי מתחיל את העבודה</div>
+  <h2>שלושה טריגרים</h2>
+  <div class="body">
+    <div class="grid g3">
+      <div class="card acc"><div class="icon">🪝</div><h3>הוק</h3><p><strong>קורה אירוע</strong>, ופקודה רצה. למשל: Claude עומד לשלוח מייל.</p></div>
+      <div class="card"><div class="icon">⏰</div><h3>לולאה</h3><p><strong>עובר זמן</strong>, ובקשה רצה שוב. למשל: כל 10 דקות.</p></div>
+      <div class="card"><div class="icon">🎯</div><h3>מטרה</h3><p><strong>התנאי עוד לא מתקיים</strong>, אז Claude ממשיך לעבוד.</p></div>
+    </div>
+    <p class="lead mt">אירוע · זמן · תנאי</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>שלוש מילים לזכור: אירוע, זמן, תנאי.</li><li>מתחילים מהוק, כי הוא שומר על כל השאר. לולאה ומטרה נותנות ל-Claude לעבוד לבד, והוק מוודא שהוא לא עושה שטויות כשהוא לבד.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="8">
+  <div class="kicker"><span class="mod">הוק</span> · מה זה</div>
+  <h2>שלט מול מנעול</h2>
+  <div class="body">
+    <div class="vs">
+      <div class="vs-card">
+        <div class="vs-label">CLAUDE.md</div>
+        <h3>״בבקשה אל תשלח מיילים בלי לשאול״</h3>
+        <p>בקשה. המודל קורא אותה, ובשיחה ארוכה הוא עלול לשכוח, או שסוכן-משנה בכלל לא ראה אותה.</p>
+      </div>
+      <div class="vs-arrow">←</div>
+      <div class="vs-card dark">
+        <div class="vs-label">הוק</div>
+        <h3>שומר בכניסה</h3>
+        <p>קוד שרץ אוטומטית ברגע קבוע. הוא לא חלק מהמודל, הוא רץ במחשב, ולכן Claude לא יכול להתווכח איתו.</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>המשפט לזכור: CLAUDE.md זה שלט, הוק זה מנעול.</li><li>דימוי: דלת אוטומטית בחנות. אף אחד לא מחליט לפתוח אותה בכל פעם. יש חיישן (האירוע) ויש כלל (הפקודה).</li><li>מתי צריך הוק: כל דבר שאם יקרה פעם אחת בטעות, זה כואב. מייל ללקוח, מחיקת קובץ, שינוי בדוח סגור.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="8">
+  <div class="kicker"><span class="mod">הוק</span> · איך זה עובד, צעד אחר צעד</div>
+  <h2>מה קורה בשנייה שלפני הפעולה</h2>
+  <div class="body">
+    <div class="flow g">
+      <div class="step"><b>1 · Claude מחליט</b><span>״אני שולח את המייל״</span></div><div class="arrow">←</div>
+      <div class="step"><b>2 · עצירה</b><span>Claude Code שולח להוק את הפרטים: איזה כלי, למי, מה</span></div><div class="arrow">←</div>
+      <div class="step"><b>3 · ההוק בודק</b><span>סקריפט קטן שאתם הגדרתם</span></div><div class="arrow">←</div>
+      <div class="step ro"><b>4 · החלטה</b><span>עבור, חסום, או שאל אותי</span></div>
+    </div>
+    <div class="grid g3 mt tight">
+      <div class="card"><h3>✅ עבור</h3><p>קוד יציאה 0. אין התנגדות, ממשיכים כרגיל.</p></div>
+      <div class="card"><h3>⛔ חסום</h3><p>קוד יציאה 2. ההסבר נשלח ל-Claude, והוא מחפש דרך אחרת.</p></div>
+      <div class="card acc"><h3>🙋 שאל אותי</h3><p>ההוק מחזיר <span class="en">"ask"</span>. קופץ חלון אישור, גם כשהכול אוטומטי.</p></div>
+    </div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-4 דק׳</p><ul><li>זה השקף החשוב ביותר על הוקים. עוברים לאט.</li><li>הפרטים מגיעים להוק כ-JSON: שם הכלי, והקלט שלו (נתיב הקובץ, הנמען, הפקודה). ההוק יכול לבדוק כל אחד מהם.</li><li>מאבטח בכניסה: ״עבור״ (0), ״עצור, ולא מכניסים בגלל...״ (2), או ״רגע, אני מתקשר למנהל״ (ask).</li><li>דקות חשובה: קוד 0 לא מאשר. הוא רק אומר ״אין התנגדות״, ותהליך ההרשאות הרגיל ממשיך.</li><li>כל קוד אחר (1, 3...) הוא שגיאה בהוק עצמו, והפעולה לא נחסמת. לכן חוסמים רק עם 2.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="8">
+  <div class="kicker"><span class="mod">הוק</span> · איפה כותבים ומה כותבים</div>
+  <h2>שלושה חלקים: מתי, על מה, מה לעשות</h2>
+  <div class="body">
+    <div class="grid g2" style="align-items:center">
+      <div class="code xs">.claude/settings.json
+{
+  "hooks": {
+    "PreToolUse": [          ← מתי
+      {
+        "matcher": "Edit|Write",  ← על מה
+        "hooks": [{
+          "type": "command",
+          "command": ".claude/hooks/guard.sh"  ← מה
+        }]
+      }
+    ]
+  }
+}</div>
+      <table class="cmp sm">
+        <tr><th>אירוע</th><th>מתי</th></tr>
+        <tr><td><span class="en">PreToolUse</span></td><td>לפני פעולה. היחיד שחוסם מראש</td></tr>
+        <tr><td><span class="en">PostToolUse</span></td><td>אחרי שפעולה הצליחה</td></tr>
+        <tr><td><span class="en">Notification</span></td><td>Claude מחכה לכם</td></tr>
+        <tr><td><span class="en">Stop</span></td><td>Claude רוצה לסיים</td></tr>
+        <tr><td><span class="en">SessionStart</span></td><td>תחילת שיחה</td></tr>
+      </table>
+    </div>
+    <p class="hint">⚡ <span class="en">.claude/settings.json</span> = לפרויקט הזה (ומשותף עם הצוות). <span class="en">~/.claude/settings.json</span> = לכל הפרויקטים שלכם. לא צריך לזכור את המבנה: מבקשים מ-Claude לכתוב, וקוראים.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>matcher הוא שם הכלי, ואפשר להשתמש ב-| (״או״) או בתבנית. matcher ריק = כל הכלים. זו מלכודת: matcher ריק עם חסימה חוסם הכול.</li><li>כלים של MCP נקראים בתבנית mcp__שם-החיבור__שם-הכלי. ככה אפשר לתפוס, למשל, כל כלי שליחה של Gmail (בשקף הבא).</li><li>/hooks מציג את כל ההוקים שמוגדרים כרגע. ככה בודקים שהוק נקלט.</li><li>בטיחות: הוק רץ עם ההרשאות שלכם. קוראים לפני שמוסיפים, ובודקים .claude/settings.json בכל פרויקט שמורידים מאחרים.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="8">
+  <div class="kicker"><span class="mod">הוק</span> · דוגמאות שבאמת משתמשים בהן</div>
+  <h2>ארבעה הוקים ששווה להכיר</h2>
+  <div class="body">
+    <div class="ex-grid">
+      <div class="ex"><span class="tag">PreToolUse</span><b>🛡️ שומר קבצים</b><span>חוסם עריכה של קבצי מקור, חוזים או ‎.env. גם סוכן עם Write לא יכול לגעת בהם.</span></div>
+      <div class="ex"><span class="tag">PreToolUse</span><b>⛔ בלם חירום</b><span>חוסם פקודות מסוכנות כמו מחיקה של תיקייה שלמה, או push ישר ל-main.</span></div>
+      <div class="ex"><span class="tag">Notification</span><b>🔔 ״אני מחכה לך״</b><span>התראה במחשב כש-Claude צריך אישור. עובדים בחלון אחר בשקט.</span></div>
+      <div class="ex"><span class="tag">Stop</span><b>✅ לא מסיימים עם באגים</b><span>כש-Claude רוצה לסיים, מריצים בדיקות. נכשלו? הוא ממשיך לתקן.</span></div>
+    </div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>ארבע דוגמאות, ארבעה אירועים. כל אחת פותרת בעיה אמיתית.</li><li>בלם חירום הכי חשוב כשנותנים ל-Claude לעבוד לבד (בלולאה, במטרה, בתזמון או בענן). אין מי שיעצור אותו בזמן אמת.</li><li>Stop הוא הבסיס של /goal, שנראה בהמשך.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="8">
+  <div class="kicker"><span class="mod">הוק + MCP</span> · שום מייל לא יוצא בלי שאישרתי</div>
+  <h2>חלון אישור לפני כל מייל</h2>
+  <div class="body">
+    <div class="grid g2" style="align-items:center">
+      <div class="code xs">.claude/settings.json
+"PreToolUse": [{
+  "matcher": "mcp__.*[Gg]mail.*(send|reply|forward).*",
+  "hooks": [{ "type": "command",
+    "command": ".claude/hooks/confirm-email.sh" }]
+}]
+
+.claude/hooks/confirm-email.sh
+echo '{"hookSpecificOutput": {
+  "hookEventName": "PreToolUse",
+  "permissionDecision": "ask",
+  "permissionDecisionReason":
+    "Outgoing email: check recipient and text"
+}}'</div>
+      <div class="callouts">
+        <div class="callout"><strong>🎯 על מה</strong><span>כל כלי של Gmail ששולח, עונה או מעביר מייל.</span></div>
+        <div class="callout"><strong>🙋 מה קורה</strong><span>חלון אישור עם הנמען, הנושא והגוף. אתם מאשרים או עוצרים.</span></div>
+        <div class="callout"><strong>💪 למה זה חזק</strong><span>עובד גם במצב אוטומטי, גם בסוכן-משנה, וגם במשימה מתוזמנת.</span></div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-5 דק׳</p><ul><li>זה החיבור בין התחנה הראשונה (MCP) להוקים. בדמו ביקשנו במילים ״עצור לפני שליחה״. כאן זה כלל שאי אפשר לשכוח.</li><li>matcher: תבנית שתופסת כל כלי MCP ששמו כולל gmail ו-send/reply/forward. [לוודא את שם הכלי בפועל: מבקשים מ-Claude ״מה השם המדויק של כלי שליחת המייל שלך?״ או בודקים ב-/mcp, ומתאימים את התבנית]</li><li>הסקריפט לא בודק כלום, הוא תמיד מחזיר ask. אפשר להחמיר: לאשר לבד מיילים לכתובות בתוך החברה, ולשאול רק על מיילים החוצה.</li><li>אותו רעיון עובד לסלאק (הודעה לערוץ ציבורי), ל-monday (מחיקת פריט), או לכל כלי שעושה משהו בלתי הפיך.</li><li>דמו: מדביקים את הבקשה מתרגיל ההוקים, ואז מבקשים ״שלח לי מייל בדיקה לעצמי״. החלון קופץ.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="8">
+  <div class="kicker"><span class="mod">הוק</span> · מהחיים האמיתיים</div>
+  <h2>כלל אחד, שקט נפשי</h2>
+  <div class="body">
+    <div class="ex-grid g3x tight">
+      <div class="ex"><span class="tag">כספים</span><b>🔒 תקופה סגורה</b><span>חוסם עריכה של קבצי חודש שכבר נסגר בספרים.</span></div>
+      <div class="ex"><span class="tag">ביקורת</span><b>📒 יומן פעולות</b><span>כל פעולה של Claude נרשמת לקובץ: מי, מה, מתי. נוח לביקורת ול-SOX.</span></div>
+      <div class="ex"><span class="tag">לקוחות</span><b>✉️ אישור מייל החוצה</b><span>חלון אישור לכל מייל לכתובת מחוץ לחברה.</span></div>
+      <div class="ex"><span class="tag">משפטי</span><b>📑 חוזים חתומים</b><span>אסור לשנות או למחוק קבצים בתיקיית signed/.</span></div>
+      <div class="ex"><span class="tag">פיתוח</span><b>🧪 בדיקות אחרי עריכה</b><span>אחרי כל שינוי בקוד, הבדיקות רצות לבד.</span></div>
+      <div class="ex"><span class="tag">אישי</span><b>📱 התראה לטלפון</b><span>הודעה בסלאק כש-Claude תקוע ומחכה לכם.</span></div>
+    </div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>שואלים את הקהל: מה הדבר האחד שאסור ש-Claude יעשה בעבודה שלכם, אפילו פעם אחת? זה ההוק הראשון שלכם.</li><li>יומן הפעולות הוא הוק PostToolUse שכותב שורה לקובץ אחרי כל פעולה. בארגונים עם דרישות ביקורת זה שימושי מאוד.</li></ul></aside>
+</section>
+
+<section class="slide workshop" data-mod="8">
+  <div class="kicker"><span class="badge work">תרגיל</span> · שלושה הוקים, מהקל לחזק</div>
+  <h2>בונים הוקים ובודקים שהם עובדים</h2>
+  <div class="body pc">
+    <div class="lbl">1 · התראה כשמחכים לי</div>
+    <div class="code he xs"><button class="copy">העתק</button>הוסף לקובץ ההגדרות האישי שלי (~/.claude/settings.json) הוק Notification שמציג התראה על המסך "Claude needs your attention". המחשב שלי: [Mac / Windows]. אל תמחק הגדרות קיימות, ועצור כדי שאראה.</div>
+    <div class="lbl">2 · שומר תיקייה</div>
+    <div class="code he xs"><button class="copy">העתק</button>צור תיקייה protected/ עם קובץ budget.txt. אחר כך צור הוק PreToolUse על Edit ו-Write בהגדרות הפרויקט, שחוסם (קוד יציאה 2) כל עריכה בתוך protected/ עם ההודעה "protected/ is read-only". עצור כדי שאראה, ואז נסה לערוך את budget.txt.</div>
+    <div class="lbl">3 · אישור לפני מייל (MCP)</div>
+    <div class="code he xs"><button class="copy">העתק</button>צור הוק PreToolUse בהגדרות הפרויקט שתופס כל כלי של Gmail ששולח, עונה או מעביר מייל. ההוק מחזיר permissionDecision "ask" עם הסבר "מייל יוצא: לבדוק נמען ותוכן", כך שתמיד יקפוץ לי חלון אישור. קודם בדוק מה השם המדויק של הכלים, ועצור כדי שאראה.</div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-10 דק׳</p><ul><li>מסלול: כל אחד עושה לפחות את 1 או 2. מי שמחובר ל-Gmail עושה את 3.</li><li>בדיקה ל-2: Claude אמור לומר שהעריכה נחסמה ולהסביר למה. בדיקה הפוכה: לערוך קובץ מחוץ לתיקייה, וזה עובד.</li><li>בדיקה ל-3: ״שלח לי מייל בדיקה לעצמי עם הנושא test״. אמור לקפוץ חלון אישור.</li><li>אם הוק לא עובד: /hooks לראות שהוא רשום, לוודא שהסקריפט הפיך להרצה (chmod +x), ולשאול את Claude ״למה ההוק לא הופעל?״.</li></ul></aside>
+</section>
+
+<!-- ===================== 06 loop + goal ===================== -->
+<section class="slide divider" data-mod="8">
+  <div class="num">06</div>
+  <h1>לולאות ומטרות</h1>
+  <p class="lead">לולאה חוזרת לפי שעון. מטרה ממשיכה עד שהעבודה באמת גמורה.</p>
+  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>עכשיו כשיש שומר (הוק), אפשר לתת ל-Claude לעבוד לבד לאורך זמן.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="8">
+  <div class="kicker"><span class="mod">לולאה</span> · <span class="en">/loop</span></div>
+  <h2>לחזור על בקשה לפי שעון</h2>
+  <div class="body">
+    <div class="ex-grid">
+      <div class="ex"><span class="tag">/loop 10m</span><b>📥 מה חדש בתיקייה</b><span>״בדוק אם נוספו קבצים ל-inbox/, סכם כל אחד בשורה, ואם אין חדש כתוב ׳אין חדש׳״.</span></div>
+      <div class="ex"><span class="tag">/loop 15m</span><b>🧪 שומר הבדיקות</b><span>״בדוק את הבדיקות האוטומטיות של ה-PR שלי. נכשלו? תקן ודחוף״.</span></div>
+      <div class="ex"><span class="tag">/loop 30m</span><b>✉️ מיילים דחופים</b><span>״חפש ב-Gmail מיילים מלקוחות שלא עניתי עליהם, והכן טיוטה לכל אחד״.</span></div>
+      <div class="ex"><span class="tag">/loop</span><b>🧠 בלי מרווח</b><span>Claude בוחר לבד כמה לחכות: קצר כשיש פעילות, ארוך כשהכול שקט.</span></div>
+    </div>
+    <p class="hint">⚠️ לולאה חיה רק כל עוד החלון פתוח. סוגרים, והיא נעצרת. לולאה חוזרת נמחקת לבד אחרי 7 ימים.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>/loop עם מרווח ובקשה: רצה כל X זמן. יחידות: s, m, h, d.</li><li>שימו לב לדוגמה עם Gmail: לולאה ועוד MCP. וההוק מהתחנה הקודמת מבטיח שגם אם הלולאה ״תתלהב״, אף מייל לא יוצא בלי אישור.</li><li>מתי לולאה: כשהשאלה היא ״מה קרה בינתיים?״.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="8">
+  <div class="kicker"><span class="mod">לולאה</span> · מהחיים, ותרגיל</div>
+  <h2>מי צריך לבדוק כל עשר דקות?</h2>
+  <div class="body pc">
+    <div class="ex-grid g3x tight">
+      <div class="ex"><b>🚀 פריסה לאוויר</b><span>״האתר עלה? יש שגיאות בלוג?״ עד שהכול ירוק.</span></div>
+      <div class="ex"><b>📋 בורד תמיכה</b><span>כרטיס דחוף חדש ב-monday? מסכם ומתריע.</span></div>
+      <div class="ex"><b>💳 תשלום שמחכים לו</b><span>בודק אם הגיע אישור העברה במייל.</span></div>
+    </div>
+    <div class="lbl">תרגיל · רואים לולאה עובדת תוך שתי דקות</div>
+    <div class="code he xs"><button class="copy">העתק</button>צור תיקייה בשם inbox/ ותגיד לי כשהיא מוכנה.</div>
+    <div class="code he xs"><button class="copy">העתק</button>/loop 1m בדוק אם נוספו קבצים חדשים לתיקייה inbox/. אם כן, כתוב את השם ושורה אחת על התוכן. אם לא, כתוב "אין חדש".</div>
+    <p class="hint">עכשיו גררו קובץ כלשהו ל-inbox/ וחכו לדיווח. לעצור: Esc, או ״בטל את הלולאה״.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-5 דק׳</p><ul><li>מרווח של דקה אחת רק לתרגיל, כדי לראות תוצאה מהר. בחיים: 10-30 דקות.</li><li>לולאה מגיבה רק כשהשיחה פנויה. אם Claude באמצע משימה אחרת, הבדיקה מחכה.</li><li>ניהול: ״אילו משימות מתוזמנות יש לי?״ ו״בטל את בדיקת התיקייה״ עובדים בשפה רגילה.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="8">
+  <div class="kicker"><span class="mod">מטרה</span> · <span class="en">/goal</span></div>
+  <h2>להמשיך עד שזה באמת גמור</h2>
+  <div class="body">
+    <div class="flow g">
+      <div class="step"><b>כותבים תנאי</b><span>משהו שאפשר להוכיח</span></div><div class="arrow">←</div>
+      <div class="step"><b>Claude עובד</b><span>תור אחרי תור, בלי שתבקשו</span></div><div class="arrow">←</div>
+      <div class="step"><b>שופט קטן בודק</b><span>אחרי כל תור: התקיים?</span></div><div class="arrow">←</div>
+      <div class="step ro"><b>נסגר</b><span>כן: סיום. לא: ממשיכים</span></div>
+    </div>
+    <div class="grid g2 mt">
+      <div class="card"><h3>❌ עמום</h3><p>״/goal שהקוד יהיה טוב״. איך השופט יודע? אין מה לבדוק.</p></div>
+      <div class="card acc"><h3>✅ חד</h3><p>״/goal כל הבדיקות בתיקייה tests/ עוברות, בלי לשנות את הבדיקות עצמן, או עצור אחרי 10 תורות״</p></div>
+    </div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>/goal מגדיר תנאי סיום ו-Claude ממשיך לעבוד בלי שתבקשו בכל צעד. מאחורי הקלעים זה הוק על האירוע Stop: כש-Claude רוצה לסיים, שופט קטן בודק אם התנאי התקיים.</li><li>שלוש תוצאות: לא התקיים (Claude ממשיך עם הסיבה כהנחיה), התקיים (נסגר), בלתי אפשרי (נסגר עם הסבר).</li><li>במצב רגיל Claude עדיין שואל הרשאות. כדי שיעבוד בלי נוכחות: מצב אוטומטי, ועם הוקים ששומרים.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="8">
+  <div class="kicker"><span class="mod">מטרה</span> · איך כותבים תנאי טוב</div>
+  <h2>ארבעה חלקים, נוסחה אחת</h2>
+  <div class="body">
+    <div class="grid g4 tight">
+      <div class="card"><div class="icon">🏁</div><h3>מצב סופי</h3><p>מה קיים בסוף. קובץ, רשימה, מספר.</p></div>
+      <div class="card"><div class="icon">🔎</div><h3>הוכחה</h3><p>מה Claude יציג כדי להראות שזה נכון.</p></div>
+      <div class="card"><div class="icon">🚧</div><h3>גבולות</h3><p>מה אסור לשנות בדרך.</p></div>
+      <div class="card"><div class="icon">⏱</div><h3>עצירה</h3><p>״או עצור אחרי N תורות״.</p></div>
+    </div>
+    <div class="formula mt"><b>/goal</b> [מצב סופי], <b>והצג</b> [הוכחה], <b>בלי</b> [מה אסור], <b>או עצור אחרי</b> [N] תורות</div>
+    <p class="hint">⚠️ השופט לא פותח קבצים. הוא קורא רק מה ש-Claude הראה בשיחה. לכן ״והצג...״ הוא החלק שהכי שוכחים, והכי חשוב.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-4 דק׳</p><ul><li>מצב סופי: בלי מילים כמו ״טוב״, ״יפה״, ״מלא״. במקומן: מספרים, רשימות, קבצים שקיימים.</li><li>הוכחה: ״הצג את פלט הבדיקות״, ״הצג טבלה של כל לקוח מול שם הקובץ״, ״הצג את הסכום הכולל״. אם Claude לא מראה, השופט לא יודע.</li><li>גבולות: ״בלי לשנות את הבדיקות״, ״בלי לשלוח מיילים״, ״בלי לגעת בקבצי המקור״. בלעדיהם Claude עלול ״לרמות״: למשל למחוק בדיקה שנכשלת.</li><li>עצירה: תמיד. בלי גבול, משימה בלתי אפשרית עלולה לרוץ זמן רב ולצרוך הרבה.</li><li>טיפים: מטרה אחת בכל פעם. /goal לבד מציג את הסיבה האחרונה של השופט, וזה הכלי הכי טוב להבין למה מטרה לא נסגרת. /goal clear מבטל.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="8">
+  <div class="kicker"><span class="mod">מטרה</span> · מהחיים האמיתיים</div>
+  <h2>מטרות טובות, מכל תחום</h2>
+  <div class="body">
+    <table class="cmp sm">
+      <tr><th>תחום</th><th>המטרה</th></tr>
+      <tr><td>כספים</td><td>כל שורה בקובץ ההתאמות מסווגת, אין שורה ״לא מזוהה״, והצג את סכום ההפרשים שנשאר</td></tr>
+      <tr><td>מכירות</td><td>לכל ליד ב-leads.csv יש טיוטת מייל אישית בתיקייה drafts/, והצג טבלה של ליד מול קובץ. בלי לשלוח</td></tr>
+      <tr><td>פיתוח</td><td>כל הבדיקות עוברות והצג את הפלט שלהן, בלי לשנות קבצים בתיקייה tests/</td></tr>
+      <tr><td>תוכן</td><td>לכל מאמר בתיקייה articles/ יש תקציר של עד 3 שורות בקובץ summaries.md, והצג את הרשימה</td></tr>
+      <tr><td>לימודים</td><td>summary.html קיים, יש בו סעיף לכל נושא בסילבוס, והצג את רשימת הסעיפים</td></tr>
+    </table>
+    <p class="hint">⚡ וכולן מסתיימות ב: ״או עצור אחרי 10 תורות״.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>מבקשים מהקהל לזהות בכל שורה את ארבעת החלקים: מצב סופי, הוכחה, גבולות, עצירה.</li><li>הדוגמה של מכירות משלבת שלושה נושאים: מטרה, ״בלי לשלוח״ (גבול), והוק אישור המייל כרשת ביטחון.</li></ul></aside>
+</section>
+
+<section class="slide workshop" data-mod="8">
+  <div class="kicker"><span class="badge work">תרגיל</span> · מטרה מקצה לקצה</div>
+  <h2>עשרה לקוחות, עשר טיוטות</h2>
+  <div class="body pc">
+    <div class="lbl">1 · מכינים חומר</div>
+    <div class="code he xs"><button class="copy">העתק</button>צור קובץ customers.csv עם 10 לקוחות לדוגמה: שם, חברה, ונושא פתוח אחד (למשל חשבונית באיחור, חידוש חוזה, שאלה על מחיר). צור גם תיקייה ריקה drafts/.</div>
+    <div class="lbl">2 · המטרה</div>
+    <div class="code he xs"><button class="copy">העתק</button>/goal בתיקייה drafts/ יש קובץ טיוטה לכל לקוח ב-customers.csv. כל טיוטה פונה ללקוח בשמו, מתייחסת לנושא הפתוח שלו, ואורכה עד 120 מילים. הצג טבלה של כל לקוח מול שם הקובץ ומספר המילים. בלי לשנות את customers.csv ובלי לשלוח כלום, או עצור אחרי 10 תורות.</div>
+    <div class="lbl">3 · בודקים</div>
+    <div class="code he xs"><button class="copy">העתק</button>/goal</div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-8 דק׳</p><ul><li>שלב 3 (/goal לבד) מציג את המצב ואת הנימוק של השופט. מראים לקהל מה הוא כתב.</li><li>ניסוי משלים: מריצים את אותה מטרה בלי ״הצג טבלה״. לפעמים השופט לא בטוח ו-Claude ממשיך סתם. זה מוכיח למה ההוכחה חשובה.</li><li>מי שסיים: לשנות את התנאי לעד 80 מילים ולראות ש-Claude מתקן את הטיוטות הארוכות.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="8">
+  <div class="kicker"><span class="mod">מסכמים</span> · איזה כלי בוחרים</div>
+  <h2>אני רוצה ש...</h2>
+  <div class="body">
+    <table class="cmp">
+      <tr><th>אני רוצה ש...</th><th>הכלי</th></tr>
+      <tr><td>Claude לעולם לא ייגע בקבצים מסוימים</td><td>הוק <span class="en">PreToolUse</span> + חסימה</td></tr>
+      <tr><td>אאשר כל מייל לפני שהוא יוצא</td><td>הוק <span class="en">PreToolUse</span> + <span class="en">ask</span></td></tr>
+      <tr><td>הוא יבדוק משהו כל כמה דקות</td><td><span class="en">/loop</span></td></tr>
+      <tr><td>הוא ימשיך עד שהמשימה גמורה</td><td><span class="en">/goal</span></td></tr>
+      <tr><td>זה ירוץ כל בוקר, גם בלי שאני פותח חלון</td><td>Schedule (התחנה הבאה)</td></tr>
+    </table>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>שאלה לקהל: איזה כלי מתאים לבדיקה של אתר מתחרה כל בוקר? (לולאה מוגבלת לחלון פתוח, אז Schedule.)</li><li>הגשר: השורה האחרונה היא הבעיה של לולאה. היא מתה כשסוגרים את החלון.</li></ul></aside>
+</section>
+
+<!-- ===================== 07 schedule ===================== -->
+<section class="slide divider" data-mod="3">
+  <div class="num">07</div>
+  <h1>Schedule</h1>
+  <p class="lead">לולאה שלא צריכה אתכם: רצה לפי לוח זמנים, גם כשהחלון סגור.</p>
+  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>לולאה היא ״כל עוד אני פה״. תזמון הוא ״כל יום ב-8:00, לא משנה איפה אני״.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="3">
+  <div class="kicker"><span class="mod">Schedule</span> · שלוש רמות</div>
+  <h2>איפה זה רץ כשאתם לא שם</h2>
+  <div class="body">
+    <table class="cmp">
+      <tr><th></th><th><span class="en">/loop</span></th><th>משימה באפליקציה</th><th>משימה בענן</th></tr>
+      <tr><td>רץ על</td><td>המחשב שלכם</td><td>המחשב שלכם</td><td>הענן</td></tr>
+      <tr><td>צריך חלון פתוח</td><td>כן</td><td>לא</td><td>לא</td></tr>
+      <tr><td>צריך מחשב דלוק</td><td>כן</td><td>כן</td><td>לא</td></tr>
+      <tr><td>קבצים מקומיים</td><td>כן</td><td>כן</td><td>רק מה שב-GitHub</td></tr>
+      <tr><td>מרווח מינימלי</td><td>דקה</td><td>דקה</td><td>שעה</td></tr>
+    </table>
+    <p class="hint">⚡ בדיקה מהירה בזמן עבודה ← <span class="en">/loop</span>. משהו קבוע שצריך קבצים מהמחשב ← אפליקציה. חייב לרוץ גם כשהמחשב כבוי ← ענן.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>שלוש רמות עמידות. /loop קיים רק כל עוד החלון פתוח. משימה באפליקציית שולחן העבודה ממשיכה בלי חלון, אבל המחשב צריך להיות דלוק. משימה בענן רצה בלי המחשב שלכם בכלל.</li><li>מגבלה בענן: אין גישה לקבצים במחשב. רק למה שיש בריפו ב-GitHub, ולחיבורי MCP.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="3">
+  <div class="kicker"><span class="mod">Schedule</span> · איך יוצרים, ומה חשוב לדעת</div>
+  <h2>משימה מתוזמנת טובה</h2>
+  <div class="body">
+    <div class="grid g2">
+      <div class="card">
+        <h3>שלוש דרכים ליצור</h3>
+        <ul class="clean">
+          <li>בשיחה, במילים: ״כל יום חול ב-8:30 תעשה...״</li>
+          <li>בענן, מהטרמינל: <span class="en">/schedule</span></li>
+          <li>באפליקציית שולחן העבודה: משימה מתוזמנת חדשה</li>
+        </ul>
+      </div>
+      <div class="card acc">
+        <h3>חמישה כללים</h3>
+        <ul class="clean">
+          <li>בקשה שעומדת בפני עצמה: כל הרצה מתחילה מאפס</li>
+          <li>להגיד לאן התוצאה הולכת: סלאק, מייל, בורד</li>
+          <li>דקה לא עגולה: 8:47 ולא 9:00</li>
+          <li>הוק אישור לכל פעולה בלתי הפיכה</li>
+          <li>לבדוק את ההרצה הראשונה</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-4 דק׳</p><ul><li>בקשה שעומדת בפני עצמה: המשימה לא זוכרת את השיחה של היום. כותבים אותה כאילו נותנים אותה לעובד חדש: מה לבדוק, איפה, ומה לעשות עם התוצאה.</li><li>לאן התוצאה הולכת: משימה שרצה ב-3 לפנות בוקר וכותבת לחלון שאף אחד לא רואה, לא שווה כלום. ״שלח לי בסלאק הודעה פרטית״.</li><li>דקה לא עגולה: הרבה משימות מתוזמנות ל-9:00 בדיוק, ולכן שם יש עומס ועיכובים.</li><li>הוק אישור: אין מי שמסתכל. אם המשימה שולחת משהו החוצה, הוק ask או חסימה הוא חובה. או לבקש ממנה להכין טיוטות בלבד.</li><li>אפשר לתזמן גם סוכני-משנה וגם מטרות: ״כל בוקר: השתמש בסוכן researcher כדי...״.</li><li>[לוודא את שמות המסכים באפליקציית שולחן העבודה ואת התחביר של /schedule בגרסה המותקנת]</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="3">
+  <div class="kicker"><span class="mod">Schedule</span> · מהחיים האמיתיים</div>
+  <h2>מה כדאי לתזמן</h2>
+  <div class="body">
+    <div class="ex-grid g3x tight">
+      <div class="ex"><span class="tag">כל בוקר 10:00</span><b>☕ תקציר יומי</b><span>סלאק ו-monday מאתמול, רק מה שרלוונטי לי, בהודעה פרטית.</span></div>
+      <div class="ex"><span class="tag">ראשון 8:40</span><b>📅 הכנה לשבוע</b><span>כל הפגישות של השבוע, ולכל אחת: מה צריך להכין.</span></div>
+      <div class="ex"><span class="tag">חמישי 14:10</span><b>📊 סיכום שבועי</b><span>מה נסגר ומה תקוע בבורד, למנהל בסלאק.</span></div>
+      <div class="ex"><span class="tag">3 בכל חודש</span><b>🧾 קבלות חסרות</b><span>מי לא העלה קבלות על הוצאות, וטיוטת תזכורת לכל אחד.</span></div>
+      <div class="ex"><span class="tag">כל לילה</span><b>🔧 עדכוני תלויות</b><span>בודק גרסאות חדשות ומציע PR, בענן.</span></div>
+      <div class="ex"><span class="tag">כל 6 שעות</span><b>🏷️ מחירי מתחרים</b><span>בודק עמודי מחירים ומתריע אם משהו השתנה.</span></div>
+    </div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>התקציר היומי: דוגמה אמיתית שלי. [להראות את המשימה המתוזמנת בפועל, או צילום מסך שלה]</li><li>שימו לב שכל אחת מהן היא שילוב של מה שלמדנו: MCPים (סלאק, monday, Gmail), לפעמים סוכן-משנה, ולפעמים הוק אישור.</li><li>שואלים: מה אתם בודקים כל בוקר באופן ידני?</li></ul></aside>
+</section>
+
+<section class="slide workshop" data-mod="3">
+  <div class="kicker"><span class="badge work">תרגיל</span> · מתזכורת למשימה קבועה</div>
+  <h2>המשימה המתוזמנת הראשונה שלכם</h2>
+  <div class="body pc">
+    <div class="lbl">1 · חימום: תזכורת חד-פעמית</div>
+    <div class="code he xs"><button class="copy">העתק</button>תזכיר לי בעוד 2 דקות לקום ולשתות מים.</div>
+    <div class="lbl">2 · משימה קבועה</div>
+    <div class="code he xs"><button class="copy">העתק</button>צור משימה מתוזמנת שרצה כל יום חול ב-08:47: תסתכל ביומן שלי על היום, ולכל פגישה מצא את המייל האחרון מהמשתתפים. שלח לי בסלאק הודעה פרטית קצרה: הפגישות לפי סדר, ולכל אחת שורה אחת על מה להכין. אל תשלח שום דבר לאף אחד אחר.</div>
+    <div class="lbl">3 · ניהול</div>
+    <div class="code he xs"><button class="copy">העתק</button>אילו משימות מתוזמנות יש לי? לכל אחת: מתי היא רצה, ומתי ההרצה הבאה.</div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-6 דק׳</p><ul><li>התזכורת החד-פעמית מראה את המנגנון תוך שתי דקות.</li><li>במשימה הקבועה שימו לב לשלושה דברים: שעה לא עגולה, יעד ברור לתוצאה (סלאק פרטי), וגבול (״אל תשלח לאף אחד אחר״).</li><li>מי שרוצה לבדוק מיד: לבקש ״הרץ את המשימה עכשיו פעם אחת כדי שאראה את התוצאה״.</li><li>לבטל בסוף התרגיל, אם לא רוצים שתמשיך: ״בטל את המשימה של 08:47״.</li></ul></aside>
+</section>
+
+<!-- ===================== 08 cloud ===================== -->
+<section class="slide divider" data-mod="2">
+  <div class="num">08</div>
+  <h1>מעבר לענן</h1>
+  <p class="lead">אותו Claude, אותם סוכנים והוקים. רק שהמחשב הוא כבר לא שלכם.</p>
+  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>עד עכשיו הכול רץ על הלפטופ. בענן הוא רץ במכונה זמנית אצל Anthropic, ואתם יכולים לסגור את המחשב ולהמשיך מהטלפון.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="2">
+  <div class="kicker"><span class="mod">ענן</span> · קודם כול, מה זה בכלל</div>
+  <h2>עובד עם משרד משלו</h2>
+  <div class="body">
+    <div class="vs">
+      <div class="vs-card">
+        <div class="vs-label">עד עכשיו: במחשב שלכם</div>
+        <h3>עובד שיושב ליד השולחן שלכם</h3>
+        <p>משתמש במחשב שלכם ובקבצים שלכם. כשאתם סוגרים את הלפטופ והולכים הביתה, גם הוא הולך.</p>
+      </div>
+      <div class="vs-arrow">←</div>
+      <div class="vs-card dark">
+        <div class="vs-label">בענן</div>
+        <h3>עובד עם משרד ומחשב משלו</h3>
+        <p>מקבל עותק של הפרויקט, עובד לבד, ומחזיר תוצאה. אתם יכולים ללכת הביתה ולבדוק מהטלפון.</p>
+      </div>
+    </div>
+    <div class="flow g mt">
+      <div class="step"><b>💻 הפרויקט</b><span>אצלכם</span></div><div class="arrow">←</div>
+      <div class="step"><b>📦 GitHub</b><span>העותק המשותף</span></div><div class="arrow">←</div>
+      <div class="step"><b>☁️ מחשב בענן</b><span>Claude עובד שם</span></div><div class="arrow">←</div>
+      <div class="step ro"><b>📬 תוצאה</b><span>שינוי לאישור, או הודעה</span></div>
+    </div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>זה שקף ההקדמה: בלי מונחים טכניים. רק ״המחשב של מי?״.</li><li>הנקודה המרכזית: Claude בענן לא רואה את המחשב שלכם. הוא רואה רק מה שהעליתם ל-GitHub, ומה שחיברתם (MCPים).</li><li>התוצאה חוזרת כהצעת שינוי (Pull Request) שאתם מאשרים, או כהודעה בסלאק או במייל.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="2">
+  <div class="kicker"><span class="mod">ענן</span> · יתרונות וחסרונות</div>
+  <h2>מתי זה שווה את זה</h2>
+  <div class="body">
+    <div class="grid g2">
+      <div class="card"><h3>👍 יתרונות</h3>
+        <ul class="clean pros">
+          <li>רץ גם כשהלפטופ סגור</li>
+          <li>כמה משימות במקביל, כל אחת במחשב משלה</li>
+          <li>ממשיכים מכל מקום, גם מהטלפון</li>
+          <li>מבודד: לא יכול לגעת במחשב שלכם</li>
+          <li>הבית הטבעי של משימות מתוזמנות</li>
+        </ul>
+      </div>
+      <div class="card"><h3>👎 חסרונות</h3>
+        <ul class="clean cons">
+          <li>אין גישה לקבצים במחשב שלכם</li>
+          <li>צריך שהפרויקט יהיה ב-GitHub</li>
+          <li>רשת מוגבלת: כל אתר חדש צריך אישור</li>
+          <li>הגדרה ראשונית: סביבה, התקנות, סודות</li>
+          <li>המכונה זמנית: מה שלא נשמר, נעלם</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>כלל אצבע: משימה קצרה בזמן שאתם עובדים ← מקומי. משימה ארוכה, מתוזמנת, או כמה במקביל ← ענן.</li><li>הבידוד הוא יתרון אבטחה אמיתי: גם אם משהו משתבש, הוא קורה במכונה זמנית ולא במחשב שלכם.</li><li>הרשת המוגבלת מרגישה כמו חיסרון, אבל היא בעצם עוד מנעול. Claude לא יכול לשלוח מידע לאתר שלא אישרתם.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="2">
+  <div class="kicker"><span class="mod">ענן</span> · מה מגדירים</div>
+  <h2>שלושה דברים להגדיר, פעם אחת</h2>
+  <div class="body">
+    <div class="grid g3">
+      <div class="card"><div class="icon">📦</div><h3>הפרויקט</h3><p>ב-GitHub, כולל התיקייה ‎.claude/ עם הסוכנים, ה-Skills וההוקים.</p></div>
+      <div class="card"><div class="icon">🌐</div><h3>לאן מותר לגשת</h3><p>רשימת אתרים מותרים. אתר חדש? מוסיפים ב-Allowed domains.</p></div>
+      <div class="card"><div class="icon">🔑</div><h3>הכנה וסודות</h3><p>סקריפט שמתקין כלים, ומפתחות שנשמרים בהגדרות. לא בקוד ולא בצ׳אט.</p></div>
+    </div>
+    <div class="example mt"><div class="who">קרה לי בהכנה לשיעור הזה</div><p>ביקשתי מ-Claude בענן לקרוא אתר, והוא נחסם כי האתר לא היה ברשימה המותרת. הוספתי את הדומיין בהגדרות, וזה עבד. דקה אחת.</p></div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>כל אחד מהשלושה נעשה פעם אחת לכל פרויקט.</li><li>‎.claude היא תיקייה נסתרת. אם היא לא עלתה ל-GitHub, בענן אין סוכנים, אין הוקים ואין Skills. זו הטעות הכי נפוצה.</li><li>הסיפור האישי עובד טוב בכיתה: תקלה אמיתית ופתרון של דקה.</li><li>[לוודא את שמות המסכים העדכניים בהגדרות הסביבה: Network access, Allowed domains, Setup script]</li></ul></aside>
+</section>
+
+<section class="slide workshop" data-mod="2">
+  <div class="kicker"><span class="badge work">איך עוברים</span> · ארבעה צעדים</div>
+  <h2>מהלפטופ לענן</h2>
+  <div class="body">
+    <ol class="steps">
+      <li>מעלים את הפרויקט ל-GitHub, <strong>כולל התיקייה ‎.claude/</strong></li>
+      <li>נכנסים ל-<span class="en">claude.ai/code</span> ומחברים את חשבון GitHub</li>
+      <li>יוצרים סביבה: אילו אתרים מותרים, סקריפט התקנה, וסודות</li>
+      <li>פותחים סשן על הריפו, או מתזמנים משימה בענן, וממשיכים מהדפדפן או מהטלפון</li>
+    </ol>
+    <div class="done-when">✅ זה עובד כש: סגרתם את הלפטופ, והתשובה עדיין הגיעה.</div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>צעד 2: אם Claude לא יכול להעלות שינויים לריפו, בדרך כלל חסרה הרשאה ל-GitHub. מחברים מחדש את החשבון ומאשרים גישה לריפו.</li><li>צעד 4: בענן Claude עובד על ענף נפרד ומציע שינויים. אתם בודקים ומאשרים, כמו עם עובד חדש.</li><li>[להדגים מהטלפון אם יש זמן: לפתוח את הסשן מהאפליקציה ולראות שהוא ממשיך]</li></ul></aside>
+</section>
+
+<section class="slide workshop" data-mod="2">
+  <div class="kicker"><span class="badge work">תרגיל</span> · בסשן בענן</div>
+  <h2>מכירים את המשרד החדש</h2>
+  <div class="body pc">
+    <div class="lbl">1 · איפה אני</div>
+    <div class="code he xs"><button class="copy">העתק</button>תסביר לי באיזו סביבה אתה רץ: אילו ריפואים יש לך, לאילו אתרים מותר לך לגשת, אילו כלים מותקנים, ומה לא תוכל לעשות כאן לעומת המחשב שלי.</div>
+    <div class="lbl">2 · פוגשים את הרשת המוגבלת</div>
+    <div class="code he xs"><button class="copy">העתק</button>נסה לקרוא את הדף הראשי של wikipedia.org ולסכם אותו בשורה. אם נחסמת, תגיד לי בדיוק מה להוסיף בהגדרות הסביבה.</div>
+    <div class="lbl">3 · עבודה שחוזרת אליי לאישור</div>
+    <div class="code he xs"><button class="copy">העתק</button>צור ענף חדש, הוסף לפרויקט קובץ README קצר שמסביר מה יש בו, ותציע את השינוי כ-Pull Request. אל תמזג: אני אאשר.</div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-6 דק׳</p><ul><li>התרגיל דורש סשן בענן על ריפו כלשהו. מי שאין לו: צופים בהדגמה על המסך.</li><li>בקשה 2 בכוונה עלולה להיחסם. זה בדיוק הרגע ללמוד איפה מוסיפים אתר, בבטחה.</li><li>בקשה 3 מראה את מודל העבודה בענן: Claude מציע, אתם מאשרים. שוב, ה-UI הופך לנקודת אישור.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="2">
+  <div class="kicker"><span class="mod">הכול ביחד</span> · מה שלמדנו היום, בתהליך אחד</div>
+  <h2>רץ כשאתם ישנים</h2>
+  <div class="body">
+    <div class="flow g">
+      <div class="step reveal"><b>⏰ Schedule</b><span>כל בוקר ב-07:30, בענן</span></div><div class="arrow">←</div>
+      <div class="step reveal"><b>🔌 MCPים</b><span>יומן, Gmail ו-monday</span></div><div class="arrow">←</div>
+      <div class="step reveal"><b>🤖 סוכנים</b><span>חוקר מסכם, מבקר בודק</span></div><div class="arrow">←</div>
+      <div class="step reveal"><b>🎯 מטרה</b><span>עד שלכל פגישה יש תדריך</span></div><div class="arrow">←</div>
+      <div class="step ro reveal"><b>💬 Slack</b><span>תקציר מחכה לכם</span></div>
+    </div>
+    <div class="callouts mt reveal">
+      <div class="callout"><strong>🪝 ולאורך כל הדרך: הוק</strong><span>אף מייל לא יוצא ושום דבר לא נמחק בלי אישור. אתם מאשרים בבוקר, מהטלפון.</span></div>
+    </div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-4 דק׳</p><ul><li>השקף שסוגר את הסיפור. חושפים שלב אחרי שלב ומזכירים מאיזו תחנה כל אחד הגיע.</li><li>שימו לב להוק בסוף: זו התשובה לדיון ״UI is dead״. האדם לא נעלם, הוא עבר לנקודת האישור.</li><li>שאלה לקהל: איזה תהליך שלכם הייתם בונים ככה? מבקשים שתיים-שלוש דוגמאות.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="8">
+  <div class="kicker"><span class="badge flash">Flashcards</span> · לחצו על כרטיס כדי להפוך</div>
+  <h2>בודקים שזה נקלט</h2>
+  <div class="flash-grid">
+    <div class="fc"><div class="in"><div class="f">MCP</div><div class="b">תקע אחיד שמחבר את Claude לשירותים. כמה תקעים = בקשה אחת על כמה מערכות.</div></div></div>
+    <div class="fc"><div class="in"><div class="f">סוכן-משנה מול Swarm</div><div class="b">סוכן-משנה מדבר רק עם הראשי. ב-Swarm הסוכנים מדברים גם זה עם זה.</div></div></div>
+    <div class="fc"><div class="in"><div class="f">הוק</div><div class="b">קוד שרץ באירוע קבוע. 0 = עבור, 2 = חסום, ask = שאל אותי.</div></div></div>
+    <div class="fc"><div class="in"><div class="f">תנאי טוב ל-<span class="en">/goal</span></div><div class="b">מצב סופי, הוכחה שמוצגת, גבולות, ו״עצור אחרי N תורות״.</div></div></div>
+    <div class="fc"><div class="in"><div class="f"><span><span class="en">/loop</span> מול Schedule</span></div><div class="b">לולאה: רק כשהחלון פתוח. תזמון: לפי לוח זמנים, גם כשהוא סגור.</div></div></div>
+    <div class="fc"><div class="in"><div class="f">ענן</div><div class="b">מחשב זמני שמקבל עותק מ-GitHub. רץ כשהלפטופ סגור, אבל לא רואה את הקבצים שלכם.</div></div></div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>מבקשים מהקהל להסביר לפני שהופכים.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="8">
+  <div class="kicker"><span class="badge quiz">Quiz 1/2</span></div>
+  <div class="body">
+    <div class="q">רוצים שכל מייל ש-Claude שולח דרך Gmail יקפיץ חלון אישור, גם במשימה מתוזמנת. מה בונים?</div>
+    <div class="opts" data-quiz><button class="opt"><span class="l">א</span>שורה ב-CLAUDE.md: ״תמיד לשאול לפני מייל״</button><button class="opt" data-correct><span class="l">ב</span>הוק <span class="en">PreToolUse</span> על כלי השליחה של Gmail שמחזיר <span class="en">ask</span></button><button class="opt"><span class="l">ג</span><span class="en">/loop</span> שבודק מיילים שנשלחו</button><button class="opt"><span class="l">ד</span><span class="en">/goal</span> ״אף מייל לא נשלח״</button></div>
+    <div class="explain">CLAUDE.md היא בקשה שאפשר לשכוח. הוק רץ לפני כל קריאה לכלי, ו-ask מקפיץ אישור בכל מצב.</div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>תשובה נכונה: ב.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="8">
+  <div class="kicker"><span class="badge quiz">Quiz 2/2</span></div>
+  <div class="body">
+    <div class="q">רוצים סיכום של מיילים חדשים כל בוקר ב-8:00, גם כשהלפטופ סגור. מה בוחרים?</div>
+    <div class="opts" data-quiz><button class="opt"><span class="l">א</span><span class="en">/loop 24h</span></button><button class="opt" data-correct><span class="l">ב</span>משימה מתוזמנת בענן</button><button class="opt"><span class="l">ג</span>הוק <span class="en">SessionStart</span></button><button class="opt"><span class="l">ד</span><span class="en">/goal</span> עם תנאי ״כל בוקר״</button></div>
+    <div class="explain">לולאה מתה כשסוגרים את החלון, והוק רץ רק כשיש שיחה. משימה בענן רצה לפי שעון, בלי המחשב שלכם.</div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>תשובה נכונה: ב.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="8">
+  <div class="kicker"><span class="mod">סיכום</span> · מה עכשיו יש לכם</div>
+  <h2>מכמה כלים לצוות שעובד לבד</h2>
+  <div class="body">
+    <div class="machine">
+      <span class="part on">🔌 הרבה MCPים</span><span class="part on">🤖 סוכני-משנה</span><span class="part on">🕸️ Swarm</span>
+      <span class="part on">🪝 הוק</span><span class="part on">⏰ לולאה</span><span class="part on">🎯 מטרה</span>
+      <span class="part on">📅 Schedule</span><span class="part on">☁️ ענן</span>
+    </div>
+    <div class="implication mt"><strong>הדבר האחד למחר:</strong> בחרו משימה אחת שאתם עושים כל בוקר, תזמנו אותה, ותנו לה הוק אישור לפני כל פעולה החוצה.</div>
+    <p class="lead mt">ככל ש-Claude עושה יותר לבד, השאלה החשובה היא איפה אתם מאשרים.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>חוזרים לשאלה מהדיון: ה-UI לא מת, הוא הפך לנקודת אישור.</li><li>שאלות מהקהל.</li></ul></aside>
+</section>
+
+</div>
+<div id="progress"></div>
+<div id="nav"><button id="prev">→ הקודם</button><button id="nb">הערות</button><button id="fs">⛶</button><button id="next">הבא ←</button></div>
+<div id="notesbox" hidden></div>
+<script src="deck.js"></script>
+<script>
+(function(){
+  document.querySelectorAll('.cc-mascot').forEach(box=>{
+    const msgs=(box.dataset.say||'שלום!').split('|');
+    box.innerHTML='<div class="cc-shadow"></div><svg viewBox="0 0 160 140" role="img" aria-label="Claude Code"><g class="cc-all"><rect class="cc-leg a" x="34" y="96" width="11" height="30"/><rect class="cc-leg b" x="58" y="96" width="11" height="30"/><rect class="cc-leg b" x="91" y="96" width="11" height="30"/><rect class="cc-leg a" x="115" y="96" width="11" height="30"/><rect class="cc-arm l cc-body" x="4" y="58" width="22" height="26"/><rect class="cc-arm r cc-body" x="134" y="58" width="22" height="26"/><rect class="cc-body" x="22" y="12" width="116" height="86"/><g class="cc-eyes"><rect class="cc-eye" x="45" y="38" width="10" height="24"/><rect class="cc-eye" x="105" y="38" width="10" height="24"/></g></g></svg><div class="cc-bubble"></div>';
+    const eyes=box.querySelector('.cc-eyes'),bubble=box.querySelector('.cc-bubble');let i=0,t=null;
+    addEventListener('pointermove',e=>{const r=box.getBoundingClientRect();const dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height*.4);const d=Math.hypot(dx,dy)||1,m=Math.min(1,d/300);eyes.style.transform='translate('+(dx/d*7*m)+'px,'+(dy/d*5*m)+'px)'});
+    function beat(){const s=box.closest('.slide');if(s&&!s.classList.contains('active'))return;box.classList.remove('jump');void box.offsetWidth;box.classList.add('jump');box.classList.add('talk');setTimeout(()=>box.classList.remove('talk'),1800);bubble.textContent=msgs[i++%msgs.length];bubble.classList.add('on');clearTimeout(t);t=setTimeout(()=>bubble.classList.remove('on'),2800)}
+    setTimeout(()=>{beat();setInterval(beat,3800)},900);
+    box.addEventListener('animationend',e=>{if(e.animationName==='cc-jump')box.classList.remove('jump')});
+  });
+  const net=(pts,edges)=>'<g>'+edges.map(e=>'<line class="ln flow" x1="'+pts[e[0]][0]+'" y1="'+pts[e[0]][1]+'" x2="'+pts[e[1]][0]+'" y2="'+pts[e[1]][1]+'"/>').join('')+pts.map(p=>'<circle class="nd" cx="'+p[0]+'" cy="'+p[1]+'" r="'+p[2]+'"/>').join('')+'</g>';
+  const svg='<svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'+
+    net([[60,64,24],[250,128,20],[130,214,28],[430,56,18],[340,200,16]],[[0,1],[0,2],[1,2],[1,3],[1,4]])+
+    net([[1560,210,22],[1400,120,24],[1290,196,18],[1180,70,16]],[[0,1],[1,2],[1,3],[2,0]])+
+    net([[120,780,22],[300,840,18],[480,760,26],[700,830,16]],[[0,1],[1,2],[2,3],[0,2]])+
+    net([[1500,800,24],[1320,740,18],[1160,840,20]],[[0,1],[1,2],[0,2]])+'</svg>';
+  document.querySelectorAll('.cover-art').forEach(el=>{el.innerHTML=svg});
+})();
+</script>
+</body>
+</html>
