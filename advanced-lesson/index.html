@@ -688,11 +688,83 @@ echo '{"hookSpecificOutput": {
 </section>
 
 <section class="slide" data-mod="2">
-  <div class="kicker"><span class="mod">ענן</span> · מה מגדירים</div>
-  <h2>מה צריך להגדיר כדי לעבוד בענן (פעם אחת)</h2>
+  <div class="kicker"><span class="mod">ענן</span> · מה עושים בחלק הזה</div>
+  <h2>מעבירים לענן את הפרויקט שבניתם היום</h2>
+  <div class="body">
+    <p class="lead" style="color:var(--ink);max-width:none">בתיקייה שלכם יש עכשיו <strong>שלושה סוכנים</strong> (החולמת, הספקן והלקוח), <strong>הוקים</strong> ו<strong>טיוטות ללקוחות</strong>. המטרה: ש-Claude יוכל לעבוד על הפרויקט הזה גם כשהלפטופ סגור.</p>
+    <div class="flow g mt">
+      <div class="step"><b>1 · מכינים</b><span>בודקים מה אסור להעלות, וכותבים README</span></div><div class="arrow">←</div>
+      <div class="step"><b>2 · מעלים ל-GitHub</b><span>כי משם הענן מקבל את הפרויקט</span></div><div class="arrow">←</div>
+      <div class="step"><b>3 · פותחים סשן בענן</b><span>ובודקים מה Claude רואה שם</span></div><div class="arrow">←</div>
+      <div class="step ro"><b>4 · Claude עובד, אתם מאשרים</b><span>התוצאה חוזרת כהצעת שינוי</span></div>
+    </div>
+    <p class="hint">⚡ כל שלב מכין את הבא: בלי GitHub אין מה לפתוח בענן, ובלי בדיקת בטיחות לא מעלים ל-GitHub.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>זה שקף המפה של החלק. חוזרים אליו בין שלב לשלב.</li><li>הנקודה: לא לומדים ״ענן״ באוויר. לוקחים משהו שבנינו היום, ומעבירים אותו.</li><li>מי שאין לו את התיקייה מהתרגילים הקודמים: מבקש מ-Claude ״צור לי תיקיית פרויקט קטנה עם סוכן אחד והוק אחד״, וממשיך משם.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="2">
+  <div class="kicker"><span class="mod">רקע</span> · למה בכלל צריך GitHub</div>
+  <h2>GitHub הוא הגשר בין המחשב שלכם לענן</h2>
+  <div class="body">
+    <p class="lead" style="color:var(--ink);max-width:none">המחשב בענן לא רואה את הלפטופ שלכם. הוא מקבל את הפרויקט <strong>רק מ-GitHub</strong>. לכן קודם מעלים לשם.</p>
+    <div class="grid g4 mt tight">
+      <div class="card"><h3>Repository</h3><p>תיקיית הפרויקט באתר GitHub. בקיצור: ריפו.</p></div>
+      <div class="card"><h3>Commit</h3><p>שמירת תמונת מצב של הקבצים. נשמר רק אצלכם.</p></div>
+      <div class="card"><h3>Push</h3><p>העלאת השמירה לאתר. רק אחרי זה הענן רואה אותה.</p></div>
+      <div class="card"><h3>README</h3><p>הדף הראשון של הפרויקט: מה יש בו ואיך משתמשים.</p></div>
+    </div>
+    <p class="hint">⚡ לא מקלידים פקודות git: מבקשים מ-Claude במילים, והוא מריץ ומבקש אישור על כל פקודה.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>מי שאין לו חשבון GitHub: עכשיו הזמן. github.com, הרשמה חינמית, 2 דקות.</li><li>Commit לבד לא משתף אף אחד. רק Push מעלה לאתר. זו הטעות הכי נפוצה: ״שמרתי, אבל בענן אין כלום״.</li><li>למה README: Claude בענן מתחיל בלי לזכור את השיחה של היום. ה-README הוא ההסבר הראשון שהוא (וכל אדם אחר) קורא על הפרויקט.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="2">
+  <div class="kicker"><span class="mod">שלב 1 מתוך 4</span> · לפני שמעלים</div>
+  <h2>מה לא מעלים ל-GitHub</h2>
+  <div class="body">
+    <div class="grid g2">
+      <div class="card"><h3>✗ לא מעלים</h3>
+        <ul class="clean cons">
+          <li>סיסמאות ומפתחות API</li>
+          <li>מידע אישי: ת״ז, טלפונים, שכר</li>
+          <li>נתוני לקוחות אמיתיים</li>
+          <li>מסמכים פנימיים או עם זכויות יוצרים</li>
+        </ul>
+      </div>
+      <div class="card acc"><h3>✓ בטוח להעלות</h3>
+        <ul class="clean pros">
+          <li>התיקייה ‎.claude/: סוכנים, הוקים, Skills</li>
+          <li>README וקבצים שכתבתם בעצמכם</li>
+          <li>נתוני דוגמה (כמו customers.csv מהתרגיל)</li>
+          <li>ריפו <strong>פרטי</strong> כשיש ספק</li>
+        </ul>
+      </div>
+    </div>
+    <p class="hint">⚠️ מפתח שהועלה בטעות: מחיקת הקובץ לא מספיקה, הוא נשאר בהיסטוריה. מבטלים את המפתח אצל הספק ויוצרים חדש.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>שקף הבטיחות של החלק. גם ריפו פרטי הוא מקום שאנשים אחרים (ו-Claude בענן) רואים.</li><li>הקובץ .gitignore אומר ל-git אילו קבצים לא להעלות לעולם. Claude ייצור אותו בתרגיל הבא.</li><li>סודות שצריך בענן (מפתח API) לא שמים בקוד: שומרים אותם בהגדרות הסביבה, בשלב 3.</li></ul></aside>
+</section>
+
+<section class="slide workshop" data-mod="2">
+  <div class="kicker"><span class="badge work">תרגיל</span> · שלבים 1 ו-2: מכינים ומעלים</div>
+  <h2>תרגיל: מעלים את הפרויקט ל-GitHub, בבטחה</h2>
+  <div class="body pc">
+    <div class="lbl">1 · בדיקת בטיחות ו-README (במחשב שלכם, בתיקיית הפרויקט מהיום)</div>
+    <div class="code he xs"><button class="copy">העתק</button>אני רוצה להעלות את התיקייה הזו ל-GitHub ולעבוד עליה בענן. קודם הצג לי רשימה של קבצים שלא כדאי להעלות: סודות, מפתחות, מידע אישי. צור קובץ .gitignore שחוסם אותם, אבל ודא שהתיקייה .claude/ כן עולה. אחר כך כתוב README קצר: מה יש בפרויקט, אילו סוכנים והוקים יש בו, ואיך משתמשים בהם. עצור כדי שאאשר.</div>
+    <div class="lbl">2 · העלאה ל-GitHub</div>
+    <div class="code he xs"><button class="copy">העתק</button>צור ריפו פרטי ב-GitHub בשם [שם הפרויקט], שמור commit עם הודעה ברורה, ועשה push. הסבר לי כל פקודה לפני שאתה מריץ אותה. בסוף תן לי את הכתובת של הריפו.</div>
+    <div class="done-when" style="margin-top:14px;font-size:24px;padding:14px 24px">✅ סיימתם כש: הכתובת נפתחת, ה-README מוצג בעמוד הראשי, התיקייה ‎.claude מופיעה, ואין קבצים רגישים.</div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-8 דק׳</p><ul><li>רוב הזמן הוא אישורים, לא הקלדה. מבקשים מהם לקרוא את רשימת הקבצים באמת לפני שמאשרים.</li><li>אם Claude אומר שאין חיבור ל-GitHub: הוא ידריך איך להתחבר. מי שנתקע עובד בזוג עם השכן.</li><li>לבדוק ב-GitHub שהתיקייה .claude באמת עלתה: היא נסתרת, ולפעמים נחסמת בטעות ב-.gitignore. בלעדיה בענן לא יהיו סוכנים והוקים.</li><li>[לבדוק מראש איך החיבור ל-GitHub עובד במחשבים של המשתתפים]</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="2">
+  <div class="kicker"><span class="mod">שלב 3 מתוך 4</span> · לפני שפותחים סשן בענן</div>
+  <h2>מה מגדירים בסביבת הענן (פעם אחת)</h2>
   <div class="body">
     <div class="grid g3">
-      <div class="card"><div class="icon">📦</div><h3>הפרויקט ב-GitHub</h3><p>כולל התיקייה ‎.claude/. בלעדיה, בענן לא יהיו הסוכנים וההוקים שלכם.</p></div>
+      <div class="card"><div class="icon">📦</div><h3>איזה ריפו</h3><p>בוחרים את הריפו שהעליתם בשלב 2. Claude בענן מקבל עותק שלו.</p></div>
       <div class="card"><div class="icon">🌐</div><h3>רשימת אתרים מותרים</h3><p>בענן Claude ניגש רק לאתרים שאישרתם. אתר חדש מוסיפים בהגדרות הסביבה.</p></div>
       <div class="card"><div class="icon">🔑</div><h3>התקנות ומפתחות</h3><p>סקריפט שמתקין כלים בתחילת כל סשן, ומפתחות API שנשמרים בהגדרות. לא בקוד ולא בצ׳אט.</p></div>
     </div>
@@ -702,32 +774,47 @@ echo '{"hookSpecificOutput": {
 </section>
 
 <section class="slide workshop" data-mod="2">
-  <div class="kicker"><span class="badge work">איך עוברים</span> · ארבעה צעדים</div>
-  <h2>איך עוברים לענן: ארבעה צעדים</h2>
-  <div class="body">
-    <ol class="steps">
-      <li>מעלים את הפרויקט ל-GitHub, <strong>כולל התיקייה ‎.claude/</strong></li>
-      <li>נכנסים ל-<span class="en">claude.ai/code</span> ומחברים את חשבון GitHub</li>
-      <li>יוצרים סביבה: אילו אתרים מותרים, סקריפט התקנה, וסודות</li>
-      <li>פותחים סשן על הריפו, או מתזמנים משימה בענן, וממשיכים מהדפדפן או מהטלפון</li>
-    </ol>
-    <div class="done-when">✅ זה עובד כש: סגרתם את הלפטופ, והתשובה עדיין הגיעה.</div>
+  <div class="kicker"><span class="badge work">תרגיל</span> · שלב 3: פותחים סשן בענן</div>
+  <h2>תרגיל: מה Claude רואה בענן</h2>
+  <div class="body pc">
+    <div class="lbl">לפני: נכנסים ל-claude.ai/code, מחברים את GitHub, ופותחים סשן חדש על הריפו מהשלב הקודם</div>
+    <div class="lbl">1 · בודקים שהפרויקט הגיע שלם</div>
+    <div class="code he xs"><button class="copy">העתק</button>אילו סוכנים והוקים אתה רואה בפרויקט הזה? מה כתוב ב-README? ומה אתה לא יכול לעשות כאן לעומת המחשב שלי?</div>
+    <div class="lbl">2 · פוגשים את רשימת האתרים המותרים</div>
+    <div class="code he xs"><button class="copy">העתק</button>נסה לקרוא את הדף הראשי של wikipedia.org ולסכם אותו בשורה. אם נחסמת, תגיד לי בדיוק מה להוסיף בהגדרות הסביבה.</div>
+    <div class="done-when" style="margin-top:14px;font-size:24px;padding:14px 24px">✅ סיימתם כש: Claude בענן מונה את שלושת הסוכנים וההוקים שלכם, ואתם יודעים איפה מוסיפים אתר מותר.</div>
   </div>
-  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>צעד 2: אם Claude לא יכול להעלות שינויים לריפו, בדרך כלל חסרה הרשאה ל-GitHub. מחברים מחדש את החשבון ומאשרים גישה לריפו.</li><li>צעד 4: בענן Claude עובד על ענף נפרד ומציע שינויים. אתם בודקים ומאשרים, כמו עם עובד חדש.</li><li>[להדגים מהטלפון אם יש זמן: לפתוח את הסשן מהאפליקציה ולראות שהוא ממשיך]</li></ul></aside>
+  <aside class="notes"><p class="time">⏱ כ-6 דק׳</p><ul><li>בקשה 1 היא הרגע שבו רואים שהעבודה של היום עברה לענן: אותם סוכנים, אותם הוקים, בלי להגדיר כלום מחדש.</li><li>אם Claude לא רואה סוכנים: התיקייה .claude לא עלתה. חוזרים לשלב 2.</li><li>בקשה 2 בכוונה עלולה להיחסם. זה הרגע ללמוד איפה מוסיפים אתר, בבטחה.</li></ul></aside>
 </section>
 
 <section class="slide workshop" data-mod="2">
-  <div class="kicker"><span class="badge work">תרגיל</span> · בסשן בענן</div>
-  <h2>תרגיל: סשן ראשון בענן</h2>
+  <div class="kicker"><span class="badge work">תרגיל</span> · שלב 4: Claude עובד, אתם מאשרים</div>
+  <h2>תרגיל: הסוכנים מתווכחים בענן, ואתם מאשרים מהטלפון</h2>
   <div class="body pc">
-    <div class="lbl">1 · איפה אני</div>
-    <div class="code he xs"><button class="copy">העתק</button>תסביר לי באיזו סביבה אתה רץ: אילו ריפואים יש לך, לאילו אתרים מותר לך לגשת, אילו כלים מותקנים, ומה לא תוכל לעשות כאן לעומת המחשב שלי.</div>
-    <div class="lbl">2 · פוגשים את הרשת המוגבלת</div>
-    <div class="code he xs"><button class="copy">העתק</button>נסה לקרוא את הדף הראשי של wikipedia.org ולסכם אותו בשורה. אם נחסמת, תגיד לי בדיוק מה להוסיף בהגדרות הסביבה.</div>
-    <div class="lbl">3 · עבודה שחוזרת אליי לאישור</div>
-    <div class="code he xs"><button class="copy">העתק</button>צור ענף חדש, הוסף לפרויקט קובץ README קצר שמסביר מה יש בו, ותציע את השינוי כ-Pull Request. אל תמזג: אני אאשר.</div>
+    <div class="lbl">1 · נותנים משימה (בסשן בענן)</div>
+    <div class="code he xs"><button class="copy">העתק</button>השתמש בסוכנים visionary, skeptic ו-customer מהתיקייה .claude/agents/, ונהל ויכוח של שני סבבים על רעיון לסטארט-אפ בתחום [תחום]. שמור את הטבלה הסופית בקובץ debates/[תחום].md. צור ענף חדש, ותציע את השינוי כ-Pull Request. אל תמזג: אני אאשר.</div>
+    <div class="lbl">2 · סוגרים את הלפטופ</div>
+    <p class="hint" style="margin:0">פותחים את הסשן מאפליקציית Claude בטלפון, רואים שהעבודה ממשיכה, ופותחים את ה-Pull Request ב-GitHub.</p>
+    <div class="done-when" style="margin-top:14px;font-size:24px;padding:14px 24px">✅ סיימתם כש: יש Pull Request עם קובץ הוויכוח, ואתם מחליטים אם לאשר אותו.</div>
   </div>
-  <aside class="notes"><p class="time">⏱ כ-6 דק׳</p><ul><li>התרגיל דורש סשן בענן על ריפו כלשהו. מי שאין לו: צופים בהדגמה על המסך.</li><li>בקשה 2 בכוונה עלולה להיחסם. זה בדיוק הרגע ללמוד איפה מוסיפים אתר, בבטחה.</li><li>בקשה 3 מראה את מודל העבודה בענן: Claude מציע, אתם מאשרים. שוב, ה-UI הופך לנקודת אישור.</li></ul></aside>
+  <aside class="notes"><p class="time">⏱ כ-8 דק׳</p><ul><li>זה מודל העבודה בענן: Claude מציע, אתם מאשרים. הוא לא משנה את הפרויקט הראשי בלי אישור.</li><li>הקשר לשאר השיעור: אותם סוכנים מתחנה 03, ואם הוספתם הוק, הוא עובד גם כאן.</li><li>[הסוכן skeptic משתמש בחיפוש ברשת. לבדוק מראש שהחיפוש עובד בסביבת הענן של ההדגמה]</li><li>מכאן קצרה הדרך למשימה מתוזמנת בענן: אותה בקשה, כל יום ראשון בבוקר.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="2">
+  <div class="kicker"><span class="mod">ענן</span> · כשמשהו לא עובד</div>
+  <h2>שש טעויות נפוצות במעבר לענן</h2>
+  <div class="body">
+    <div class="ex-grid g3x tight">
+      <div class="ex"><b>💾 Commit בלי Push</b><span>שמרתם במחשב, אבל לא העליתם. בענן אין את השינוי.</span></div>
+      <div class="ex"><b>📁 ‎.claude לא עלתה</b><span>בענן אין סוכנים והוקים. בודקים שהתיקייה מופיעה ב-GitHub.</span></div>
+      <div class="ex"><b>🔑 סוד בתוך קובץ</b><span>מפתח API בקוד. שומרים אותו בהגדרות הסביבה, לא בריפו.</span></div>
+      <div class="ex"><b>🌐 אתר חסום</b><span>Claude לא מצליח לגשת לאתר. מוסיפים אותו לרשימת האתרים המותרים.</span></div>
+      <div class="ex"><b>💻 מחפשים קובץ מהלפטופ</b><span>הענן רואה רק את מה שב-GitHub. קובץ שלא עלה, לא קיים שם.</span></div>
+      <div class="ex"><b>✅ מאשרים בלי לקרוא</b><span>Pull Request הוא נקודת הביקורת שלכם. קוראים לפני שממזגים.</span></div>
+    </div>
+    <p class="hint">⚡ כשמשהו לא עובד: מדביקים ל-Claude את הודעת השגיאה ושואלים מה היא אומרת.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>אפשר לשאול את הקהל: למי כבר קרתה אחת מאלה בתרגיל?</li><li>הטעות הראשונה והשנייה הן 80% מהבעיות.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="2">
