@@ -49,16 +49,16 @@
 <!-- agenda -->
 <section class="slide" data-mod="8">
   <div class="kicker"><span class="mod">המפה</span> · מה עושים היום</div>
-  <h2>שמונה תחנות, סיפור אחד</h2>
+  <h2>מה נלמד היום</h2>
   <div class="body">
     <div class="tl compact">
       <div class="it m2"><span class="t">01</span><span class="n">הרבה MCPים במקביל</span><span class="badge demo">דמו + תרגיל</span></div>
-      <div class="it m1"><span class="t">02</span><span class="n">UI is dead?</span><span class="badge">דיון</span></div>
-      <div class="it m2"><span class="t">03</span><span class="n">סוכני-משנה: סוכנים שרבים על סטארט-אפ</span><span class="badge demo">דמו + תרגיל</span></div>
+      <div class="it m1"><span class="t">02</span><span class="n">דיון: האם עוד צריך מסכים וכפתורים?</span><span class="badge">דיון</span></div>
+      <div class="it m2"><span class="t">03</span><span class="n">סוכני-משנה: עוזרים ש-Claude מפעיל</span><span class="badge demo">דמו + תרגיל</span></div>
       <div class="it m4"><span class="t">04</span><span class="n">Swarms: כשהסוכנים מדברים ביניהם</span><span class="badge">מושג + תרגיל</span></div>
-      <div class="it m1"><span class="t">05</span><span class="n">הוקים</span><span class="badge work">תרגיל</span></div>
-      <div class="it m1"><span class="t">06</span><span class="n">לולאות ומטרות</span><span class="badge work">תרגיל</span></div>
-      <div class="it m3"><span class="t">07</span><span class="n">תזמון · Schedule</span><span class="badge work">תרגיל</span></div>
+      <div class="it m1"><span class="t">05</span><span class="n">הוקים: כללים ש-Claude לא יכול לעקוף</span><span class="badge work">תרגיל</span></div>
+      <div class="it m1"><span class="t">06</span><span class="n">לולאה ומטרה: <span class="en">/loop</span> ו-<span class="en">/goal</span></span><span class="badge work">תרגיל</span></div>
+      <div class="it m3"><span class="t">07</span><span class="n">משימות מתוזמנות (Schedule)</span><span class="badge work">תרגיל</span></div>
       <div class="it m2"><span class="t">08</span><span class="n">מעבר לענן, והכול ביחד</span><span class="badge work">תרגיל</span></div>
     </div>
   </div>
@@ -69,29 +69,30 @@
 <section class="slide divider" data-mod="6">
   <div class="num">01</div>
   <h1>הרבה MCPים במקביל</h1>
-  <p class="lead">בקשה אחת, ארבע מערכות, אף אפליקציה לא נפתחה.</p>
+  <p class="lead">איך Claude עובד עם כמה מערכות (יומן, מייל, monday, סלאק) בבקשה אחת.</p>
   <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>מתחילים ממה שהם כבר מכירים: MCP הוא התקע שמחבר את Claude לשירות.</li><li>החידוש היום: לא שירות אחד, אלא כמה בבת אחת, ו-Claude מחליט בעצמו את הסדר.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="6">
-  <div class="kicker"><span class="mod">חוזרים רגע</span> · MCP</div>
-  <h2>תקע אחד, הרבה שקעים</h2>
+  <div class="kicker"><span class="mod">תזכורת</span> · MCP</div>
+  <h2>מה זה MCP</h2>
   <div class="body">
     <div class="flow">
-      <div class="step"><div class="ico">🧠</div><b>Claude</b><span>מבין מה ביקשתם ובוחר כלי</span></div>
+      <div class="step"><div class="ico">🧠</div><b>Claude</b><span>מבין מה ביקשתם ובוחר באיזה כלי להשתמש</span></div>
       <div class="arrow">←</div>
-      <div class="step"><div class="ico">🔌</div><b>MCP</b><span>שפה אחידה לכל שירות</span></div>
+      <div class="step"><div class="ico">🔌</div><b>MCP</b><span>חיבור סטנדרטי בין Claude לשירות חיצוני</span></div>
       <div class="arrow">←</div>
       <div class="step"><div class="ico">🗂️</div><b>השירותים</b><span>יומן, מייל, monday, סלאק, Drive</span></div>
     </div>
     <div class="chips mt"><b>Google Calendar</b><b>Gmail</b><b>monday</b><b>Slack</b><b>Drive</b><span>ועוד</span></div>
+    <p class="lead mt"><strong>החידוש היום:</strong> כשכמה MCPים מחוברים, Claude לוקח מידע מכלי אחד ומשתמש בו בכלי הבא, הכול בבקשה אחת.</p>
   </div>
   <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>דימוי: מתאם חשמל אוניברסלי. Claude לא צריך ללמוד כל שירות מחדש, הוא מדבר MCP.</li><li>הנקודה החדשה: כשיש כמה תקעים מחוברים, Claude יכול לשלב ביניהם בבקשה אחת. מידע מכלי אחד הופך לקלט לכלי הבא.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="6">
   <div class="kicker"><span class="badge demo">דמו חי</span> · ארבעה MCPים בבקשה אחת</div>
-  <h2>״תכין אותי לפגישה הבאה״</h2>
+  <h2>דמו: הכנה לפגישה הבאה, מארבע מערכות</h2>
   <div class="body">
     <div class="flow g">
       <div class="step reveal"><b>📅 יומן</b><span>מה הפגישה הבאה, ומי מגיע</span></div>
@@ -109,12 +110,12 @@
 
 <section class="slide" data-mod="6">
   <div class="kicker"><span class="mod">MCP</span> · מהחיים האמיתיים</div>
-  <h2>איפה שילוב של כמה MCPים חוסך שעות</h2>
+  <h2>דוגמאות: שילוב של כמה MCPים בעבודה</h2>
   <div class="body">
     <div class="ex-grid">
       <div class="ex"><span class="tag">Gmail → monday</span><b>🧾 חשבוניות מהמייל לבורד</b><span>כל חשבונית שמגיעה במייל נרשמת בבורד עם ספק, סכום ותאריך תשלום.</span></div>
       <div class="ex"><span class="tag">Calendar + Gmail</span><b>📅 תיאום פגישה</b><span>מוצא חלון פנוי לכל המשתתפים, ומנסח הזמנה עם סדר יום מהמיילים האחרונים.</span></div>
-      <div class="ex"><span class="tag">monday → Slack</span><b>📊 עדכון שבועי למנהל</b><span>סוכם מה נסגר ומה תקוע בבורד, ושולח הודעה מסודרת לערוץ הצוות.</span></div>
+      <div class="ex"><span class="tag">monday → Slack</span><b>📊 עדכון שבועי למנהל</b><span>מסכם מה נסגר ומה תקוע בבורד, ושולח הודעה מסודרת לערוץ הצוות.</span></div>
       <div class="ex"><span class="tag">Drive + Gmail</span><b>📎 מענה ללקוח עם מסמך</b><span>מוצא ב-Drive את החוזה הנכון ומכין טיוטת תשובה עם קישור אליו.</span></div>
     </div>
   </div>
@@ -123,7 +124,7 @@
 
 <section class="slide workshop" data-mod="6">
   <div class="kicker"><span class="badge work">תרגיל</span> · מדביקים ב-Claude, בסדר הזה</div>
-  <h2>מכלי אחד לשלושה</h2>
+  <h2>תרגיל: מכלי אחד, לשניים, לשלושה</h2>
   <div class="body pc">
     <div class="lbl">1 · מה מחובר אצלי</div>
     <div class="code he xs"><button class="copy">העתק</button>אילו MCPים מחוברים אליי עכשיו? תן טבלה: שם החיבור, מה הוא יודע לעשות, ודוגמה לבקשה אחת שאפשר לבקש ממנו.</div>
@@ -140,7 +141,7 @@
   <div class="kicker"><span class="mod">02 · דיון</span> · בדמו אף אחד לא לחץ על כפתור</div>
   <div class="body center">
     <div class="big-q">UI is dead?</div>
-    <p class="lead mt">אם אפשר פשוט לבקש, למה צריך מסכים, תפריטים וכפתורים?</p>
+    <p class="lead mt">בדמו אף אחד לא פתח אפליקציה ולא לחץ על כפתור. אם אפשר פשוט לבקש במילים, האם עדיין צריך מסכים, תפריטים וכפתורים?</p>
   </div>
   <aside class="notes"><p class="time">⏱ כ-8 דק׳ (דיון)</p><ul><li>נותנים לשקף לשבת שנייה בשקט לפני שמדברים.</li><li>בעד ״מת״: מתארים תוצאה במקום ללמוד תפריטים. הסוכן לוחץ בשבילנו בעשר מערכות במקביל. האפליקציה הופכת לשרת שהסוכן מדבר איתו.</li><li>נגד: צריך לראות מה קרה לפני שמאשרים. ממשק מראה אפשרויות שלא ידעתם שקיימות. ויש דברים שמהר יותר לגרור מאשר להסביר.</li><li>שאלות לדיון: בעוד חמש שנים, תפתחו את ה-CRM בכלל? מי אחראי כשהסוכן טועה? מה קורה לחברות שהערך שלהן הוא הממשק? איך לומדים מערכת שלא רואים?</li><li>כיוון לסיכום: גם בדמו הייתה UI, רק שונה: חלון שיחה ואישורים. ה-UI לא מת, הוא זז מ״איך עושים״ ל״מה לאשר״. זה מוביל ישר להוקים, שבהם אנחנו מגדירים בדיוק איפה מאשרים.</li></ul></aside>
 </section>
@@ -149,18 +150,18 @@
 <section class="slide divider" data-mod="7">
   <div class="num">03</div>
   <h1>סוכני-משנה</h1>
-  <p class="lead">במקום סוכן אחד שעושה הכול, צוות קטן של מומחים.</p>
+  <p class="lead">סוכן-משנה הוא עוזר ש-Claude מפעיל למשימה אחת. הוא עובד בנפרד, ומחזיר ל-Claude רק את התוצאה.</p>
   <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>עד עכשיו: Claude אחד עם הרבה כלים. עכשיו: Claude אחד שמנהל כמה Claude-ים.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="7">
   <div class="kicker"><span class="mod">סוכני-משנה</span> · מה זה</div>
-  <h2>הרעש נשאר אצל המומחה</h2>
+  <h2>מה זה סוכן-משנה</h2>
   <div class="body tight">
     <div class="grid g3">
-      <div class="card"><div class="icon">🪟</div><h3>חלון משלו</h3><p>כל סוכן עובד בשיחה נקייה. לסוכן הראשי חוזר רק הסיכום.</p></div>
-      <div class="card"><div class="icon">🔒</div><h3>כלים משלו</h3><p>חוקר שרק קורא לא יכול למחוק קובץ. נותנים רק מה שצריך.</p></div>
-      <div class="card acc"><div class="icon">🧭</div><h3>תיאור = הגה</h3><p>הסוכן הראשי מחליט למי לשלוח לפי התיאור. כותבים אותו כמו מודעת דרושים.</p></div>
+      <div class="card"><div class="icon">🪟</div><h3>עובד בשיחה נפרדת</h3><p>קורא ועובד בחלון משלו. ל-Claude הראשי חוזר רק הסיכום, והשיחה הראשית נשארת נקייה.</p></div>
+      <div class="card"><div class="icon">🔒</div><h3>מקבל רק את הכלים שהגדרתם</h3><p>למשל: מותר לו לקרוא ולחפש, אבל לא לערוך או למחוק.</p></div>
+      <div class="card acc"><div class="icon">🧭</div><h3>נבחר לפי התיאור</h3><p>בשדה description כותבים מתי להשתמש בו. לפי זה Claude מחליט למי להעביר משימה.</p></div>
     </div>
     <div class="code sm mt" style="font-size:21px;padding:16px 26px">.claude/agents/skeptic.md
 ---
@@ -175,13 +176,13 @@ Find the 3 strongest reasons this idea will fail.</div>
 
 <section class="slide" data-mod="7">
   <div class="kicker"><span class="mod">סוכני-משנה</span> · מהחיים האמיתיים</div>
-  <h2>מתי שווה לשכור מומחה</h2>
+  <h2>מתי משתמשים בסוכן-משנה: דוגמאות</h2>
   <div class="body">
     <div class="ex-grid">
       <div class="ex"><span class="tag">read-only</span><b>📑 קורא חוזים</b><span>עובר על 80 חוזים בחלון משלו ומחזיר טבלה: תאריך חידוש, סכום, וסעיף חריג.</span></div>
       <div class="ex"><span class="tag">reviewer</span><b>🔍 בודק עצמאי</b><span>סוקר מצגת או דוח בלי לדעת מה כתבתם קודם, ולכן לא ״מתחשב״.</span></div>
       <div class="ex"><span class="tag">researcher + writer</span><b>📰 חוקר וכותב</b><span>אחד אוסף מידע על מתחרים, השני הופך את זה לעמוד אחד להנהלה.</span></div>
-      <div class="ex"><span class="tag">haiku</span><b>🎙️ מסכם תמלולים</b><span>מסכם עשר הקלטות פגישה במודל זול ומהיר, ומחזיר רק החלטות ומשימות.</span></div>
+      <div class="ex"><span class="tag">מודל זול ומהיר</span><b>🎙️ מסכם תמלולים</b><span>מסכם עשר הקלטות פגישה במודל זול ומהיר, ומחזיר רק החלטות ומשימות.</span></div>
     </div>
     <p class="hint">⚡ כלל אצבע: הרבה קריאה, או צורך להגביל כלים ← סוכן-משנה. עבודה קצרה וחוזרת ← Skill.</p>
   </div>
@@ -190,7 +191,7 @@ Find the 3 strongest reasons this idea will fail.</div>
 
 <section class="slide" data-mod="7">
   <div class="kicker"><span class="badge demo">דמו חי</span> · חדר מלחמה לסטארט-אפ</div>
-  <h2>שלושה סוכנים, רעיון אחד, הרבה ויכוח</h2>
+  <h2>דמו: שלושה סוכנים מתווכחים על רעיון לסטארט-אפ</h2>
   <div class="body">
     <div class="grid g3">
       <div class="card reveal"><div class="icon">🚀</div><h3>החולמת</h3><p>מציעה רעיון ומגינה עליו. מחפשת למה זה יעבוד.</p></div>
@@ -209,7 +210,7 @@ Find the 3 strongest reasons this idea will fail.</div>
 
 <section class="slide workshop" data-mod="7">
   <div class="kicker"><span class="badge work">תרגיל</span> · הדמו, להדבקה</div>
-  <h2>בונים ומריצים במכה אחת</h2>
+  <h2>תרגיל: יוצרים שלושה סוכנים ומריצים ויכוח</h2>
   <div class="body">
     <div class="code he sm"><button class="copy">העתק</button>צור שלושה סוכני-משנה בתיקייה .claude/agents/:
 1. visionary: יזמית אופטימית. מציעה רעיון לסטארט-אפ בתחום [התחום] ומגינה עליו.
@@ -228,13 +229,13 @@ Find the 3 strongest reasons this idea will fail.</div>
 <section class="slide divider" data-mod="4">
   <div class="num">04</div>
   <h1>Swarms</h1>
-  <p class="lead">מה אם הסוכנים היו מדברים ישירות אחד עם השני?</p>
+  <p class="lead">Swarm הוא צוות סוכנים שמדברים ישירות זה עם זה, ולא רק דרך הסוכן הראשי.</p>
   <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>בדמו כל מסר עבר דרך המנחה. שואלים את הקהל: מה היה קורה אם הספקן היה יכול לשאול את הלקוח ישירות?</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="4">
   <div class="kicker"><span class="mod">Swarms</span> · ההבדל בתמונה אחת</div>
-  <h2>כוכב מול רשת</h2>
+  <h2>ההבדל בין סוכני-משנה ל-Swarm</h2>
   <div class="body">
     <div class="grid g2">
       <div class="card">
@@ -246,7 +247,7 @@ Find the 3 strongest reasons this idea will fail.</div>
           <circle cx="490" cy="60" r="40"/><text x="490" y="68">B</text>
           <circle cx="300" cy="265" r="32"/><text x="300" y="273">C</text>
         </svg>
-        <p>כל מסר עובר דרך המנהל. הסוכנים לא יודעים זה על זה.</p>
+        <p>כל הודעה עוברת דרך הסוכן הראשי. A לא יכול לדבר ישירות עם B.</p>
       </div>
       <div class="card acc">
         <h3>Swarm</h3>
@@ -258,7 +259,7 @@ Find the 3 strongest reasons this idea will fail.</div>
           <circle cx="490" cy="60" r="40"/><text x="490" y="68">B</text>
           <circle cx="300" cy="265" r="32"/><text x="300" y="273">C</text>
         </svg>
-        <p>הסוכנים מדברים ישירות, מחלקים משימות ומאתגרים זה את זה.</p>
+        <p>כל סוכן שולח הודעות ישירות לאחרים. ב-Claude Code זה נקרא Agent Teams.</p>
       </div>
     </div>
   </div>
@@ -267,7 +268,7 @@ Find the 3 strongest reasons this idea will fail.</div>
 
 <section class="slide" data-mod="4">
   <div class="kicker"><span class="mod">Swarms</span> · מתי מה</div>
-  <h2>לא תמיד צריך רשת</h2>
+  <h2>מתי בוחרים סוכני-משנה, ומתי Swarm</h2>
   <div class="body">
     <table class="cmp">
       <tr><th></th><th>סוכני-משנה</th><th>Swarm</th></tr>
@@ -283,7 +284,7 @@ Find the 3 strongest reasons this idea will fail.</div>
 
 <section class="slide workshop" data-mod="4">
   <div class="kicker"><span class="badge work">תרגיל</span> · צוות שמדבר בתוכו</div>
-  <h2>אותו ויכוח, בלי מנחה באמצע</h2>
+  <h2>תרגיל: צוות סוכנים שמתכנן השקה</h2>
   <div class="body">
     <div class="code he sm"><button class="copy">העתק</button>צור צוות סוכנים (agent team) של שלושה חברים: product, engineer ו-marketing.
 המשימה: לתכנן השקה של [מוצר] בעוד חודש.
@@ -299,106 +300,122 @@ Find the 3 strongest reasons this idea will fail.</div>
 <section class="slide divider" data-mod="8">
   <div class="num">05</div>
   <h1>הוקים</h1>
-  <p class="lead">עד עכשיו ביקשנו יפה. מכאן אנחנו קובעים כללים שאי אפשר לעקוף.</p>
+  <p class="lead">הוק הוא פקודה שרצה אוטומטית בכל פעם שקורה משהו מסוים, למשל לפני ש-Claude שולח מייל. Claude לא יכול לדלג עליה.</p>
   <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>יש לנו צוות שעושה הרבה לבד. השאלה עכשיו: מי שומר עליו, ואיך אנחנו מאשרים בדיוק את מה שחשוב.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="8">
-  <div class="kicker"><span class="mod">המפה</span> · מי מתחיל את העבודה</div>
-  <h2>שלושה טריגרים</h2>
+  <div class="kicker"><span class="mod">המפה</span> · הוק, לולאה ומטרה</div>
+  <h2>שלוש דרכים להפעיל את Claude בלי לבקש כל פעם</h2>
   <div class="body">
     <div class="grid g3">
-      <div class="card acc"><div class="icon">🪝</div><h3>הוק</h3><p><strong>קורה אירוע</strong>, ופקודה רצה. למשל: Claude עומד לשלוח מייל.</p></div>
-      <div class="card"><div class="icon">⏰</div><h3>לולאה</h3><p><strong>עובר זמן</strong>, ובקשה רצה שוב. למשל: כל 10 דקות.</p></div>
-      <div class="card"><div class="icon">🎯</div><h3>מטרה</h3><p><strong>התנאי עוד לא מתקיים</strong>, אז Claude ממשיך לעבוד.</p></div>
+      <div class="card acc"><div class="icon">🪝</div><h3>הוק</h3><p>רץ <strong>כשקורה אירוע</strong>. דוגמה: לפני כל מייל ש-Claude שולח, בדוק למי הוא הולך.</p></div>
+      <div class="card"><div class="icon">⏰</div><h3>לולאה · <span class="en">/loop</span></h3><p>רצה <strong>כל פרק זמן קבוע</strong>. דוגמה: כל 10 דקות, בדוק אם הגיע מייל מלקוח.</p></div>
+      <div class="card"><div class="icon">🎯</div><h3>מטרה · <span class="en">/goal</span></h3><p>Claude ממשיך לעבוד <strong>עד שתנאי מתקיים</strong>. דוגמה: עד שלכל לקוח יש טיוטה.</p></div>
     </div>
-    <p class="lead mt">אירוע · זמן · תנאי</p>
+    <p class="lead mt">הוק = אירוע · לולאה = זמן · מטרה = תנאי</p>
   </div>
   <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>שלוש מילים לזכור: אירוע, זמן, תנאי.</li><li>מתחילים מהוק, כי הוא שומר על כל השאר. לולאה ומטרה נותנות ל-Claude לעבוד לבד, והוק מוודא שהוא לא עושה שטויות כשהוא לבד.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="8">
-  <div class="kicker"><span class="mod">הוק</span> · מה זה</div>
-  <h2>שלט מול מנעול</h2>
+  <div class="kicker"><span class="mod">הוק</span> · למה צריך את זה</div>
+  <h2>ההבדל בין בקשה ב-CLAUDE.md לבין הוק</h2>
   <div class="body">
     <div class="vs">
       <div class="vs-card">
         <div class="vs-label">CLAUDE.md</div>
-        <h3>״בבקשה אל תשלח מיילים בלי לשאול״</h3>
-        <p>בקשה. המודל קורא אותה, ובשיחה ארוכה הוא עלול לשכוח, או שסוכן-משנה בכלל לא ראה אותה.</p>
+        <h3>בקשה: ״אל תשלח מיילים בלי לשאול״</h3>
+        <p>Claude קורא את הבקשה ומשתדל לקיים אותה. אבל בשיחה ארוכה הוא עלול לשכוח, וסוכן-משנה אולי בכלל לא קיבל אותה.</p>
       </div>
       <div class="vs-arrow">←</div>
       <div class="vs-card dark">
         <div class="vs-label">הוק</div>
-        <h3>שומר בכניסה</h3>
-        <p>קוד שרץ אוטומטית ברגע קבוע. הוא לא חלק מהמודל, הוא רץ במחשב, ולכן Claude לא יכול להתווכח איתו.</p>
+        <h3>כלל: אין שליחה בלי אישור</h3>
+        <p>קוד שרץ במחשב, מחוץ ל-Claude, לפני כל שליחה. Claude לא מחליט אם להפעיל אותו, ולכן לא יכול לשכוח או לדלג.</p>
       </div>
     </div>
+    <p class="hint">⚡ מתי צריך הוק: כשטעות אחת עולה ביוקר. מייל ללקוח, מחיקת קובץ, שינוי בדוח שכבר נסגר.</p>
   </div>
   <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>המשפט לזכור: CLAUDE.md זה שלט, הוק זה מנעול.</li><li>דימוי: דלת אוטומטית בחנות. אף אחד לא מחליט לפתוח אותה בכל פעם. יש חיישן (האירוע) ויש כלל (הפקודה).</li><li>מתי צריך הוק: כל דבר שאם יקרה פעם אחת בטעות, זה כואב. מייל ללקוח, מחיקת קובץ, שינוי בדוח סגור.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="8">
-  <div class="kicker"><span class="mod">הוק</span> · איך זה עובד, צעד אחר צעד</div>
-  <h2>מה קורה בשנייה שלפני הפעולה</h2>
+  <div class="kicker"><span class="mod">הוק</span> · דוגמה: Claude רוצה לשלוח מייל</div>
+  <h2>איך הוק עובד, צעד אחר צעד</h2>
   <div class="body">
     <div class="flow g">
-      <div class="step"><b>1 · Claude מחליט</b><span>״אני שולח את המייל״</span></div><div class="arrow">←</div>
-      <div class="step"><b>2 · עצירה</b><span>Claude Code שולח להוק את הפרטים: איזה כלי, למי, מה</span></div><div class="arrow">←</div>
-      <div class="step"><b>3 · ההוק בודק</b><span>סקריפט קטן שאתם הגדרתם</span></div><div class="arrow">←</div>
-      <div class="step ro"><b>4 · החלטה</b><span>עבור, חסום, או שאל אותי</span></div>
+      <div class="step"><b>1 · Claude רוצה לפעול</b><span>למשל: לשלוח מייל</span></div><div class="arrow">←</div>
+      <div class="step"><b>2 · הפעולה נעצרת</b><span>ההוק מקבל את הפרטים: איזה כלי, למי, מה התוכן</span></div><div class="arrow">←</div>
+      <div class="step"><b>3 · ההוק בודק</b><span>סקריפט קצר שאתם (או Claude) כתבתם</span></div><div class="arrow">←</div>
+      <div class="step ro"><b>4 · ההוק מחליט</b><span>אחת משלוש תשובות ⬇</span></div>
     </div>
     <div class="grid g3 mt tight">
-      <div class="card"><h3>✅ עבור</h3><p>קוד יציאה 0. אין התנגדות, ממשיכים כרגיל.</p></div>
-      <div class="card"><h3>⛔ חסום</h3><p>קוד יציאה 2. ההסבר נשלח ל-Claude, והוא מחפש דרך אחרת.</p></div>
-      <div class="card acc"><h3>🙋 שאל אותי</h3><p>ההוק מחזיר <span class="en">"ask"</span>. קופץ חלון אישור, גם כשהכול אוטומטי.</p></div>
+      <div class="card"><h3>✅ להמשיך</h3><p>הסקריפט מסתיים בקוד 0. הפעולה ממשיכה כרגיל.</p></div>
+      <div class="card"><h3>⛔ לחסום</h3><p>הסקריפט מסתיים בקוד 2. הפעולה לא קורית, ו-Claude מקבל הסבר למה.</p></div>
+      <div class="card acc"><h3>🙋 לשאול אותי</h3><p>הסקריפט מחזיר <span class="en">"ask"</span>. קופץ לכם חלון: לאשר או לבטל.</p></div>
     </div>
   </div>
   <aside class="notes"><p class="time">⏱ כ-4 דק׳</p><ul><li>זה השקף החשוב ביותר על הוקים. עוברים לאט.</li><li>הפרטים מגיעים להוק כ-JSON: שם הכלי, והקלט שלו (נתיב הקובץ, הנמען, הפקודה). ההוק יכול לבדוק כל אחד מהם.</li><li>מאבטח בכניסה: ״עבור״ (0), ״עצור, ולא מכניסים בגלל...״ (2), או ״רגע, אני מתקשר למנהל״ (ask).</li><li>דקות חשובה: קוד 0 לא מאשר. הוא רק אומר ״אין התנגדות״, ותהליך ההרשאות הרגיל ממשיך.</li><li>כל קוד אחר (1, 3...) הוא שגיאה בהוק עצמו, והפעולה לא נחסמת. לכן חוסמים רק עם 2.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="8">
-  <div class="kicker"><span class="mod">הוק</span> · איפה כותבים ומה כותבים</div>
-  <h2>שלושה חלקים: מתי, על מה, מה לעשות</h2>
+  <div class="kicker"><span class="mod">הוק</span> · איך מגדירים הוק</div>
+  <h2>הגדרת הוק: מתי, על איזה כלי, ומה להריץ</h2>
   <div class="body">
     <div class="grid g2" style="align-items:center">
       <div class="code xs">.claude/settings.json
 {
   "hooks": {
-    "PreToolUse": [          ← מתי
+    "PreToolUse": [            ← 1
       {
-        "matcher": "Edit|Write",  ← על מה
+        "matcher": "Edit|Write",  ← 2
         "hooks": [{
           "type": "command",
-          "command": ".claude/hooks/guard.sh"  ← מה
+          "command": ".claude/hooks/guard.sh"  ← 3
         }]
       }
     ]
   }
 }</div>
-      <table class="cmp sm">
-        <tr><th>אירוע</th><th>מתי</th></tr>
-        <tr><td><span class="en">PreToolUse</span></td><td>לפני פעולה. היחיד שחוסם מראש</td></tr>
-        <tr><td><span class="en">PostToolUse</span></td><td>אחרי שפעולה הצליחה</td></tr>
-        <tr><td><span class="en">Notification</span></td><td>Claude מחכה לכם</td></tr>
-        <tr><td><span class="en">Stop</span></td><td>Claude רוצה לסיים</td></tr>
-        <tr><td><span class="en">SessionStart</span></td><td>תחילת שיחה</td></tr>
-      </table>
+      <div class="callouts">
+        <div class="callout"><strong>1 · מתי ההוק רץ</strong><span><span class="en">PreToolUse</span> = רגע לפני ש-Claude מפעיל כלי.</span></div>
+        <div class="callout"><strong>2 · על איזה כלי</strong><span><span class="en">Edit|Write</span> = רק כשהוא עורך קובץ או כותב קובץ חדש.</span></div>
+        <div class="callout"><strong>3 · מה להריץ</strong><span>הסקריפט <span class="en">guard.sh</span>. הוא בודק את הפרטים ומחליט: להמשיך, לחסום או לשאול.</span></div>
+      </div>
     </div>
-    <p class="hint">⚡ <span class="en">.claude/settings.json</span> = לפרויקט הזה (ומשותף עם הצוות). <span class="en">~/.claude/settings.json</span> = לכל הפרויקטים שלכם. לא צריך לזכור את המבנה: מבקשים מ-Claude לכתוב, וקוראים.</p>
+    <div class="formula mt"><b>בעברית פשוטה:</b> ״לפני ש-Claude עורך או כותב קובץ, הרץ את guard.sh״</div>
+    <p class="hint">⚡ לא צריך לכתוב את זה לבד: מבקשים מ-Claude ״צור הוק ש...״, קוראים מה הוא כתב, ובודקים עם <span class="en">/hooks</span> שההוק נקלט.</p>
   </div>
   <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>matcher הוא שם הכלי, ואפשר להשתמש ב-| (״או״) או בתבנית. matcher ריק = כל הכלים. זו מלכודת: matcher ריק עם חסימה חוסם הכול.</li><li>כלים של MCP נקראים בתבנית mcp__שם-החיבור__שם-הכלי. ככה אפשר לתפוס, למשל, כל כלי שליחה של Gmail (בשקף הבא).</li><li>/hooks מציג את כל ההוקים שמוגדרים כרגע. ככה בודקים שהוק נקלט.</li><li>בטיחות: הוק רץ עם ההרשאות שלכם. קוראים לפני שמוסיפים, ובודקים .claude/settings.json בכל פרויקט שמורידים מאחרים.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="8">
+  <div class="kicker"><span class="mod">הוק</span> · החלק הראשון: מתי ההוק רץ</div>
+  <h2>על אילו אירועים אפשר להפעיל הוק</h2>
+  <div class="body">
+    <table class="cmp">
+      <tr><th>אירוע</th><th>מתי הוא רץ</th><th>דוגמה לשימוש</th></tr>
+      <tr><td><span class="en">PreToolUse</span></td><td>רגע לפני ש-Claude מפעיל כלי. <strong>רק הוא יכול לחסום</strong></td><td>לחסום עריכה של חוזים חתומים</td></tr>
+      <tr><td><span class="en">PostToolUse</span></td><td>אחרי שכלי סיים בהצלחה</td><td>להריץ בדיקות אחרי כל שינוי בקוד</td></tr>
+      <tr><td><span class="en">Notification</span></td><td>כש-Claude מחכה לאישור או לתשובה שלכם</td><td>התראה על המסך או בסלאק</td></tr>
+      <tr><td><span class="en">Stop</span></td><td>כש-Claude מסיים לענות</td><td>לוודא שהבדיקות עוברות לפני שהוא מסיים</td></tr>
+      <tr><td><span class="en">SessionStart</span></td><td>כשנפתחת שיחה חדשה</td><td>לטעון את משימות היום מ-monday</td></tr>
+    </table>
+    <p class="hint">⚡ איפה שומרים: <span class="en">.claude/settings.json</span> = רק לפרויקט הזה (ומשותף עם הצוות). <span class="en">~/.claude/settings.json</span> = לכל הפרויקטים שלכם.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>ברוב המקרים משתמשים ב-PreToolUse (כדי לחסום או לבקש אישור) וב-Notification (כדי לא לפספס כש-Claude מחכה).</li><li>Stop הוא הבסיס של /goal: כש-Claude רוצה לסיים, בודקים אם התנאי התקיים.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="8">
   <div class="kicker"><span class="mod">הוק</span> · דוגמאות שבאמת משתמשים בהן</div>
-  <h2>ארבעה הוקים ששווה להכיר</h2>
+  <h2>ארבע דוגמאות להוקים נפוצים</h2>
   <div class="body">
     <div class="ex-grid">
-      <div class="ex"><span class="tag">PreToolUse</span><b>🛡️ שומר קבצים</b><span>חוסם עריכה של קבצי מקור, חוזים או ‎.env. גם סוכן עם Write לא יכול לגעת בהם.</span></div>
-      <div class="ex"><span class="tag">PreToolUse</span><b>⛔ בלם חירום</b><span>חוסם פקודות מסוכנות כמו מחיקה של תיקייה שלמה, או push ישר ל-main.</span></div>
-      <div class="ex"><span class="tag">Notification</span><b>🔔 ״אני מחכה לך״</b><span>התראה במחשב כש-Claude צריך אישור. עובדים בחלון אחר בשקט.</span></div>
-      <div class="ex"><span class="tag">Stop</span><b>✅ לא מסיימים עם באגים</b><span>כש-Claude רוצה לסיים, מריצים בדיקות. נכשלו? הוא ממשיך לתקן.</span></div>
+      <div class="ex"><span class="tag">PreToolUse</span><b>🛡️ שומר קבצים</b><span>חוסם כל עריכה של קבצים רגישים: חוזים, ‎.env, קבצי מקור. עובד גם על סוכני-משנה.</span></div>
+      <div class="ex"><span class="tag">PreToolUse</span><b>⛔ בלם חירום</b><span>חוסם פקודות הרסניות: מחיקת תיקייה שלמה, או push ישר ל-main.</span></div>
+      <div class="ex"><span class="tag">Notification</span><b>🔔 התראה כש-Claude מחכה</b><span>קופצת התראה במחשב כשהוא צריך אישור, כך שאפשר לעבוד בינתיים בחלון אחר.</span></div>
+      <div class="ex"><span class="tag">Stop</span><b>✅ בדיקות לפני סיום</b><span>כש-Claude רוצה לסיים, הבדיקות רצות. אם הן נכשלו, הוא ממשיך לתקן.</span></div>
     </div>
   </div>
   <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>ארבע דוגמאות, ארבעה אירועים. כל אחת פותרת בעיה אמיתית.</li><li>בלם חירום הכי חשוב כשנותנים ל-Claude לעבוד לבד (בלולאה, במטרה, בתזמון או בענן). אין מי שיעצור אותו בזמן אמת.</li><li>Stop הוא הבסיס של /goal, שנראה בהמשך.</li></ul></aside>
@@ -406,7 +423,7 @@ Find the 3 strongest reasons this idea will fail.</div>
 
 <section class="slide" data-mod="8">
   <div class="kicker"><span class="mod">הוק + MCP</span> · שום מייל לא יוצא בלי שאישרתי</div>
-  <h2>חלון אישור לפני כל מייל</h2>
+  <h2>הוק + MCP: חלון אישור לפני כל מייל שיוצא</h2>
   <div class="body">
     <div class="grid g2" style="align-items:center">
       <div class="code xs">.claude/settings.json
@@ -424,9 +441,9 @@ echo '{"hookSpecificOutput": {
     "Outgoing email: check recipient and text"
 }}'</div>
       <div class="callouts">
-        <div class="callout"><strong>🎯 על מה</strong><span>כל כלי של Gmail ששולח, עונה או מעביר מייל.</span></div>
-        <div class="callout"><strong>🙋 מה קורה</strong><span>חלון אישור עם הנמען, הנושא והגוף. אתם מאשרים או עוצרים.</span></div>
-        <div class="callout"><strong>💪 למה זה חזק</strong><span>עובד גם במצב אוטומטי, גם בסוכן-משנה, וגם במשימה מתוזמנת.</span></div>
+        <div class="callout"><strong>🎯 על איזה כלי</strong><span>כל כלי של Gmail ששמו כולל send, reply או forward.</span></div>
+        <div class="callout"><strong>🙋 מה קורה</strong><span>לפני השליחה קופץ חלון עם הנמען, הנושא והתוכן. לוחצים ״אשר״ או ״בטל״.</span></div>
+        <div class="callout"><strong>💪 איפה זה עובד</strong><span>בכל מצב: גם במצב אוטומטי, גם בסוכן-משנה וגם במשימה מתוזמנת.</span></div>
       </div>
     </div>
   </div>
@@ -435,15 +452,15 @@ echo '{"hookSpecificOutput": {
 
 <section class="slide" data-mod="8">
   <div class="kicker"><span class="mod">הוק</span> · מהחיים האמיתיים</div>
-  <h2>כלל אחד, שקט נפשי</h2>
+  <h2>דוגמאות להוקים מהעבודה</h2>
   <div class="body">
     <div class="ex-grid g3x tight">
-      <div class="ex"><span class="tag">כספים</span><b>🔒 תקופה סגורה</b><span>חוסם עריכה של קבצי חודש שכבר נסגר בספרים.</span></div>
-      <div class="ex"><span class="tag">ביקורת</span><b>📒 יומן פעולות</b><span>כל פעולה של Claude נרשמת לקובץ: מי, מה, מתי. נוח לביקורת ול-SOX.</span></div>
-      <div class="ex"><span class="tag">לקוחות</span><b>✉️ אישור מייל החוצה</b><span>חלון אישור לכל מייל לכתובת מחוץ לחברה.</span></div>
-      <div class="ex"><span class="tag">משפטי</span><b>📑 חוזים חתומים</b><span>אסור לשנות או למחוק קבצים בתיקיית signed/.</span></div>
-      <div class="ex"><span class="tag">פיתוח</span><b>🧪 בדיקות אחרי עריכה</b><span>אחרי כל שינוי בקוד, הבדיקות רצות לבד.</span></div>
-      <div class="ex"><span class="tag">אישי</span><b>📱 התראה לטלפון</b><span>הודעה בסלאק כש-Claude תקוע ומחכה לכם.</span></div>
+      <div class="ex"><span class="tag">כספים</span><b>🔒 תקופה סגורה</b><span>הוק PreToolUse חוסם עריכה של קבצים בתיקייה של חודש שכבר נסגר.</span></div>
+      <div class="ex"><span class="tag">ביקורת</span><b>📒 יומן פעולות</b><span>הוק PostToolUse רושם כל פעולה של Claude לקובץ: מה, על איזה קובץ, ומתי. שימושי לביקורת ול-SOX.</span></div>
+      <div class="ex"><span class="tag">לקוחות</span><b>✉️ אישור מייל החוצה</b><span>הוק PreToolUse עם ask: חלון אישור לכל מייל לכתובת מחוץ לחברה.</span></div>
+      <div class="ex"><span class="tag">משפטי</span><b>📑 חוזים חתומים</b><span>הוק PreToolUse חוסם שינוי או מחיקה של קבצים בתיקייה signed/.</span></div>
+      <div class="ex"><span class="tag">פיתוח</span><b>🧪 בדיקות אחרי עריכה</b><span>הוק PostToolUse מריץ את הבדיקות אחרי כל שינוי בקוד.</span></div>
+      <div class="ex"><span class="tag">אישי</span><b>📱 התראה לטלפון</b><span>הוק Notification שולח לכם הודעה בסלאק כש-Claude מחכה לתשובה.</span></div>
     </div>
   </div>
   <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>שואלים את הקהל: מה הדבר האחד שאסור ש-Claude יעשה בעבודה שלכם, אפילו פעם אחת? זה ההוק הראשון שלכם.</li><li>יומן הפעולות הוא הוק PostToolUse שכותב שורה לקובץ אחרי כל פעולה. בארגונים עם דרישות ביקורת זה שימושי מאוד.</li></ul></aside>
@@ -451,7 +468,7 @@ echo '{"hookSpecificOutput": {
 
 <section class="slide workshop" data-mod="8">
   <div class="kicker"><span class="badge work">תרגיל</span> · שלושה הוקים, מהקל לחזק</div>
-  <h2>בונים הוקים ובודקים שהם עובדים</h2>
+  <h2>תרגיל: בונים שלושה הוקים ובודקים שהם עובדים</h2>
   <div class="body pc">
     <div class="lbl">1 · התראה כשמחכים לי</div>
     <div class="code he xs"><button class="copy">העתק</button>הוסף לקובץ ההגדרות האישי שלי (~/.claude/settings.json) הוק Notification שמציג התראה על המסך "Claude needs your attention". המחשב שלי: [Mac / Windows]. אל תמחק הגדרות קיימות, ועצור כדי שאראה.</div>
@@ -467,14 +484,15 @@ echo '{"hookSpecificOutput": {
 <section class="slide divider" data-mod="8">
   <div class="num">06</div>
   <h1>לולאות ומטרות</h1>
-  <p class="lead">לולאה חוזרת לפי שעון. מטרה ממשיכה עד שהעבודה באמת גמורה.</p>
+  <p class="lead"><span class="en">/loop</span> מריץ בקשה שוב ושוב, כל פרק זמן קבוע. <span class="en">/goal</span> גורם ל-Claude להמשיך לעבוד עד שתנאי שהגדרתם מתקיים.</p>
   <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>עכשיו כשיש שומר (הוק), אפשר לתת ל-Claude לעבוד לבד לאורך זמן.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="8">
   <div class="kicker"><span class="mod">לולאה</span> · <span class="en">/loop</span></div>
-  <h2>לחזור על בקשה לפי שעון</h2>
+  <h2><span class="en">/loop</span>: להריץ בקשה כל כמה דקות</h2>
   <div class="body">
+    <div class="formula"><b>/loop</b> [כל כמה זמן: 10m, 1h] [מה לעשות בכל פעם]</div>
     <div class="ex-grid">
       <div class="ex"><span class="tag">/loop 10m</span><b>📥 מה חדש בתיקייה</b><span>״בדוק אם נוספו קבצים ל-inbox/, סכם כל אחד בשורה, ואם אין חדש כתוב ׳אין חדש׳״.</span></div>
       <div class="ex"><span class="tag">/loop 15m</span><b>🧪 שומר הבדיקות</b><span>״בדוק את הבדיקות האוטומטיות של ה-PR שלי. נכשלו? תקן ודחוף״.</span></div>
@@ -488,7 +506,7 @@ echo '{"hookSpecificOutput": {
 
 <section class="slide" data-mod="8">
   <div class="kicker"><span class="mod">לולאה</span> · מהחיים, ותרגיל</div>
-  <h2>מי צריך לבדוק כל עשר דקות?</h2>
+  <h2><span class="en">/loop</span>: מתי משתמשים, ותרגיל</h2>
   <div class="body pc">
     <div class="ex-grid g3x tight">
       <div class="ex"><b>🚀 פריסה לאוויר</b><span>״האתר עלה? יש שגיאות בלוג?״ עד שהכול ירוק.</span></div>
@@ -505,17 +523,17 @@ echo '{"hookSpecificOutput": {
 
 <section class="slide" data-mod="8">
   <div class="kicker"><span class="mod">מטרה</span> · <span class="en">/goal</span></div>
-  <h2>להמשיך עד שזה באמת גמור</h2>
+  <h2><span class="en">/goal</span>: Claude ממשיך עד שהתנאי מתקיים</h2>
   <div class="body">
     <div class="flow g">
-      <div class="step"><b>כותבים תנאי</b><span>משהו שאפשר להוכיח</span></div><div class="arrow">←</div>
-      <div class="step"><b>Claude עובד</b><span>תור אחרי תור, בלי שתבקשו</span></div><div class="arrow">←</div>
-      <div class="step"><b>שופט קטן בודק</b><span>אחרי כל תור: התקיים?</span></div><div class="arrow">←</div>
-      <div class="step ro"><b>נסגר</b><span>כן: סיום. לא: ממשיכים</span></div>
+      <div class="step"><b>1 · כותבים תנאי</b><span>משהו שאפשר לבדוק: קובץ, מספר, רשימה</span></div><div class="arrow">←</div>
+      <div class="step"><b>2 · Claude עובד</b><span>שלב אחרי שלב, בלי לחכות לכם</span></div><div class="arrow">←</div>
+      <div class="step"><b>3 · בדיקה אוטומטית</b><span>בסוף כל שלב: התנאי התקיים?</span></div><div class="arrow">←</div>
+      <div class="step ro"><b>4 · סיום</b><span>כן: Claude עוצר. לא: ממשיך לעבוד</span></div>
     </div>
     <div class="grid g2 mt">
-      <div class="card"><h3>❌ עמום</h3><p>״/goal שהקוד יהיה טוב״. איך השופט יודע? אין מה לבדוק.</p></div>
-      <div class="card acc"><h3>✅ חד</h3><p>״/goal כל הבדיקות בתיקייה tests/ עוברות, בלי לשנות את הבדיקות עצמן, או עצור אחרי 10 תורות״</p></div>
+      <div class="card"><h3>❌ תנאי עמום</h3><p>״/goal שהקוד יהיה טוב״. אי אפשר לבדוק מה זה ״טוב״, אז אין מתי לעצור.</p></div>
+      <div class="card acc"><h3>✅ תנאי ברור</h3><p>״/goal כל הבדיקות בתיקייה tests/ עוברות, בלי לשנות את הבדיקות עצמן, או עצור אחרי 10 תורות״</p></div>
     </div>
   </div>
   <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>/goal מגדיר תנאי סיום ו-Claude ממשיך לעבוד בלי שתבקשו בכל צעד. מאחורי הקלעים זה הוק על האירוע Stop: כש-Claude רוצה לסיים, שופט קטן בודק אם התנאי התקיים.</li><li>שלוש תוצאות: לא התקיים (Claude ממשיך עם הסיבה כהנחיה), התקיים (נסגר), בלתי אפשרי (נסגר עם הסבר).</li><li>במצב רגיל Claude עדיין שואל הרשאות. כדי שיעבוד בלי נוכחות: מצב אוטומטי, ועם הוקים ששומרים.</li></ul></aside>
@@ -523,23 +541,23 @@ echo '{"hookSpecificOutput": {
 
 <section class="slide" data-mod="8">
   <div class="kicker"><span class="mod">מטרה</span> · איך כותבים תנאי טוב</div>
-  <h2>ארבעה חלקים, נוסחה אחת</h2>
+  <h2>איך כותבים תנאי טוב ל-<span class="en">/goal</span></h2>
   <div class="body">
     <div class="grid g4 tight">
-      <div class="card"><div class="icon">🏁</div><h3>מצב סופי</h3><p>מה קיים בסוף. קובץ, רשימה, מספר.</p></div>
-      <div class="card"><div class="icon">🔎</div><h3>הוכחה</h3><p>מה Claude יציג כדי להראות שזה נכון.</p></div>
-      <div class="card"><div class="icon">🚧</div><h3>גבולות</h3><p>מה אסור לשנות בדרך.</p></div>
-      <div class="card"><div class="icon">⏱</div><h3>עצירה</h3><p>״או עצור אחרי N תורות״.</p></div>
+      <div class="card"><div class="icon">🏁</div><h3>מצב סופי</h3><p>מה צריך להיות קיים בסוף. דוגמה: קובץ טיוטה לכל לקוח.</p></div>
+      <div class="card"><div class="icon">🔎</div><h3>הוכחה</h3><p>מה Claude יציג כדי להראות שזה נכון. דוגמה: טבלה של לקוח מול קובץ.</p></div>
+      <div class="card"><div class="icon">🚧</div><h3>גבולות</h3><p>מה אסור לעשות בדרך. דוגמה: בלי לשלוח מיילים.</p></div>
+      <div class="card"><div class="icon">⏱</div><h3>עצירה</h3><p>מתי לוותר. דוגמה: ״או עצור אחרי 10 תורות״.</p></div>
     </div>
     <div class="formula mt"><b>/goal</b> [מצב סופי], <b>והצג</b> [הוכחה], <b>בלי</b> [מה אסור], <b>או עצור אחרי</b> [N] תורות</div>
-    <p class="hint">⚠️ השופט לא פותח קבצים. הוא קורא רק מה ש-Claude הראה בשיחה. לכן ״והצג...״ הוא החלק שהכי שוכחים, והכי חשוב.</p>
+    <p class="hint">⚠️ הבדיקה האוטומטית לא פותחת קבצים. היא קוראת רק מה ש-Claude כתב בשיחה. לכן חייבים ״והצג...״: בלי זה היא לא יודעת אם התנאי התקיים.</p>
   </div>
   <aside class="notes"><p class="time">⏱ כ-4 דק׳</p><ul><li>מצב סופי: בלי מילים כמו ״טוב״, ״יפה״, ״מלא״. במקומן: מספרים, רשימות, קבצים שקיימים.</li><li>הוכחה: ״הצג את פלט הבדיקות״, ״הצג טבלה של כל לקוח מול שם הקובץ״, ״הצג את הסכום הכולל״. אם Claude לא מראה, השופט לא יודע.</li><li>גבולות: ״בלי לשנות את הבדיקות״, ״בלי לשלוח מיילים״, ״בלי לגעת בקבצי המקור״. בלעדיהם Claude עלול ״לרמות״: למשל למחוק בדיקה שנכשלת.</li><li>עצירה: תמיד. בלי גבול, משימה בלתי אפשרית עלולה לרוץ זמן רב ולצרוך הרבה.</li><li>טיפים: מטרה אחת בכל פעם. /goal לבד מציג את הסיבה האחרונה של השופט, וזה הכלי הכי טוב להבין למה מטרה לא נסגרת. /goal clear מבטל.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="8">
   <div class="kicker"><span class="mod">מטרה</span> · מהחיים האמיתיים</div>
-  <h2>מטרות טובות, מכל תחום</h2>
+  <h2>דוגמאות ל-<span class="en">/goal</span> מתחומים שונים</h2>
   <div class="body">
     <table class="cmp sm">
       <tr><th>תחום</th><th>המטרה</th></tr>
@@ -556,21 +574,21 @@ echo '{"hookSpecificOutput": {
 
 <section class="slide workshop" data-mod="8">
   <div class="kicker"><span class="badge work">תרגיל</span> · מטרה מקצה לקצה</div>
-  <h2>עשרה לקוחות, עשר טיוטות</h2>
+  <h2>תרגיל: <span class="en">/goal</span> שכותב טיוטה לכל לקוח</h2>
   <div class="body pc">
     <div class="lbl">1 · מכינים חומר</div>
     <div class="code he xs"><button class="copy">העתק</button>צור קובץ customers.csv עם 10 לקוחות לדוגמה: שם, חברה, ונושא פתוח אחד (למשל חשבונית באיחור, חידוש חוזה, שאלה על מחיר). צור גם תיקייה ריקה drafts/.</div>
     <div class="lbl">2 · המטרה</div>
     <div class="code he xs"><button class="copy">העתק</button>/goal בתיקייה drafts/ יש קובץ טיוטה לכל לקוח ב-customers.csv. כל טיוטה פונה ללקוח בשמו, מתייחסת לנושא הפתוח שלו, ואורכה עד 120 מילים. הצג טבלה של כל לקוח מול שם הקובץ ומספר המילים. בלי לשנות את customers.csv ובלי לשלוח כלום, או עצור אחרי 10 תורות.</div>
-    <div class="lbl">3 · בודקים</div>
+    <div class="lbl">3 · בודקים: <span class="en">/goal</span> בלי טקסט מראה אם התנאי התקיים, ולמה</div>
     <div class="code he xs"><button class="copy">העתק</button>/goal</div>
   </div>
   <aside class="notes"><p class="time">⏱ כ-8 דק׳</p><ul><li>שלב 3 (/goal לבד) מציג את המצב ואת הנימוק של השופט. מראים לקהל מה הוא כתב.</li><li>ניסוי משלים: מריצים את אותה מטרה בלי ״הצג טבלה״. לפעמים השופט לא בטוח ו-Claude ממשיך סתם. זה מוכיח למה ההוכחה חשובה.</li><li>מי שסיים: לשנות את התנאי לעד 80 מילים ולראות ש-Claude מתקן את הטיוטות הארוכות.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="8">
-  <div class="kicker"><span class="mod">מסכמים</span> · איזה כלי בוחרים</div>
-  <h2>אני רוצה ש...</h2>
+  <div class="kicker"><span class="mod">מסכמים</span> · הוק, לולאה, מטרה ותזמון</div>
+  <h2>סיכום: איזה כלי מתאים למה</h2>
   <div class="body">
     <table class="cmp">
       <tr><th>אני רוצה ש...</th><th>הכלי</th></tr>
@@ -588,13 +606,13 @@ echo '{"hookSpecificOutput": {
 <section class="slide divider" data-mod="3">
   <div class="num">07</div>
   <h1>Schedule</h1>
-  <p class="lead">לולאה שלא צריכה אתכם: רצה לפי לוח זמנים, גם כשהחלון סגור.</p>
+  <p class="lead">משימה מתוזמנת היא בקשה שרצה לבד לפי לוח זמנים (למשל כל בוקר ב-8:47), גם כשהחלון סגור.</p>
   <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>לולאה היא ״כל עוד אני פה״. תזמון הוא ״כל יום ב-8:00, לא משנה איפה אני״.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="3">
   <div class="kicker"><span class="mod">Schedule</span> · שלוש רמות</div>
-  <h2>איפה זה רץ כשאתם לא שם</h2>
+  <h2>שלוש אפשרויות לתזמון, ומה ההבדל ביניהן</h2>
   <div class="body">
     <table class="cmp">
       <tr><th></th><th><span class="en">/loop</span></th><th>משימה באפליקציה</th><th>משימה בענן</th></tr>
@@ -611,7 +629,7 @@ echo '{"hookSpecificOutput": {
 
 <section class="slide" data-mod="3">
   <div class="kicker"><span class="mod">Schedule</span> · איך יוצרים, ומה חשוב לדעת</div>
-  <h2>משימה מתוזמנת טובה</h2>
+  <h2>איך יוצרים משימה מתוזמנת, ומה לכתוב בה</h2>
   <div class="body">
     <div class="grid g2">
       <div class="card">
@@ -625,11 +643,11 @@ echo '{"hookSpecificOutput": {
       <div class="card acc">
         <h3>חמישה כללים</h3>
         <ul class="clean">
-          <li>בקשה שעומדת בפני עצמה: כל הרצה מתחילה מאפס</li>
-          <li>להגיד לאן התוצאה הולכת: סלאק, מייל, בורד</li>
-          <li>דקה לא עגולה: 8:47 ולא 9:00</li>
-          <li>הוק אישור לכל פעולה בלתי הפיכה</li>
-          <li>לבדוק את ההרצה הראשונה</li>
+          <li>כתבו את הבקשה כמו לעובד חדש: היא לא זוכרת את השיחה</li>
+          <li>כתבו לאן לשלוח את התוצאה: סלאק, מייל או בורד</li>
+          <li>בחרו דקה לא עגולה (8:47, לא 9:00) כדי להימנע מעומס</li>
+          <li>הוסיפו הוק אישור לכל פעולה שאי אפשר לבטל</li>
+          <li>בדקו את ההרצה הראשונה: ״הרץ עכשיו פעם אחת״</li>
         </ul>
       </div>
     </div>
@@ -639,7 +657,7 @@ echo '{"hookSpecificOutput": {
 
 <section class="slide" data-mod="3">
   <div class="kicker"><span class="mod">Schedule</span> · מהחיים האמיתיים</div>
-  <h2>מה כדאי לתזמן</h2>
+  <h2>דוגמאות למשימות מתוזמנות</h2>
   <div class="body">
     <div class="ex-grid g3x tight">
       <div class="ex"><span class="tag">כל בוקר 10:00</span><b>☕ תקציר יומי</b><span>סלאק ו-monday מאתמול, רק מה שרלוונטי לי, בהודעה פרטית.</span></div>
@@ -655,7 +673,7 @@ echo '{"hookSpecificOutput": {
 
 <section class="slide workshop" data-mod="3">
   <div class="kicker"><span class="badge work">תרגיל</span> · מתזכורת למשימה קבועה</div>
-  <h2>המשימה המתוזמנת הראשונה שלכם</h2>
+  <h2>תרגיל: יוצרים משימה מתוזמנת ראשונה</h2>
   <div class="body pc">
     <div class="lbl">1 · חימום: תזכורת חד-פעמית</div>
     <div class="code he xs"><button class="copy">העתק</button>תזכיר לי בעוד 2 דקות לקום ולשתות מים.</div>
@@ -671,32 +689,32 @@ echo '{"hookSpecificOutput": {
 <section class="slide divider" data-mod="2">
   <div class="num">08</div>
   <h1>מעבר לענן</h1>
-  <p class="lead">אותו Claude, אותם סוכנים והוקים. רק שהמחשב הוא כבר לא שלכם.</p>
+  <p class="lead">במקום ש-Claude ירוץ על הלפטופ שלכם, הוא רץ על מחשב של Anthropic, וממשיך לעבוד גם כשהלפטופ סגור.</p>
   <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>עד עכשיו הכול רץ על הלפטופ. בענן הוא רץ במכונה זמנית אצל Anthropic, ואתם יכולים לסגור את המחשב ולהמשיך מהטלפון.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="2">
   <div class="kicker"><span class="mod">ענן</span> · קודם כול, מה זה בכלל</div>
-  <h2>עובד עם משרד משלו</h2>
+  <h2>Claude במחשב שלכם מול Claude בענן</h2>
   <div class="body">
     <div class="vs">
       <div class="vs-card">
         <div class="vs-label">עד עכשיו: במחשב שלכם</div>
-        <h3>עובד שיושב ליד השולחן שלכם</h3>
-        <p>משתמש במחשב שלכם ובקבצים שלכם. כשאתם סוגרים את הלפטופ והולכים הביתה, גם הוא הולך.</p>
+        <h3>Claude רץ על הלפטופ</h3>
+        <p>עובד על הקבצים שבמחשב שלכם. סגרתם את הלפטופ? העבודה נעצרת.</p>
       </div>
       <div class="vs-arrow">←</div>
       <div class="vs-card dark">
         <div class="vs-label">בענן</div>
-        <h3>עובד עם משרד ומחשב משלו</h3>
-        <p>מקבל עותק של הפרויקט, עובד לבד, ומחזיר תוצאה. אתם יכולים ללכת הביתה ולבדוק מהטלפון.</p>
+        <h3>Claude רץ על מחשב של Anthropic</h3>
+        <p>מקבל עותק של הפרויקט מ-GitHub, עובד שם, ושולח לכם את התוצאה. אפשר לסגור את הלפטופ ולבדוק מהטלפון.</p>
       </div>
     </div>
     <div class="flow g mt">
       <div class="step"><b>💻 הפרויקט</b><span>אצלכם</span></div><div class="arrow">←</div>
       <div class="step"><b>📦 GitHub</b><span>העותק המשותף</span></div><div class="arrow">←</div>
       <div class="step"><b>☁️ מחשב בענן</b><span>Claude עובד שם</span></div><div class="arrow">←</div>
-      <div class="step ro"><b>📬 תוצאה</b><span>שינוי לאישור, או הודעה</span></div>
+      <div class="step ro"><b>📬 תוצאה</b><span>הצעת שינוי (PR) לאישור, או הודעה בסלאק</span></div>
     </div>
   </div>
   <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>זה שקף ההקדמה: בלי מונחים טכניים. רק ״המחשב של מי?״.</li><li>הנקודה המרכזית: Claude בענן לא רואה את המחשב שלכם. הוא רואה רק מה שהעליתם ל-GitHub, ומה שחיברתם (MCPים).</li><li>התוצאה חוזרת כהצעת שינוי (Pull Request) שאתם מאשרים, או כהודעה בסלאק או במייל.</li></ul></aside>
@@ -704,7 +722,7 @@ echo '{"hookSpecificOutput": {
 
 <section class="slide" data-mod="2">
   <div class="kicker"><span class="mod">ענן</span> · יתרונות וחסרונות</div>
-  <h2>מתי זה שווה את זה</h2>
+  <h2>יתרונות וחסרונות של עבודה בענן</h2>
   <div class="body">
     <div class="grid g2">
       <div class="card"><h3>👍 יתרונות</h3>
@@ -726,18 +744,19 @@ echo '{"hookSpecificOutput": {
         </ul>
       </div>
     </div>
+    <p class="hint">⚡ משימה קצרה תוך כדי עבודה ← במחשב שלכם. משימה ארוכה, מתוזמנת, או כמה במקביל ← בענן.</p>
   </div>
   <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>כלל אצבע: משימה קצרה בזמן שאתם עובדים ← מקומי. משימה ארוכה, מתוזמנת, או כמה במקביל ← ענן.</li><li>הבידוד הוא יתרון אבטחה אמיתי: גם אם משהו משתבש, הוא קורה במכונה זמנית ולא במחשב שלכם.</li><li>הרשת המוגבלת מרגישה כמו חיסרון, אבל היא בעצם עוד מנעול. Claude לא יכול לשלוח מידע לאתר שלא אישרתם.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="2">
   <div class="kicker"><span class="mod">ענן</span> · מה מגדירים</div>
-  <h2>שלושה דברים להגדיר, פעם אחת</h2>
+  <h2>מה צריך להגדיר כדי לעבוד בענן (פעם אחת)</h2>
   <div class="body">
     <div class="grid g3">
-      <div class="card"><div class="icon">📦</div><h3>הפרויקט</h3><p>ב-GitHub, כולל התיקייה ‎.claude/ עם הסוכנים, ה-Skills וההוקים.</p></div>
-      <div class="card"><div class="icon">🌐</div><h3>לאן מותר לגשת</h3><p>רשימת אתרים מותרים. אתר חדש? מוסיפים ב-Allowed domains.</p></div>
-      <div class="card"><div class="icon">🔑</div><h3>הכנה וסודות</h3><p>סקריפט שמתקין כלים, ומפתחות שנשמרים בהגדרות. לא בקוד ולא בצ׳אט.</p></div>
+      <div class="card"><div class="icon">📦</div><h3>הפרויקט ב-GitHub</h3><p>כולל התיקייה ‎.claude/. בלעדיה, בענן לא יהיו הסוכנים וההוקים שלכם.</p></div>
+      <div class="card"><div class="icon">🌐</div><h3>רשימת אתרים מותרים</h3><p>בענן Claude ניגש רק לאתרים שאישרתם. אתר חדש מוסיפים בהגדרות הסביבה.</p></div>
+      <div class="card"><div class="icon">🔑</div><h3>התקנות ומפתחות</h3><p>סקריפט שמתקין כלים בתחילת כל סשן, ומפתחות API שנשמרים בהגדרות. לא בקוד ולא בצ׳אט.</p></div>
     </div>
     <div class="example mt"><div class="who">קרה לי בהכנה לשיעור הזה</div><p>ביקשתי מ-Claude בענן לקרוא אתר, והוא נחסם כי האתר לא היה ברשימה המותרת. הוספתי את הדומיין בהגדרות, וזה עבד. דקה אחת.</p></div>
   </div>
@@ -746,7 +765,7 @@ echo '{"hookSpecificOutput": {
 
 <section class="slide workshop" data-mod="2">
   <div class="kicker"><span class="badge work">איך עוברים</span> · ארבעה צעדים</div>
-  <h2>מהלפטופ לענן</h2>
+  <h2>איך עוברים לענן: ארבעה צעדים</h2>
   <div class="body">
     <ol class="steps">
       <li>מעלים את הפרויקט ל-GitHub, <strong>כולל התיקייה ‎.claude/</strong></li>
@@ -761,7 +780,7 @@ echo '{"hookSpecificOutput": {
 
 <section class="slide workshop" data-mod="2">
   <div class="kicker"><span class="badge work">תרגיל</span> · בסשן בענן</div>
-  <h2>מכירים את המשרד החדש</h2>
+  <h2>תרגיל: סשן ראשון בענן</h2>
   <div class="body pc">
     <div class="lbl">1 · איפה אני</div>
     <div class="code he xs"><button class="copy">העתק</button>תסביר לי באיזו סביבה אתה רץ: אילו ריפואים יש לך, לאילו אתרים מותר לך לגשת, אילו כלים מותקנים, ומה לא תוכל לעשות כאן לעומת המחשב שלי.</div>
@@ -775,7 +794,7 @@ echo '{"hookSpecificOutput": {
 
 <section class="slide" data-mod="2">
   <div class="kicker"><span class="mod">הכול ביחד</span> · מה שלמדנו היום, בתהליך אחד</div>
-  <h2>רץ כשאתם ישנים</h2>
+  <h2>הכול ביחד: תהליך אחד שרץ לבד כל בוקר</h2>
   <div class="body">
     <div class="flow g">
       <div class="step reveal"><b>⏰ Schedule</b><span>כל בוקר ב-07:30, בענן</span></div><div class="arrow">←</div>
@@ -793,11 +812,11 @@ echo '{"hookSpecificOutput": {
 
 <section class="slide" data-mod="8">
   <div class="kicker"><span class="badge flash">Flashcards</span> · לחצו על כרטיס כדי להפוך</div>
-  <h2>בודקים שזה נקלט</h2>
+  <h2>חזרה: מה זוכרים?</h2>
   <div class="flash-grid">
-    <div class="fc"><div class="in"><div class="f">MCP</div><div class="b">תקע אחיד שמחבר את Claude לשירותים. כמה תקעים = בקשה אחת על כמה מערכות.</div></div></div>
+    <div class="fc"><div class="in"><div class="f">MCP</div><div class="b">חיבור בין Claude לשירות חיצוני (Gmail, monday...). עם כמה חיבורים, בקשה אחת עובדת על כמה מערכות.</div></div></div>
     <div class="fc"><div class="in"><div class="f">סוכן-משנה מול Swarm</div><div class="b">סוכן-משנה מדבר רק עם הראשי. ב-Swarm הסוכנים מדברים גם זה עם זה.</div></div></div>
-    <div class="fc"><div class="in"><div class="f">הוק</div><div class="b">קוד שרץ באירוע קבוע. 0 = עבור, 2 = חסום, ask = שאל אותי.</div></div></div>
+    <div class="fc"><div class="in"><div class="f">הוק</div><div class="b">פקודה שרצה אוטומטית כשקורה אירוע (למשל לפני שליחת מייל). 0 = להמשיך, 2 = לחסום, ask = לשאול אותי.</div></div></div>
     <div class="fc"><div class="in"><div class="f">תנאי טוב ל-<span class="en">/goal</span></div><div class="b">מצב סופי, הוכחה שמוצגת, גבולות, ו״עצור אחרי N תורות״.</div></div></div>
     <div class="fc"><div class="in"><div class="f"><span><span class="en">/loop</span> מול Schedule</span></div><div class="b">לולאה: רק כשהחלון פתוח. תזמון: לפי לוח זמנים, גם כשהוא סגור.</div></div></div>
     <div class="fc"><div class="in"><div class="f">ענן</div><div class="b">מחשב זמני שמקבל עותק מ-GitHub. רץ כשהלפטופ סגור, אבל לא רואה את הקבצים שלכם.</div></div></div>
