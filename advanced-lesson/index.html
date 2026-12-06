@@ -566,6 +566,21 @@ echo '{"hookSpecificOutput": {
 </section>
 
 <section class="slide" data-mod="3">
+  <div class="kicker"><span class="mod">Schedule</span> · משימה בענן</div>
+  <h2>משימה בענן רצה כשהמחשב סגור, אבל לא שומרת עליו</h2>
+  <div class="body">
+    <p class="lead" style="color:var(--ink);max-width:none">משימה בענן רצה על מחשב של Anthropic, ולכן היא <strong>לא יכולה לשמור קובץ בתיקייה במחשב שלכם</strong>. לפני שמעבירים משימה לענן, מחליטים לאן התוצאה תגיע:</p>
+    <div class="grid g3 mt tight">
+      <div class="card acc"><div class="icon">📦</div><h3>לריפו ב-GitHub</h3><p>המשימה שומרת את הקובץ בריפו (commit ו-push). אתם מורידים אותו למחשב עם git pull.</p></div>
+      <div class="card"><div class="icon">💬</div><h3>אליכם במייל או בסלאק</h3><p>המשימה שולחת לכם את התוצאה. מתאים לתקציר שקוראים ולא צריך כקובץ.</p></div>
+      <div class="card"><div class="icon">💻</div><h3>להשאיר במחשב</h3><p>לא מעבירים לענן. משימה באפליקציה שומרת לתיקייה במחשב, אבל רק כשהוא דלוק.</p></div>
+    </div>
+    <p class="hint">⚡ Claude שואל את זה בעצמו כשמבקשים ממנו להעביר משימה לענן. אם התוצאה צריכה להיות קובץ אצלכם: ריפו. אם רק לקרוא אותה: מייל או סלאק.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>דוגמה אמיתית: משימה שמסכמת כל יום מאמרים חדשים ושומרת את התקציר לתיקייה במחשב. כשמעבירים אותה לענן, Claude עוצר ושואל: לאן התקציר יגיע, כי הוא כבר לא יכול לשמור במחשב שלך?</li><li>ריפו: האפשרות הכי נפוצה. התקצירים מצטברים בתיקייה בריפו, ויש היסטוריה של כל יום.</li><li>מייל או סלאק: צריך שהחיבור (MCP) יעבוד גם בענן. לבדוק בהרצה הראשונה.</li><li>להשאיר מקומי: לגיטימי לגמרי, אם המחשב דלוק בשעה שהמשימה רצה.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="3">
   <div class="kicker"><span class="mod">Schedule</span> · איך יוצרים, ומה חשוב לדעת</div>
   <h2>איך יוצרים משימה מתוזמנת, ומה לכתוב בה</h2>
   <div class="body">
