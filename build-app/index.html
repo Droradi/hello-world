@@ -12,21 +12,19 @@
 <body>
 <div id="stage">
 
-<!-- cover -->
 <section class="slide cover-bg nofoot" data-mod="2">
   <div class="cover-art"></div>
   <div class="body cover">
     <div class="cover-text">
       <div class="kicker">שיעור מעשי</div>
       <h1>בונים אפליקציה אמיתית עם Claude Code</h1>
-      <p class="lead">מהרעיון ועד כתובת באינטרנט: Claude Code כותב את הקוד, Supabase שומר את הנתונים, GitHub שומר את הפרויקט, ו-Cloudflare מפרסם אותו.</p>
+      <p class="lead">מהרעיון ועד כתובת באינטרנט, הכול מהדפדפן ובלי לכתוב קוד: Claude Code בונה, GitHub שומר, Cloudflare מפרסם, ו-Supabase זוכר את המשתמשים והנתונים.</p>
     </div>
     <div class="cc-mascot" data-say="היום בונים|ומעלים לאוויר|בלי לכתוב קוד לבד"></div>
   </div>
   <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>בסוף השיעור לכל אחד תהיה אפליקציה עם התחברות ומסד נתונים, בכתובת אמיתית שאפשר לשלוח לחבר.</li><li>מקשים: חצים לניווט, N להערות, F למסך מלא.</li></ul></aside>
 </section>
 
-<!-- intro -->
 <section class="slide ltr" data-mod="2" dir="ltr">
   <div class="kicker"><span class="badge">Let's start</span></div>
   <h2>Hi, I'm <span class="acc">Dror</span>.</h2>
@@ -49,437 +47,455 @@
 <!-- agenda -->
 <section class="slide" data-mod="2">
   <div class="kicker"><span class="mod">המפה</span> · מה עושים היום</div>
-  <h2>שבעה שלבים, אפליקציה אחת</h2>
+  <h2>שבעה שלבים, אפליקציה אחת, הכול בדפדפן</h2>
   <div class="body">
     <div class="tl compact">
-      <div class="it m2"><span class="t">01</span><span class="n">התמונה הגדולה: מה בונים ומי עושה מה</span><span class="badge">הסבר</span></div>
-      <div class="it m2"><span class="t">02</span><span class="n">הכנות: חשבונות וכלים</span><span class="badge work">תרגיל</span></div>
-      <div class="it m2"><span class="t">03</span><span class="n">בונים את האפליקציה במחשב</span><span class="badge work">תרגיל</span></div>
-      <div class="it m3"><span class="t">04</span><span class="n">Supabase: נתונים והתחברות</span><span class="badge work">תרגיל</span></div>
-      <div class="it m4"><span class="t">05</span><span class="n">GitHub: שומרים את הפרויקט</span><span class="badge work">תרגיל</span></div>
-      <div class="it m1"><span class="t">06</span><span class="n">Cloudflare: עולים לאוויר</span><span class="badge work">תרגיל</span></div>
-      <div class="it m2"><span class="t">07</span><span class="n">מחזור העבודה: משפרים ומעלים שוב</span><span class="badge work">תרגיל</span></div>
+      <div class="it m2"><span class="t">01</span><span class="n">מה בונים, ומה כל כלי עושה</span><span class="badge">הסבר</span></div>
+      <div class="it m2"><span class="t">02</span><span class="n">פותחים ארבעה חשבונות</span><span class="badge work">תרגיל</span></div>
+      <div class="it m4"><span class="t">03</span><span class="n">GitHub: בית לפרויקט</span><span class="badge work">תרגיל</span></div>
+      <div class="it m2"><span class="t">04</span><span class="n">Claude Code בענן: בונים מסך ראשון</span><span class="badge work">תרגיל</span></div>
+      <div class="it m1"><span class="t">05</span><span class="n">Cloudflare: האפליקציה באוויר</span><span class="badge work">תרגיל</span></div>
+      <div class="it m3"><span class="t">06</span><span class="n">Supabase: משתמשים ונתונים</span><span class="badge work">תרגיל</span></div>
+      <div class="it m2"><span class="t">07</span><span class="n">משפרים: מבקשים, בודקים, מאשרים</span><span class="badge work">תרגיל</span></div>
     </div>
   </div>
-  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>כל שלב נשען על הקודם. בסוף כל שלב יש ״סיימתם כש...״, ולא ממשיכים לפני שזה עובד.</li></ul></aside>
+  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>לא מתקינים כלום. כל השיעור עובד מהדפדפן: Claude Code בענן, ושלושה אתרים.</li><li>כל שלב נשען על הקודם. בסוף כל שלב יש ״סיימתם כש...״, ולא ממשיכים לפני שזה עובד.</li></ul></aside>
 </section>
 
 <!-- ===================== 01 ===================== -->
 <section class="slide divider" data-mod="8">
   <div class="num">01</div>
-  <h1>התמונה הגדולה</h1>
-  <p class="lead">מה נבנה היום, ולמה צריך ארבעה כלים כדי לבנות אותו.</p>
-  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>לפני שנוגעים במקלדת: מבינים את התמונה. מי שמבין מה כל כלי עושה, יודע גם איפה לחפש כשמשהו לא עובד.</li></ul></aside>
+  <h1>מה בונים, ומה כל כלי עושה</h1>
+  <p class="lead">לפני שמתחילים: מכירים את האפליקציה, ואת ארבעת הכלים שיבנו אותה.</p>
+  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>מי שמבין מה כל כלי עושה, יודע גם איפה לחפש כשמשהו לא עובד. לכן לוקחים כאן זמן.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="8">
   <div class="kicker"><span class="mod">מה בונים</span> · הדוגמה שתלווה אותנו כל השיעור</div>
   <h2>האפליקציה: ״המשימות שלי״</h2>
   <div class="body">
-    <p class="lead" style="color:var(--ink);max-width:none">אפליקציית ווב שבה כל משתמש <strong>נרשם עם מייל וסיסמה</strong>, ורואה <strong>רק את המשימות שלו</strong>. היא פתוחה בכתובת אמיתית, ועובדת גם בטלפון.</p>
+    <p class="lead" style="color:var(--ink);max-width:none">אתר שבו כל אחד <strong>נרשם עם מייל וסיסמה</strong>, ורואה <strong>רק את המשימות שלו</strong>. האתר פתוח בכתובת אמיתית, ועובד גם בטלפון.</p>
     <div class="grid g4 mt tight">
-      <div class="card"><div class="icon">🔐</div><h3>הרשמה והתחברות</h3><p>מייל וסיסמה. משתמש לא מחובר רואה רק את מסך הכניסה.</p></div>
-      <div class="card"><div class="icon">➕</div><h3>הוספת משימה</h3><p>שדה טקסט וכפתור ״הוסף״.</p></div>
-      <div class="card"><div class="icon">✅</div><h3>סימון ומחיקה</h3><p>תיבת סימון למשימה שבוצעה, וכפתור מחיקה.</p></div>
-      <div class="card"><div class="icon">🔒</div><h3>פרטיות</h3><p>משתמש אחד לא יכול לראות משימות של משתמש אחר.</p></div>
+      <div class="card"><div class="icon">🔐</div><h3>הרשמה וכניסה</h3><p>מייל וסיסמה. מי שלא נכנס, רואה רק את מסך הכניסה.</p></div>
+      <div class="card"><div class="icon">➕</div><h3>הוספת משימה</h3><p>כותבים משימה ולוחצים ״הוסף״.</p></div>
+      <div class="card"><div class="icon">✅</div><h3>סימון ומחיקה</h3><p>מסמנים משימה שבוצעה, או מוחקים אותה.</p></div>
+      <div class="card"><div class="icon">🔒</div><h3>פרטיות</h3><p>אף אחד לא רואה את המשימות של מישהו אחר.</p></div>
     </div>
-    <p class="hint">⚡ בחרנו אפליקציה קטנה בכוונה: יש בה את כל מה שיש באפליקציה גדולה (משתמשים, נתונים, אבטחה, פרסום), בגודל שמספיקים בשיעור אחד.</p>
+    <p class="hint">⚡ אפליקציה קטנה בכוונה: יש בה את כל מה שיש באפליקציה גדולה (משתמשים, נתונים, אבטחה, כתובת באינטרנט), בגודל של שיעור אחד.</p>
   </div>
-  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>אחרי השיעור מחליפים את ״משימות״ בכל דבר אחר: רשימת לקוחות, הרשמה לאירוע, יומן אימונים. המבנה זהה.</li></ul></aside>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>אחרי השיעור מחליפים את ״משימות״ בכל דבר אחר: הרשמה לאירוע, רשימת ספקים, יומן אימונים. המבנה זהה.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="8">
-  <div class="kicker"><span class="mod">מי עושה מה</span> · ארבעה כלים, ארבעה תפקידים</div>
-  <h2>איך ארבעת הכלים עובדים ביחד</h2>
+  <div class="kicker"><span class="mod">איך עובדים היום</span> · בלי להתקין כלום</div>
+  <h2>הכול קורה בדפדפן, על מחשב בענן</h2>
+  <div class="body">
+    <div class="vs">
+      <div class="vs-card">
+        <div class="vs-label">מה אתם עושים</div>
+        <h3>מסבירים במילים, ומאשרים</h3>
+        <p>כותבים ל-Claude מה רוצים, בודקים את התוצאה בדפדפן, ולוחצים ״אשר״. לא כותבים קוד ולא מתקינים תוכנות.</p>
+      </div>
+      <div class="vs-arrow">←</div>
+      <div class="vs-card dark">
+        <div class="vs-label">מה Claude עושה</div>
+        <h3>עובד על מחשב משלו בענן</h3>
+        <p>כותב את הקוד, בודק שהוא עובד, ושולח לכם את השינוי לאישור. אפשר לסגור את הלפטופ ולהמשיך מהטלפון.</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>זו הנקודה הכי מרגיעה לקהל לא טכני: אין טרמינל, אין התקנות, אין ״זה לא עובד אצלי במחשב״.</li><li>הכתובת שבה עובדים: claude.ai/code. נגיע אליה בשלב 04.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="8">
+  <div class="kicker"><span class="mod">הכלי הראשון מתוך 4</span> · Claude Code</div>
+  <h2>Claude Code: מי שכותב את הקוד בשבילכם</h2>
+  <div class="body">
+    <div class="grid g3">
+      <div class="card"><div class="icon">❓</div><h3>מה זה</h3><p>עוזר שכותב ומשנה קוד לפי בקשה במילים רגילות, בעברית.</p></div>
+      <div class="card"><div class="icon">💡</div><h3>למה צריך אותו</h3><p>אפליקציה בנויה מקוד. Claude יודע לכתוב אותו, כך שאתם לא צריכים לדעת לתכנת.</p></div>
+      <div class="card acc"><div class="icon">🙋</div><h3>מה אתם עושים</h3><p>מסבירים מה רוצים, בודקים את התוצאה, ומבקשים תיקונים.</p></div>
+    </div>
+    <div class="example mt"><div class="who">בדימוי</div><p>Claude Code הוא <strong>הקבלן</strong>. אתם אומרים ״אני רוצה מטבח עם אי באמצע״, והוא יודע איזה ברגים וצינורות צריך.</p></div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>ההבדל בין Claude בצ׳אט רגיל ל-Claude Code: בצ׳אט הוא כותב קוד ואתם מעתיקים. ב-Claude Code הוא עצמו יוצר את הקבצים, בודק שהם עובדים, ושומר אותם.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="4">
+  <div class="kicker"><span class="mod">הכלי השני מתוך 4</span> · GitHub</div>
+  <h2>GitHub: התיקייה של הפרויקט, באינטרנט</h2>
+  <div class="body">
+    <div class="grid g3">
+      <div class="card"><div class="icon">❓</div><h3>מה זה</h3><p>אתר ששומר את כל הקבצים של הפרויקט, ואת כל הגרסאות הקודמות שלהם.</p></div>
+      <div class="card"><div class="icon">💡</div><h3>למה צריך אותו</h3><p>Claude בענן עובד על הקבצים משם, ו-Cloudflare לוקח אותם משם כדי לפרסם. ואם משהו נשבר, חוזרים לגרסה שעבדה.</p></div>
+      <div class="card acc"><div class="icon">🙋</div><h3>מה אתם עושים</h3><p>פותחים בו תיקייה אחת, פעם אחת. אחר כך רק מאשרים שינויים ש-Claude מציע.</p></div>
+    </div>
+    <div class="example mt"><div class="who">בדימוי</div><p>GitHub הוא <strong>ה-Google Drive של הפרויקט</strong>, עם היסטוריית גרסאות. כל שינוי נשמר, ואפשר לראות מי שינה מה ומתי.</p></div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>GitHub הוא הנקודה המרכזית שכל הכלים האחרים מתחברים אליה. לכן הוא הראשון שנפתח.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="1">
+  <div class="kicker"><span class="mod">הכלי השלישי מתוך 4</span> · Cloudflare</div>
+  <h2>Cloudflare: הכתובת של האפליקציה באינטרנט</h2>
+  <div class="body">
+    <div class="grid g3">
+      <div class="card"><div class="icon">❓</div><h3>מה זה</h3><p>שירות שמפרסם את האפליקציה בכתובת שכל אחד יכול לפתוח, מכל מקום.</p></div>
+      <div class="card"><div class="icon">💡</div><h3>למה צריך אותו</h3><p>בלי פרסום, האפליקציה היא רק קבצים בתיקייה. ובונוס: בכל שינוי שמאשרים ב-GitHub, האתר מתעדכן לבד.</p></div>
+      <div class="card acc"><div class="icon">🙋</div><h3>מה אתם עושים</h3><p>מחברים אותו ל-GitHub פעם אחת, בכמה לחיצות. מאז הוא עובד לבד.</p></div>
+    </div>
+    <div class="example mt"><div class="who">בדימוי</div><p>Cloudflare הוא <strong>חלון הראווה של החנות</strong>. הסחורה מגיעה מהמחסן (GitHub), והלקוחות רואים אותה ברחוב.</p></div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>הכתובת שנקבל תיראה כך: my-tasks.pages.dev. אפשר לחבר אחר כך גם כתובת משלכם, אבל זה מחוץ לשיעור.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="3">
+  <div class="kicker"><span class="mod">הכלי הרביעי מתוך 4</span> · Supabase</div>
+  <h2>Supabase: המקום שזוכר את המשתמשים והמשימות</h2>
+  <div class="body">
+    <div class="grid g3">
+      <div class="card"><div class="icon">❓</div><h3>מה זה</h3><p>שירות ששומר נתונים (כמו גיליון אקסל ענק), ומנהל הרשמה וכניסה של משתמשים.</p></div>
+      <div class="card"><div class="icon">💡</div><h3>למה צריך אותו</h3><p>בלעדיו, כל רענון של הדף מוחק את המשימות, ואין דרך לדעת מי המשתמש.</p></div>
+      <div class="card acc"><div class="icon">🙋</div><h3>מה אתם עושים</h3><p>פותחים בו פרויקט, מעתיקים שני ערכים, ומדביקים פקודה אחת ש-Claude כותב.</p></div>
+    </div>
+    <div class="example mt"><div class="who">בדימוי</div><p>Supabase הוא <strong>המחסן עם שומר בכניסה</strong>. המשימות שמורות בו, והשומר נותן לכל אחד להיכנס רק למדף שלו.</p></div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>״השומר״ הוא החלק החשוב: הוא מה שמבטיח שמשתמש אחד לא רואה משימות של אחר. נקרא לו בהמשך בשמו: RLS.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="8">
+  <div class="kicker"><span class="mod">איך זה מתחבר</span> · הדרך של שינוי אחד</div>
+  <h2>מה קורה כשמבקשים מ-Claude שינוי</h2>
   <div class="body">
     <div class="flow g">
-      <div class="step"><b>🤖 Claude Code</b><span>כותב את הקוד במחשב שלכם</span></div><div class="arrow">←</div>
-      <div class="step"><b>📦 GitHub</b><span>שומר את הקוד באינטרנט, עם היסטוריה</span></div><div class="arrow">←</div>
-      <div class="step"><b>☁️ Cloudflare</b><span>לוקח את הקוד מ-GitHub ומפרסם אותו בכתובת</span></div><div class="arrow">←</div>
-      <div class="step ro"><b>🗄️ Supabase</b><span>שומר את המשתמשים והמשימות</span></div>
+      <div class="step"><b>1 · מבקשים</b><span>״תוסיף כפתור מחיקה״</span></div><div class="arrow">←</div>
+      <div class="step"><b>2 · Claude Code</b><span>כותב את הקוד בענן</span></div><div class="arrow">←</div>
+      <div class="step"><b>3 · GitHub</b><span>השינוי מחכה לאישור שלכם</span></div><div class="arrow">←</div>
+      <div class="step"><b>4 · Cloudflare</b><span>מפרסם את האתר המעודכן</span></div><div class="arrow">←</div>
+      <div class="step ro"><b>5 · Supabase</b><span>שומר את מה שהמשתמשים מוסיפים</span></div>
     </div>
     <table class="cmp sm mt">
-      <tr><th>כלי</th><th>מה הוא עושה</th><th>מה צריך</th></tr>
-      <tr><td>Claude Code</td><td>כותב קוד, מריץ פקודות, מתקן שגיאות</td><td>מנוי Claude</td></tr>
-      <tr><td>Supabase</td><td>מסד נתונים + התחברות משתמשים</td><td>חשבון חינמי</td></tr>
-      <tr><td>GitHub</td><td>שמירת הקוד, גיבוי, וחזרה לגרסה קודמת</td><td>חשבון חינמי</td></tr>
-      <tr><td>Cloudflare</td><td>פרסום האתר בכתובת, ועדכון אוטומטי בכל שינוי</td><td>חשבון חינמי</td></tr>
+      <tr><th>כלי</th><th>במשפט אחד</th><th>עולה כסף?</th></tr>
+      <tr><td>Claude Code</td><td>כותב את הקוד</td><td>חלק ממנוי Claude</td></tr>
+      <tr><td>GitHub</td><td>שומר את הקבצים ואת הגרסאות</td><td>חינם</td></tr>
+      <tr><td>Cloudflare</td><td>מפרסם את האתר בכתובת</td><td>חינם</td></tr>
+      <tr><td>Supabase</td><td>שומר משתמשים ונתונים</td><td>חינם לפרויקט קטן</td></tr>
     </table>
   </div>
-  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>דימוי: Claude Code הוא הבנאי, GitHub הוא המחסן שבו שמורות התוכניות, Cloudflare הוא החנות שבה הלקוחות נכנסים, ו-Supabase הוא הכספת שבה שמורים הנתונים.</li><li>הנקודה החשובה: האתר (Cloudflare) והנתונים (Supabase) נמצאים במקומות שונים. האתר שולח בקשות ל-Supabase מהדפדפן של המשתמש.</li><li>[לוודא את מגבלות התוכניות החינמיות העדכניות של Supabase ו-Cloudflare לפני השיעור]</li></ul></aside>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>עוברים על החץ לאט. זה השקף שהם צריכים לזכור: כל שינוי עובר באותה דרך.</li><li>[לוודא את מגבלות התוכניות החינמיות ואת התוכנית של Claude שכוללת Claude Code באינטרנט]</li></ul></aside>
 </section>
 
 <!-- ===================== 02 ===================== -->
 <section class="slide divider" data-mod="6">
   <div class="num">02</div>
-  <h1>הכנות</h1>
-  <p class="lead">פותחים שלושה חשבונות ומוודאים שהכלים מותקנים. עושים את זה פעם אחת.</p>
-  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>אם אפשר: לשלוח את רשימת ההכנות למשתתפים יום לפני השיעור.</li></ul></aside>
-</section>
-
-<section class="slide" data-mod="6">
-  <div class="kicker"><span class="mod">הכנות</span> · רשימת בדיקה</div>
-  <h2>מה צריך לפני שמתחילים</h2>
-  <div class="body">
-    <div class="grid g2">
-      <div class="card"><h3>👤 שלושה חשבונות (חינם)</h3>
-        <ul class="clean">
-          <li><strong>GitHub:</strong> נרשמים ב-github.com</li>
-          <li><strong>Supabase:</strong> נרשמים ב-supabase.com, הכי פשוט עם חשבון GitHub</li>
-          <li><strong>Cloudflare:</strong> נרשמים ב-dash.cloudflare.com</li>
-        </ul>
-      </div>
-      <div class="card acc"><h3>💻 כלים במחשב</h3>
-        <ul class="clean">
-          <li><strong>Claude Code:</strong> מותקן ומחובר</li>
-          <li><strong>Node.js:</strong> גרסה 20 ומעלה, מ-nodejs.org</li>
-          <li><strong>git:</strong> בדרך כלל כבר מותקן</li>
-          <li><strong>gh:</strong> הכלי של GitHub, כדי ש-Claude יוכל ליצור ריפו</li>
-        </ul>
-      </div>
-    </div>
-    <p class="hint">⚡ לא צריך לזכור פקודות התקנה: Claude בודק מה חסר ומסביר איך להתקין, בתרגיל הבא.</p>
-  </div>
-  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>Node.js הוא מה שמריץ את האפליקציה במחשב בזמן הפיתוח, ובונה אותה לפני הפרסום.</li><li>gh הוא לא חובה: אפשר ליצור ריפו גם באתר GitHub. אבל איתו Claude עושה הכול לבד.</li></ul></aside>
+  <h1>פותחים חשבונות</h1>
+  <p class="lead">ארבעה אתרים, הרשמה אחת בכל אחד. עושים את זה פעם אחת.</p>
+  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>אם אפשר: לשלוח את השקף הבא למשתתפים יום לפני, כדי שיגיעו עם חשבונות מוכנים.</li></ul></aside>
 </section>
 
 <section class="slide workshop" data-mod="6">
-  <div class="kicker"><span class="badge work">תרגיל</span> · בודקים שהמחשב מוכן</div>
-  <h2>תרגיל: Claude בודק מה חסר</h2>
-  <div class="body pc">
-    <div class="lbl">1 · פותחים תיקייה ריקה חדשה בשם my-tasks, ומפעילים בה את Claude Code</div>
-    <div class="lbl">2 · מדביקים</div>
-    <div class="code he xs"><button class="copy">העתק</button>בדוק אם מותקנים אצלי Node.js (גרסה 20 ומעלה), npm, git ו-gh. לכל אחד כתוב: מותקן או לא, ואיזו גרסה. אם משהו חסר, הסבר לי איך מתקינים אותו במחשב [Mac / Windows]. אל תתקין כלום בלי לשאול אותי.</div>
-    <div class="lbl">3 · מחברים את gh לחשבון GitHub</div>
-    <div class="code he xs"><button class="copy">העתק</button>בדוק אם gh מחובר לחשבון GitHub שלי. אם לא, הדרך אותי להתחבר דרך הדפדפן.</div>
-    <div class="done-when" style="margin-top:14px;font-size:24px;padding:14px 24px">✅ סיימתם כש: ארבעת הכלים מותקנים, ו-gh מחובר לחשבון GitHub שלכם.</div>
-  </div>
-  <aside class="notes"><p class="time">⏱ כ-7 דק׳</p><ul><li>ההתחברות של gh פותחת דפדפן ומבקשת להקליד קוד קצר. זה הדבר היחיד שעושים ידנית.</li><li>מי שנתקע בהתקנה: עובד בזוג עם השכן, וממשיך להתקין בהפסקה.</li></ul></aside>
-</section>
-
-<!-- ===================== 03 ===================== -->
-<section class="slide divider" data-mod="2">
-  <div class="num">03</div>
-  <h1>בונים במחשב</h1>
-  <p class="lead">קודם תוכנית, אחר כך שלד, ואז מסך עם נתונים לדוגמה. עדיין בלי מסד נתונים.</p>
-  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>הכלל של השלב הזה: בונים בצעדים קטנים, ובודקים אחרי כל צעד שהכול עובד.</li></ul></aside>
-</section>
-
-<section class="slide" data-mod="2">
-  <div class="kicker"><span class="mod">שלב ראשון</span> · לפני שכותבים קוד</div>
-  <h2>מתחילים מתוכנית, לא מקוד</h2>
+  <div class="kicker"><span class="badge work">תרגיל</span> · בסדר הזה</div>
+  <h2>ארבעה חשבונות, עשר דקות</h2>
   <div class="body">
-    <div class="grid g3">
-      <div class="card"><div class="icon">🗺️</div><h3>מצב תכנון</h3><p>לוחצים Shift+Tab עד שמופיע plan mode. במצב הזה Claude רק מתכנן, ולא משנה אף קובץ.</p></div>
-      <div class="card"><div class="icon">📄</div><h3>PLAN.md</h3><p>התוכנית נשמרת בקובץ. ככה אפשר לחזור אליה בכל שיחה חדשה.</p></div>
-      <div class="card acc"><div class="icon">🧠</div><h3>CLAUDE.md</h3><p>הכללים של הפרויקט: באילו כלים משתמשים, ובאיזו שפה ובאיזה כיוון כותבים את הממשק.</p></div>
-    </div>
-    <div class="code he xs mt"><button class="copy">העתק</button>אני רוצה לבנות אפליקציית ווב בשם ״המשימות שלי״: כל משתמש נרשם עם מייל וסיסמה, ורואה רק את המשימות שלו. אפשר להוסיף משימה, לסמן שבוצעה ולמחוק. נשתמש ב-React עם Vite, ב-Supabase לנתונים ולהתחברות, וב-Cloudflare Pages לפרסום. אל תכתוב קוד עדיין: הצג תוכנית בשלבים קטנים ומבנה תיקיות. אחרי שאאשר, שמור את התוכנית ב-PLAN.md וכתוב CLAUDE.md קצר עם כללי הפרויקט.</div>
-  </div>
-  <aside class="notes"><p class="time">⏱ כ-5 דק׳</p><ul><li>למה תוכנית: בלי תוכנית, Claude מנחש. עם תוכנית, אתם מחליטים לפני שנכתבה שורת קוד אחת, ותיקון של תוכנית זול בהרבה מתיקון של קוד.</li><li>React הוא הספרייה שבונה את המסכים. Vite הוא הכלי שמריץ אותה במחשב ובונה אותה לפרסום. לא צריך להכיר אותם, רק לדעת את השמות.</li><li>קוראים את התוכנית לפני שמאשרים. אם משהו לא ברור, שואלים את Claude ״מה זה X ולמה צריך אותו?״.</li></ul></aside>
-</section>
-
-<section class="slide workshop" data-mod="2">
-  <div class="kicker"><span class="badge work">תרגיל</span> · שלד ומסך ראשון</div>
-  <h2>תרגיל: מהתוכנית למסך שעובד במחשב</h2>
-  <div class="body pc">
-    <div class="lbl">1 · שלד הפרויקט</div>
-    <div class="code he xs"><button class="copy">העתק</button>צור פרויקט React עם Vite בתיקייה הזו, לפי PLAN.md. התקן את התלויות, הרץ את שרת הפיתוח, ותגיד לי איזו כתובת לפתוח בדפדפן.</div>
-    <div class="lbl">2 · מסך עם נתונים לדוגמה</div>
-    <div class="code he xs"><button class="copy">העתק</button>בנה את המסך הראשי לפי PLAN.md, עם נתונים לדוגמה בזיכרון בלבד (בלי Supabase עדיין): שדה להוספת משימה, רשימה עם תיבת סימון ליד כל משימה, וכפתור מחיקה. עיצוב נקי ומותאם לטלפון, בעברית מימין לשמאל.</div>
-    <div class="done-when" style="margin-top:14px;font-size:24px;padding:14px 24px">✅ סיימתם כש: בכתובת localhost רואים את המסך, ואפשר להוסיף, לסמן ולמחוק משימה.</div>
-  </div>
-  <aside class="notes"><p class="time">⏱ כ-10 דק׳</p><ul><li>localhost היא כתובת שקיימת רק במחשב שלכם. אף אחד אחר לא רואה אותה עדיין. זה בסדר: בשלב 06 נעלה לאוויר.</li><li>כשמרעננים את הדף, המשימות נעלמות. זה בכוונה: הן שמורות רק בזיכרון. בשלב 04 הן יישמרו ב-Supabase.</li><li>שרת הפיתוח מתעדכן לבד: כל שינוי ש-Claude עושה מופיע בדפדפן תוך שנייה.</li></ul></aside>
-</section>
-
-<section class="slide" data-mod="2">
-  <div class="kicker"><span class="mod">איך מבקשים</span> · שינויים ותיקונים</div>
-  <h2>איך מבקשים שינוי שעובד מהפעם הראשונה</h2>
-  <div class="body">
-    <div class="grid g2">
-      <div class="card"><h3>❌ בקשה עמומה</h3><p>״זה לא עובד, תתקן״. Claude לא יודע מה ראיתם, מה ציפיתם לראות, ואיפה.</p></div>
-      <div class="card acc"><h3>✅ בקשה ברורה</h3><p>מה קרה, מה רציתם שיקרה, ומה לא לשנות. ואם יש שגיאה: מדביקים אותה כמו שהיא.</p></div>
-    </div>
-    <div class="code he xs mt"><button class="copy">העתק</button>בעיה: כשלוחצים ״הוסף״ עם שדה ריק, נוספת משימה ריקה לרשימה. מה אני רוצה: לא לאפשר משימה ריקה, ולהציג הודעה קטנה באדום מתחת לשדה. תשנה רק את מה שצריך, ותגיד לי איך לבדוק שזה עובד.</div>
-    <p class="hint">⚡ שלושה הרגלים: שינוי אחד בכל בקשה · צילום מסך כשמשהו נראה לא טוב · ״תגיד לי איך לבדוק״ בסוף כל בקשה.</p>
-  </div>
-  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>אפשר לגרור צילום מסך לחלון של Claude Code. זה הכי מהיר כשמשהו בעיצוב לא נראה טוב.</li><li>שגיאה אדומה בדפדפן או בטרמינל: מעתיקים את כל הטקסט ומדביקים. לא מסכמים במילים.</li><li>Esc עוצר את Claude באמצע אם הוא הלך לכיוון לא נכון. ״בטל את השינוי האחרון״ מחזיר אחורה.</li></ul></aside>
-</section>
-
-<!-- ===================== 04 Supabase ===================== -->
-<section class="slide divider" data-mod="3">
-  <div class="num">04</div>
-  <h1>Supabase</h1>
-  <p class="lead">המקום שבו נשמרים המשתמשים והמשימות, כך שהם לא נעלמים כשמרעננים את הדף.</p>
-  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>זה השלב הכי חשוב בשיעור, כי פה נמצאת האבטחה. לוקחים בו זמן.</li></ul></aside>
-</section>
-
-<section class="slide" data-mod="3">
-  <div class="kicker"><span class="mod">Supabase</span> · מה זה</div>
-  <h2>מה Supabase נותן לאפליקציה</h2>
-  <div class="body">
-    <p class="lead" style="color:var(--ink);max-width:none"><strong>Supabase</strong> הוא שירות שנותן לאפליקציה מסד נתונים (Postgres) ומערכת התחברות, בלי שצריך לבנות או לנהל שרת.</p>
-    <div class="grid g3 mt tight">
-      <div class="card"><div class="icon">🗄️</div><h3>מסד נתונים</h3><p>טבלאות, כמו גיליון אקסל. אצלנו: טבלה tasks עם שורה לכל משימה.</p></div>
-      <div class="card"><div class="icon">🔐</div><h3>התחברות (Auth)</h3><p>הרשמה, כניסה ויציאה עם מייל וסיסמה. Supabase שומר את המשתמשים.</p></div>
-      <div class="card acc"><div class="icon">🛡️</div><h3>הרשאות (RLS)</h3><p>כללים בתוך מסד הנתונים שקובעים מי רואה איזו שורה.</p></div>
-    </div>
-    <p class="hint">⚡ האפליקציה מדברת עם Supabase ישירות מהדפדפן. לכן ההרשאות חייבות להיות בתוך מסד הנתונים, ולא רק באפליקציה.</p>
-  </div>
-  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>אין לנו שרת משלנו. הדפדפן של המשתמש שולח בקשה ל-Supabase, ו-Supabase בודק לפי הכללים אם מותר.</li><li>לכן ה-RLS הוא לא תוספת, הוא חובה. נקדיש לו שקף נפרד.</li></ul></aside>
-</section>
-
-<section class="slide workshop" data-mod="3">
-  <div class="kicker"><span class="badge work">איך עושים</span> · פותחים פרויקט ב-Supabase</div>
-  <h2>יוצרים פרויקט ב-Supabase ומוצאים את המפתחות</h2>
-  <div class="body">
-    <ol class="steps sm" style="margin-top:12px">
-      <li>נכנסים ל-<span class="en">supabase.com/dashboard</span> ולוחצים <strong>New project</strong></li>
-      <li>שם: <span class="en">my-tasks</span>. סיסמה למסד הנתונים: לוחצים Generate ושומרים במקום בטוח. אזור: הקרוב אליכם</li>
-      <li>מחכים כדקה עד שהפרויקט מוכן, ולוחצים <strong>Connect</strong> בראש המסך</li>
-      <li>מעתיקים שני ערכים: <strong>Project URL</strong> ו<strong>המפתח הציבורי</strong> (publishable או anon)</li>
+    <ol class="steps">
+      <li><strong>Claude:</strong> נכנסים ל-<span class="en">claude.ai</span> ומוודאים שיש מנוי שכולל Claude Code</li>
+      <li><strong>GitHub:</strong> נרשמים ב-<span class="en">github.com</span>, ומאשרים את המייל</li>
+      <li><strong>Supabase:</strong> נכנסים ל-<span class="en">supabase.com</span> ובוחרים ״Continue with GitHub״</li>
+      <li><strong>Cloudflare:</strong> נרשמים ב-<span class="en">dash.cloudflare.com</span>, ומאשרים את המייל</li>
     </ol>
-    <div class="grid g2 mt tight">
-      <div class="card"><h3>✅ מפתח ציבורי (publishable / anon)</h3><p>מותר שיהיה באפליקציה. הוא בטוח רק כש-RLS מופעל.</p></div>
-      <div class="card" style="border-color:var(--red)"><h3>⛔ מפתח סודי (secret / service_role)</h3><p>עוקף את כל ההרשאות. אף פעם לא באפליקציה, לא ב-GitHub ולא בצ׳אט.</p></div>
-    </div>
+    <div class="done-when">✅ סיימתם כש: אתם מחוברים לארבעת האתרים, כל אחד בלשונית משלו בדפדפן.</div>
   </div>
-  <aside class="notes"><p class="time">⏱ כ-5 דק׳</p><ul><li>[לוודא את שמות הכפתורים העדכניים בממשק של Supabase: Connect, ו-Project Settings ← API Keys]</li><li>בפרויקטים חדשים המפתחות נקראים publishable ו-secret. בפרויקטים ישנים: anon ו-service_role. התפקיד זהה.</li><li>אם מפתח סודי דלף: יוצרים חדש בהגדרות ומבטלים את הישן.</li></ul></aside>
+  <aside class="notes"><p class="time">⏱ כ-10 דק׳</p><ul><li>כניסה ל-Supabase עם GitHub חוסכת סיסמה, ומחברת את החשבונות מראש.</li><li>משאירים את ארבע הלשוניות פתוחות לכל השיעור. נעבור ביניהן.</li><li>[לוודא איזו תוכנית של Claude כוללת את Claude Code באינטרנט]</li></ul></aside>
 </section>
 
-<section class="slide workshop" data-mod="3">
-  <div class="kicker"><span class="badge work">תרגיל</span> · מחברים את האפליקציה ל-Supabase</div>
-  <h2>תרגיל: מחברים, ויוצרים את הטבלה</h2>
-  <div class="body pc">
-    <div class="lbl">1 · החיבור</div>
-    <div class="code he xs"><button class="copy">העתק</button>צור קובץ .env.local עם שני משתנים ריקים: VITE_SUPABASE_URL ו-VITE_SUPABASE_ANON_KEY. אני אדביק את הערכים בעצמי. ודא ש-.env.local מופיע ב-.gitignore. התקן את @supabase/supabase-js, וצור קובץ src/lib/supabase.js שמתחבר בעזרת שני המשתנים.</div>
-    <div class="lbl">2 · הטבלה (Claude כותב SQL, ואתם מריצים אותו ב-SQL Editor של Supabase)</div>
-    <div class="code he xs"><button class="copy">העתק</button>כתוב לי SQL שיוצר ב-Supabase טבלה בשם tasks עם העמודות: id, user_id (מקושר למשתמש המחובר), title, done (ברירת מחדל false) ו-created_at. הפעל Row Level Security, והוסף מדיניות שכל משתמש יכול לקרוא, להוסיף, לעדכן ולמחוק רק משימות שה-user_id שלהן הוא שלו. הסבר כל שורה בקצרה.</div>
-    <div class="done-when" style="margin-top:14px;font-size:24px;padding:14px 24px">✅ סיימתם כש: ב-Table Editor של Supabase יש טבלה tasks, ולידה כתוב שה-RLS מופעל.</div>
-  </div>
-  <aside class="notes"><p class="time">⏱ כ-10 דק׳</p><ul><li>את הערכים מדביקים בקובץ .env.local בעורך, לא בצ׳אט. הרגל טוב, גם אם המפתח הציבורי לא סודי.</li><li>חייב להתחיל ב-VITE_: רק משתנים עם הקידומת הזו מגיעים לאפליקציה בדפדפן.</li><li>הרצת ה-SQL: בתפריט של Supabase ← SQL Editor ← New query ← מדביקים ← Run.</li><li>אחרי שינוי ב-.env.local צריך לעצור ולהפעיל מחדש את שרת הפיתוח. אפשר לבקש מ-Claude.</li></ul></aside>
-</section>
-
-<section class="slide" data-mod="3">
-  <div class="kicker"><span class="mod">Supabase</span> · השקף הכי חשוב בשיעור</div>
-  <h2>RLS: הכלל שקובע מי רואה איזו משימה</h2>
-  <div class="body">
-    <div class="grid g2" style="align-items:center">
-      <div class="code xs">create table tasks (
-  id bigint generated always as identity primary key,
-  user_id uuid not null default auth.uid()
-          references auth.users,
-  title text not null,
-  done boolean not null default false,
-  created_at timestamptz default now()
-);
-
-alter table tasks enable row level security;
-
-create policy "own tasks" on tasks for all
-  using (auth.uid() = user_id)
-  with check (auth.uid() = user_id);</div>
-      <div class="callouts">
-        <div class="callout"><strong>1 · user_id</strong><span>כל משימה שומרת מי יצר אותה. ברירת המחדל: המשתמש המחובר.</span></div>
-        <div class="callout"><strong>2 · enable row level security</strong><span>מדליק את השומר. מעכשיו אף אחד לא רואה כלום, חוץ ממה שמדיניות מתירה.</span></div>
-        <div class="callout"><strong>3 · create policy</strong><span>המדיניות: מותר לגעת בשורה רק אם ה-user_id שלה הוא המשתמש המחובר.</span></div>
-      </div>
-    </div>
-    <p class="hint">⚠️ RLS כבוי = כל מי שיש לו את המפתח הציבורי רואה את כל המשימות של כולם. RLS דולק בלי מדיניות = אף אחד לא רואה כלום.</p>
-  </div>
-  <aside class="notes"><p class="time">⏱ כ-4 דק׳</p><ul><li>זה ה-SQL שבערך יחזור מהבקשה בתרגיל הקודם. משווים ומוודאים שיש את שלושת החלקים.</li><li>auth.uid() הוא ״מי המשתמש שמחובר עכשיו״. Supabase יודע את זה מהבקשה שהגיעה מהדפדפן.</li><li>Supabase מציג אזהרה בממשק על טבלה בלי RLS. אם רואים אזהרה כזו, עוצרים ומתקנים.</li></ul></aside>
-</section>
-
-<section class="slide" data-mod="3">
-  <div class="kicker"><span class="mod">Supabase</span> · התחברות משתמשים</div>
-  <h2>מוסיפים הרשמה והתחברות</h2>
-  <div class="body">
-    <div class="grid g2">
-      <div class="card"><h3>⚙️ בממשק של Supabase</h3>
-        <ul class="clean">
-          <li>Authentication ← Sign In / Providers: לוודא ש-Email מופעל</li>
-          <li>לשיעור: אפשר לכבות את Confirm email, כדי שלא צריך לאשר במייל</li>
-          <li>באפליקציה אמיתית: משאירים את האישור במייל דולק</li>
-        </ul>
-      </div>
-      <div class="card acc"><h3>🤖 הבקשה ל-Claude</h3>
-        <ul class="clean">
-          <li>מסך הרשמה והתחברות</li>
-          <li>כפתור התנתקות</li>
-          <li>החלפת הנתונים לדוגמה בטבלה tasks</li>
-        </ul>
-      </div>
-    </div>
-    <div class="code he xs mt"><button class="copy">העתק</button>הוסף התחברות עם Supabase Auth: מסך הרשמה והתחברות עם מייל וסיסמה, וכפתור התנתקות. משתמש שלא מחובר רואה רק את מסך ההתחברות. אחר כך החלף את הנתונים לדוגמה בטבלה tasks: טעינת המשימות, הוספה, סימון ומחיקה. הצג הודעת שגיאה ברורה אם משהו נכשל.</div>
-  </div>
-  <aside class="notes"><p class="time">⏱ כ-8 דק׳</p><ul><li>[לוודא את שם המסך העדכני ב-Supabase שבו מכבים את Confirm email]</li><li>אם ההרשמה ״עוברת״ אבל אי אפשר להתחבר: כנראה אישור המייל דולק, והמשתמש לא אישר.</li><li>את המשתמשים שנרשמו רואים ב-Authentication ← Users.</li></ul></aside>
-</section>
-
-<section class="slide workshop" data-mod="3">
-  <div class="kicker"><span class="badge work">תרגיל</span> · בודקים שהפרטיות באמת עובדת</div>
-  <h2>תרגיל: שני משתמשים, שתי רשימות</h2>
-  <div class="body">
-    <ol class="steps sm" style="margin-top:12px">
-      <li>נרשמים באפליקציה במשתמש ראשון, ומוסיפים שתי משימות</li>
-      <li>פותחים חלון גלישה בסתר, נרשמים במשתמש שני עם מייל אחר</li>
-      <li>בודקים: המשתמש השני רואה רשימה ריקה, ולא את המשימות של הראשון</li>
-      <li>מרעננים את הדף: המשימות של כל משתמש עדיין שם</li>
-    </ol>
-    <div class="code he xs mt"><button class="copy">העתק</button>בדוק את מדיניות ה-RLS על הטבלה tasks: האם משתמש אחד יכול לקרוא, לשנות או למחוק משימה של משתמש אחר? הסבר לי למה כן או לא, ואם יש בעיה, הצע תיקון ב-SQL.</div>
-    <div class="done-when">✅ סיימתם כש: כל משתמש רואה רק את המשימות שלו, והן נשמרות גם אחרי רענון.</div>
-  </div>
-  <aside class="notes"><p class="time">⏱ כ-6 דק׳</p><ul><li>זו הבדיקה שהכי חשוב לא לדלג עליה. אפליקציה שמראה נתונים של משתמשים אחרים היא הבעיה הכי חמורה שיכולה לקרות.</li><li>מי שמחובר ל-MCP של Supabase (בשקף ההערות הבא): Claude יכול לבדוק את המדיניות ישירות במסד הנתונים.</li></ul></aside>
-</section>
-
-<section class="slide" data-mod="3">
-  <div class="kicker"><span class="mod">רשות</span> · למתקדמים</div>
-  <h2>רשות: Claude עובד ישירות ב-Supabase דרך MCP</h2>
-  <div class="body">
-    <p class="lead" style="color:var(--ink);max-width:none">במקום להעתיק SQL ל-SQL Editor, מחברים את Claude Code ל-Supabase. אז הוא יכול ליצור טבלאות, להריץ שאילתות ולבדוק את ה-RLS בעצמו.</p>
-    <div class="code xs mt">claude mcp add --transport http supabase https://mcp.supabase.com/mcp</div>
-    <ol class="steps sm mt">
-      <li>מריצים את הפקודה בטרמינל, מחוץ ל-Claude Code</li>
-      <li>בתוך Claude Code מקלידים <span class="en">/mcp</span>, בוחרים supabase ומתחברים בדפדפן</li>
-      <li>מבקשים: ״הצג את הטבלאות בפרויקט my-tasks ואת מדיניות ה-RLS שלהן״</li>
-    </ol>
-    <p class="hint">⚠️ מחברים רק לפרויקט פיתוח, לא לפרויקט עם נתונים אמיתיים של לקוחות. ומאשרים כל פעולה שמשנה את מסד הנתונים.</p>
-  </div>
-  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>זה רשות. מי שהספיק לסיים את התרגילים יכול לנסות.</li><li>[לוודא את הפקודה ואת הכתובת העדכנית של שרת ה-MCP בתיעוד של Supabase. אפשר להגביל אותו לפרויקט אחד ולמצב קריאה בלבד]</li><li>זה בדיוק מה שלמדנו על MCP: Claude מקבל ״ידיים״ בשירות חיצוני.</li></ul></aside>
-</section>
-
-<!-- ===================== 05 GitHub ===================== -->
+<!-- ===================== 03 GitHub ===================== -->
 <section class="slide divider" data-mod="4">
-  <div class="num">05</div>
+  <div class="num">03</div>
   <h1>GitHub</h1>
-  <p class="lead">שומרים את הפרויקט באינטרנט. משם Cloudflare ייקח אותו כדי לפרסם.</p>
-  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>עד עכשיו הכול רק במחשב שלכם. אם המחשב נופל, הכול נעלם. GitHub הוא גם הגיבוי.</li></ul></aside>
+  <p class="lead">פותחים לפרויקט בית: תיקייה ריקה באינטרנט, ש-Claude יעבוד עליה.</p>
+  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>מתחילים מ-GitHub כי Claude בענן צריך תיקייה לעבוד עליה, ו-Cloudflare צריך תיקייה לפרסם ממנה.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="4">
-  <div class="kicker"><span class="mod">GitHub</span> · למה צריך</div>
-  <h2>למה הפרויקט צריך להיות ב-GitHub</h2>
+  <div class="kicker"><span class="mod">GitHub</span> · חמש מילים שתראו היום</div>
+  <h2>המילים של GitHub, בעברית פשוטה</h2>
   <div class="body">
-    <div class="grid g3">
-      <div class="card"><div class="icon">💾</div><h3>גיבוי והיסטוריה</h3><p>כל שמירה (commit) נשמרת. שבר משהו? חוזרים לגרסה שעבדה.</p></div>
-      <div class="card"><div class="icon">🌉</div><h3>הגשר ל-Cloudflare</h3><p>Cloudflare לא רואה את המחשב שלכם. הוא לוקח את הקוד מ-GitHub.</p></div>
-      <div class="card acc"><div class="icon">🔁</div><h3>עדכון אוטומטי</h3><p>כל push ל-GitHub מפרסם מחדש את האתר, בלי לעשות כלום נוסף.</p></div>
-    </div>
-    <table class="cmp sm mt">
-      <tr><th>מילה</th><th>מה זה אומר</th></tr>
-      <tr><td>Repository (ריפו)</td><td>תיקיית הפרויקט באתר GitHub</td></tr>
-      <tr><td>Commit</td><td>שמירת תמונת מצב של הקבצים, במחשב שלכם</td></tr>
-      <tr><td>Push</td><td>העלאת השמירות ל-GitHub. רק אחרי זה הן באינטרנט</td></tr>
+    <table class="cmp">
+      <tr><th>המילה</th><th>מה זה אומר</th><th>מתי תראו אותה</th></tr>
+      <tr><td>Repository (ריפו)</td><td>התיקייה של הפרויקט</td><td>עכשיו, כשפותחים אותה</td></tr>
+      <tr><td>Commit</td><td>שמירה של שינוי, עם הסבר קצר</td><td>בכל פעם ש-Claude שומר</td></tr>
+      <tr><td>Branch (ענף)</td><td>עותק צדדי לעבודה, כדי לא לשבור את המקור</td><td>Claude תמיד עובד על ענף</td></tr>
+      <tr><td>Pull Request</td><td>הצעת שינוי שמחכה לאישור שלכם</td><td>בסוף כל בקשה ל-Claude</td></tr>
+      <tr><td>Merge</td><td>אישור ההצעה: השינוי נכנס לגרסה הראשית</td><td>כשאתם לוחצים ״אשר״</td></tr>
     </table>
   </div>
-  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>לא מקלידים פקודות git: מבקשים מ-Claude במילים, והוא מריץ ומבקש אישור.</li><li>ההבדל החשוב: commit בלי push לא מעלה כלום. ״שמרתי אבל האתר לא השתנה״ = שכחתם push.</li></ul></aside>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>הדימוי: עורכים מסמך במצב ״הצעות״ ב-Google Docs. Claude מציע שינויים (Pull Request), ואתם לוחצים ״קבל״ (Merge).</li><li>לא צריך לזכור את המילים. רק להכיר אותן כשהן מופיעות על המסך.</li></ul></aside>
 </section>
 
 <section class="slide workshop" data-mod="4">
-  <div class="kicker"><span class="badge work">תרגיל</span> · מעלים ל-GitHub, בלי סודות</div>
-  <h2>תרגיל: מעלים את הפרויקט לריפו פרטי</h2>
-  <div class="body pc">
-    <div class="lbl">1 · בדיקה לפני העלאה</div>
-    <div class="code he xs"><button class="copy">העתק</button>אני רוצה להעלות את הפרויקט ל-GitHub. קודם ודא ש-.env.local, node_modules ו-dist מופיעים ב-.gitignore, וחפש בקוד מפתחות או סיסמאות שכתובים ישירות בקבצים. הצג לי את רשימת הקבצים שיעלו, ועצור כדי שאאשר.</div>
-    <div class="lbl">2 · ההעלאה</div>
-    <div class="code he xs"><button class="copy">העתק</button>צור ריפו פרטי ב-GitHub בשם my-tasks, שמור commit עם הודעה ברורה, ועשה push. הסבר לי כל פקודה לפני שאתה מריץ אותה. בסוף תן לי את הכתובת של הריפו.</div>
-    <div class="done-when" style="margin-top:14px;font-size:24px;padding:14px 24px">✅ סיימתם כש: הריפו נפתח ב-GitHub, ואין בו את הקובץ .env.local.</div>
+  <div class="kicker"><span class="badge work">תרגיל</span> · בדפדפן, באתר GitHub</div>
+  <h2>תרגיל: פותחים תיקייה לפרויקט</h2>
+  <div class="body">
+    <ol class="steps sm" style="margin-top:12px">
+      <li>ב-<span class="en">github.com</span> לוחצים על <strong>+</strong> בפינה העליונה ← <strong>New repository</strong></li>
+      <li>Repository name: <span class="en">my-tasks</span></li>
+      <li>בוחרים <strong>Private</strong>, כדי שרק אתם תראו את הקבצים</li>
+      <li>מסמנים <strong>Add a README file</strong>, כדי שהתיקייה לא תהיה ריקה לגמרי</li>
+      <li>לוחצים <strong>Create repository</strong></li>
+    </ol>
+    <div class="done-when">✅ סיימתם כש: יש לכם ריפו בשם my-tasks, ובתוכו קובץ אחד: README.md.</div>
   </div>
-  <aside class="notes"><p class="time">⏱ כ-6 דק׳</p><ul><li>.env.local נשאר רק במחשב. את אותם ערכים נכניס ל-Cloudflare בשלב הבא, בהגדרות.</li><li>node_modules הוא תיקייה ענקית של ספריות, שאפשר להתקין מחדש בכל רגע. dist הוא תוצאת הבנייה. שניהם לא עולים.</li><li>בודקים ב-GitHub בעיניים: לוחצים על הריפו ומוודאים ש-.env.local לא ברשימה.</li></ul></aside>
+  <aside class="notes"><p class="time">⏱ כ-4 דק׳</p><ul><li>README הוא דף ההסבר של הפרויקט. כרגע הוא ריק, ו-Claude ימלא אותו.</li><li>ריפו פרטי: הקוד מוסתר. האתר עצמו יהיה פתוח לכולם בכל מקרה, דרך Cloudflare.</li><li>[לוודא את שמות הכפתורים בממשק העדכני של GitHub]</li></ul></aside>
 </section>
 
-<!-- ===================== 06 Cloudflare ===================== -->
+<!-- ===================== 04 Claude Code cloud ===================== -->
+<section class="slide divider" data-mod="2">
+  <div class="num">04</div>
+  <h1>Claude Code בענן</h1>
+  <p class="lead">פותחים את Claude Code על התיקייה החדשה, ובונים את המסך הראשון.</p>
+  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>מכאן Claude עושה את העבודה. התפקיד שלכם: להסביר, לבדוק ולאשר.</li></ul></aside>
+</section>
+
+<section class="slide workshop" data-mod="2">
+  <div class="kicker"><span class="badge work">איך עושים</span> · פעם אחת</div>
+  <h2>פותחים את Claude Code על הריפו</h2>
+  <div class="body">
+    <ol class="steps sm" style="margin-top:12px">
+      <li>נכנסים ל-<span class="en">claude.ai/code</span></li>
+      <li>בפעם הראשונה: מחברים את חשבון GitHub, ומאשרים ל-Claude גישה לריפו my-tasks</li>
+      <li>בוחרים את הריפו <span class="en">my-tasks</span>, ומשאירים את הסביבה (environment) כמו שהיא</li>
+      <li>כותבים את ההודעה הראשונה בתיבה, ושולחים</li>
+    </ol>
+    <div class="example mt"><div class="who">מה קורה עכשיו</div><p>Claude מקבל עותק של התיקייה על מחשב בענן. כל מה שהוא בונה חוזר ל-GitHub כ<strong>הצעת שינוי</strong>, ושום דבר לא נכנס בלי שאישרתם.</p></div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-5 דק׳</p><ul><li>אם הריפו לא מופיע ברשימה: צריך לתת ל-Claude הרשאה אליו ב-GitHub. Claude מציג קישור להגדרה.</li><li>אפשר לפתוח את אותה שיחה גם מאפליקציית Claude בטלפון, ולהמשיך משם.</li><li>[לוודא את שמות המסכים העדכניים ב-claude.ai/code]</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="2">
+  <div class="kicker"><span class="mod">הבקשה הראשונה</span> · קודם תוכנית, אחר כך קוד</div>
+  <h2>מבקשים מ-Claude תוכנית, לפני שהוא כותב קוד</h2>
+  <div class="body">
+    <p class="lead" style="color:var(--ink);max-width:none;font-size:30px">תוכנית נותנת לכם לבדוק שהוא הבין, לפני שנכתבה שורה אחת. תיקון של תוכנית לוקח דקה, ותיקון של קוד לוקח הרבה יותר.</p>
+    <div class="code he xs mt"><button class="copy">העתק</button>אני רוצה לבנות אפליקציית ווב בשם ״המשימות שלי״. כל משתמש נרשם עם מייל וסיסמה, ורואה רק את המשימות שלו. אפשר להוסיף משימה, לסמן שבוצעה ולמחוק. האתר יתפרסם ב-Cloudflare Pages, והנתונים וההתחברות יהיו ב-Supabase. אני לא מתכנת: תבחר את הכלים בעצמך, ותסביר לי בפשטות. אל תכתוב קוד עדיין. הצג תוכנית בשלבים קטנים, ומה תצטרך ממני בכל שלב.</div>
+    <p class="hint">⚡ קוראים את התוכנית לפני שמאשרים. לא ברור משהו? שואלים: ״מה זה X, ולמה צריך אותו?״</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-5 דק׳</p><ul><li>״אני לא מתכנת״ משנה את התשובה: Claude מסביר במילים פשוטות, ובוחר בעצמו את הכלים הטכניים (בדרך כלל React עם Vite).</li><li>״מה תצטרך ממני בכל שלב״: ככה יודעים מראש מתי צריך ללכת ל-Supabase או ל-Cloudflare.</li></ul></aside>
+</section>
+
+<section class="slide workshop" data-mod="2">
+  <div class="kicker"><span class="badge work">תרגיל</span> · המסך הראשון</div>
+  <h2>תרגיל: Claude בונה מסך ראשון, ואתם מאשרים</h2>
+  <div class="body pc">
+    <div class="lbl">1 · הבקשה (באותה שיחה)</div>
+    <div class="code he xs"><button class="copy">העתק</button>התוכנית מאושרת. בנה עכשיו רק את המסך הראשי, עם משימות לדוגמה ובלי Supabase עדיין: שדה להוספת משימה, רשימה עם תיבת סימון ליד כל משימה, וכפתור מחיקה. עיצוב נקי ומותאם לטלפון, בעברית מימין לשמאל. ודא שהבנייה של הפרויקט עוברת בלי שגיאות, מלא את README.md בהסבר קצר, ופתח Pull Request.</div>
+    <div class="lbl">2 · ב-GitHub: פותחים את ה-Pull Request ← קוראים את התיאור ← לוחצים Merge pull request</div>
+    <div class="done-when" style="margin-top:14px;font-size:24px;padding:14px 24px">✅ סיימתם כש: בריפו my-tasks ב-GitHub מופיעים קבצי האפליקציה, וה-README מסביר מה היא עושה.</div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-10 דק׳</p><ul><li>את המסך עוד אי אפשר לראות: הוא רק קבצים. בשלב הבא Cloudflare יפרסם אותו, ואז נראה.</li><li>״ודא שהבנייה עוברת״: Claude מריץ בדיקה במחשב שלו בענן. ככה לא מאשרים משהו שבור.</li><li>Claude כותב בסוף התשובה קישור ל-Pull Request. לוחצים עליו.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="2">
+  <div class="kicker"><span class="mod">איך מבקשים</span> · נכון לכל השיעור</div>
+  <h2>איך מבקשים שינוי שעובד מהפעם הראשונה</h2>
+  <div class="body">
+    <div class="grid g2">
+      <div class="card"><h3>❌ בקשה עמומה</h3><p>״זה לא עובד, תתקן״. Claude לא יודע מה ראיתם, ומה ציפיתם לראות.</p></div>
+      <div class="card acc"><h3>✅ בקשה ברורה</h3><p>מה קרה, מה רציתם שיקרה, ומה לא לשנות. ואם יש הודעת שגיאה: מדביקים אותה כמו שהיא.</p></div>
+    </div>
+    <div class="code he xs mt"><button class="copy">העתק</button>בעיה: כשלוחצים ״הוסף״ עם שדה ריק, נוספת משימה ריקה. מה אני רוצה: לא לאפשר משימה ריקה, ולהציג הודעה קטנה באדום מתחת לשדה. תשנה רק את מה שצריך, ופתח Pull Request.</div>
+    <p class="hint">⚡ שלושה הרגלים: שינוי אחד בכל בקשה · צילום מסך כשמשהו נראה לא טוב · ״פתח Pull Request״ בסוף כל בקשה.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>אפשר לצרף צילום מסך להודעה ב-claude.ai/code. זה הכי מהיר כשמשהו בעיצוב לא נראה טוב.</li><li>אם Claude הלך לכיוון לא נכון: עוצרים אותו, ואומרים ״בטל את מה שעשית ונתחיל מחדש בשלב הזה״.</li></ul></aside>
+</section>
+
+<!-- ===================== 05 Cloudflare ===================== -->
 <section class="slide divider" data-mod="1">
-  <div class="num">06</div>
+  <div class="num">05</div>
   <h1>Cloudflare</h1>
-  <p class="lead">מפרסמים את האפליקציה בכתובת אמיתית, ומחברים אותה כך שכל push יעדכן אותה לבד.</p>
-  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>הרגע שכולם מחכים לו: לשלוח לינק לחבר ולראות שזה עובד אצלו.</li></ul></aside>
+  <p class="lead">מחברים את GitHub ל-Cloudflare, ורואים את האפליקציה בכתובת אמיתית.</p>
+  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>עושים את זה מוקדם, כדי שמכאן והלאה כל שינוי ייראה מיד באתר.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="1">
   <div class="kicker"><span class="mod">Cloudflare</span> · מה קורה מאחורי הקלעים</div>
-  <h2>מה Cloudflare Pages עושה בכל push</h2>
+  <h2>מה Cloudflare עושה בכל פעם שמאשרים שינוי</h2>
   <div class="body">
     <div class="flow g">
-      <div class="step"><b>1 · push ל-GitHub</b><span>אתם (או Claude) מעלים שינוי</span></div><div class="arrow">←</div>
-      <div class="step"><b>2 · Cloudflare מוריד</b><span>לוקח את הקוד העדכני מהריפו</span></div><div class="arrow">←</div>
-      <div class="step"><b>3 · בנייה</b><span>מריץ npm run build ומקבל תיקייה dist</span></div><div class="arrow">←</div>
-      <div class="step ro"><b>4 · באוויר</b><span>האתר מתעדכן בכתובת ‎*.pages.dev</span></div>
+      <div class="step"><b>1 · מאשרים ב-GitHub</b><span>לוחצים Merge</span></div><div class="arrow">←</div>
+      <div class="step"><b>2 · Cloudflare שם לב</b><span>ולוקח את הקבצים החדשים</span></div><div class="arrow">←</div>
+      <div class="step"><b>3 · בונה</b><span>הופך את הקוד לאתר</span></div><div class="arrow">←</div>
+      <div class="step ro"><b>4 · מפרסם</b><span>האתר מתעדכן תוך דקה-שתיים</span></div>
     </div>
     <div class="grid g2 mt">
-      <div class="card"><h3>🔨 Build</h3><p>הבנייה הופכת את קוד ה-React לקבצים שכל דפדפן יודע לפתוח. בזמן הבנייה נכנסים גם משתני הסביבה.</p></div>
-      <div class="card acc"><h3>🌍 Deploy</h3><p>הקבצים שנבנו מתפרסמים בשרתים של Cloudflare בכל העולם, ולכן האתר מהיר מכל מקום.</p></div>
+      <div class="card"><h3>🔁 אוטומטי</h3><p>מחברים פעם אחת. מאז, כל אישור ב-GitHub מעדכן את האתר בלי שתעשו כלום.</p></div>
+      <div class="card acc"><h3>👀 תצוגה מקדימה</h3><p>גם להצעת שינוי שעוד לא אישרתם, Cloudflare יוצר כתובת זמנית. בודקים בה לפני שמאשרים.</p></div>
     </div>
   </div>
-  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>מגדירים את החיבור פעם אחת. מאז כל push מפרסם לבד, תוך דקה-שתיים.</li><li>[Cloudflare מציע גם פרסום דרך Workers. לשיעור בחרנו ב-Pages כי החיבור ל-GitHub שם הכי פשוט. לוודא שהמסכים עדכניים]</li></ul></aside>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>התצוגה המקדימה היא הדרך שלנו לראות שינויים לפני שהם נכנסים. היא תהיה חשובה מאוד בשלב 07.</li></ul></aside>
 </section>
 
 <section class="slide workshop" data-mod="1">
   <div class="kicker"><span class="badge work">איך עושים</span> · בממשק של Cloudflare, פעם אחת</div>
-  <h2>מחברים את הריפו ל-Cloudflare Pages</h2>
+  <h2>מחברים את הריפו ל-Cloudflare</h2>
   <div class="body">
     <ol class="steps sm" style="margin-top:12px">
       <li>ב-<span class="en">dash.cloudflare.com</span>: <strong>Workers &amp; Pages</strong> ← <strong>Create</strong> ← לשונית <strong>Pages</strong> ← <strong>Connect to Git</strong></li>
       <li>מחברים את חשבון GitHub, ובוחרים את הריפו <span class="en">my-tasks</span></li>
-      <li>Framework preset: <strong>React (Vite)</strong>. בדיקה: Build command = <span class="en">npm run build</span>, ו-Output directory = <span class="en">dist</span></li>
-      <li>Environment variables: מוסיפים את <span class="en">VITE_SUPABASE_URL</span> ואת <span class="en">VITE_SUPABASE_ANON_KEY</span>, עם אותם ערכים מ-.env.local</li>
+      <li>ממלאים את הגדרות הבנייה ש-Claude נותן לכם (הבקשה למטה)</li>
       <li>לוחצים <strong>Save and Deploy</strong>, ומחכים שהבנייה תסתיים</li>
     </ol>
-    <p class="hint">⚡ לא בטוחים בהגדרות? שואלים את Claude: ״מה ה-build command, ה-output directory ומשתני הסביבה שצריך ל-Cloudflare Pages בפרויקט הזה?״</p>
+    <div class="code he xs mt"><button class="copy">העתק</button>אני מחבר את הריפו ל-Cloudflare Pages. מה בדיוק לבחור ולמלא במסך ההגדרות: Framework preset, Build command ו-Build output directory? תן לי את הערכים בטבלה.</div>
   </div>
-  <aside class="notes"><p class="time">⏱ כ-6 דק׳</p><ul><li>זה החלק היחיד שעושים בעכבר, לא עם Claude. מראים על המסך צעד אחרי צעד.</li><li>משתני הסביבה חייבים להיות מוגדרים לפני הבנייה. מי ששכח: מוסיף אותם ב-Settings ← Variables and Secrets, ואז Deployments ← Retry deployment.</li><li>[לוודא את שמות הכפתורים והלשוניות העדכניים בממשק של Cloudflare]</li></ul></aside>
+  <aside class="notes"><p class="time">⏱ כ-6 דק׳</p><ul><li>זה החלק היחיד שעושים בעכבר בלי Claude. מראים על המסך צעד אחרי צעד.</li><li>בדרך כלל התשובה תהיה: React (Vite), npm run build, dist.</li><li>[לוודא את שמות הכפתורים והלשוניות העדכניים בממשק של Cloudflare]</li></ul></aside>
 </section>
 
 <section class="slide workshop" data-mod="1">
-  <div class="kicker"><span class="badge work">תרגיל</span> · הצעד האחרון</div>
-  <h2>תרגיל: מחברים את הכתובת החדשה ל-Supabase</h2>
-  <div class="body pc">
-    <p class="lead" style="color:var(--ink);max-width:none;font-size:30px">האתר עלה, אבל Supabase עדיין לא מכיר את הכתובת החדשה. בלי זה, קישורי אישור במייל יחזרו ל-localhost במקום לאתר.</p>
-    <div class="lbl">1 · שואלים את Claude מה לעשות</div>
-    <div class="code he xs"><button class="copy">העתק</button>האפליקציה עלתה ל-Cloudflare Pages בכתובת [https://my-tasks.pages.dev]. מה בדיוק צריך לשנות בהגדרות של Supabase Auth כדי שההרשמה וההתחברות יעבדו בכתובת הזו? תן לי את הצעדים בממשק.</div>
-    <div class="lbl">2 · ב-Supabase: Authentication ← URL Configuration ← מעדכנים את Site URL ומוסיפים את הכתובת ל-Redirect URLs</div>
-    <div class="done-when" style="margin-top:14px;font-size:24px;padding:14px 24px">✅ סיימתם כש: פותחים את הכתובת ‎.pages.dev בטלפון, נרשמים, ומוסיפים משימה. שלחו את הלינק למי שיושב לידכם.</div>
+  <div class="kicker"><span class="badge work">תרגיל</span> · הרגע הגדול</div>
+  <h2>תרגיל: פותחים את האפליקציה בטלפון</h2>
+  <div class="body">
+    <ol class="steps sm" style="margin-top:12px">
+      <li>כשהבנייה מסתיימת, Cloudflare מציג כתובת שנגמרת ב-<span class="en">.pages.dev</span></li>
+      <li>פותחים אותה במחשב, ואחר כך בטלפון</li>
+      <li>מוסיפים משימה, מסמנים ומוחקים</li>
+      <li>מרעננים את הדף: המשימות נעלמו. זה בסדר, ככה זה אמור להיות עכשיו</li>
+    </ol>
+    <div class="done-when">✅ סיימתם כש: האפליקציה נפתחת בטלפון. שלחו את הכתובת למי שיושב לידכם.</div>
   </div>
-  <aside class="notes"><p class="time">⏱ כ-6 דק׳</p><ul><li>Site URL היא הכתובת הראשית שאליה Supabase שולח משתמשים אחרי אישור במייל או איפוס סיסמה.</li><li>משאירים גם את http://localhost:5173 ב-Redirect URLs, כדי שהפיתוח במחשב ימשיך לעבוד.</li><li>הרגע לחגוג: לבקש מכמה משתתפים לשלוח את הלינק שלהם בצ׳אט של הקורס.</li></ul></aside>
+  <aside class="notes"><p class="time">⏱ כ-5 דק׳</p><ul><li>למה המשימות נעלמות: הן שמורות רק בדפדפן, בזיכרון. זו בדיוק הבעיה ש-Supabase פותר בשלב הבא.</li><li>אם הבנייה נכשלה: מעתיקים את ההודעה מ-Cloudflare ומדביקים ל-Claude: ״הבנייה ב-Cloudflare נכשלה, הנה ההודעה. מה לתקן?״</li></ul></aside>
 </section>
 
-<!-- ===================== 07 workflow ===================== -->
+<!-- ===================== 06 Supabase ===================== -->
+<section class="slide divider" data-mod="3">
+  <div class="num">06</div>
+  <h1>Supabase</h1>
+  <p class="lead">מוסיפים משתמשים, ושומרים את המשימות כך שלא ייעלמו ברענון.</p>
+  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>זה השלב הכי חשוב בשיעור, כי פה נמצאת האבטחה. לוקחים בו זמן.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="3">
+  <div class="kicker"><span class="mod">Supabase</span> · שלושה דברים שנשתמש בהם</div>
+  <h2>מה Supabase נותן לאפליקציה</h2>
+  <div class="body">
+    <div class="grid g3">
+      <div class="card"><div class="icon">🗄️</div><h3>טבלה</h3><p>כמו גיליון אקסל: שורה לכל משימה, ועמודות כמו ״מה המשימה״ ו״בוצעה?״.</p></div>
+      <div class="card"><div class="icon">🔐</div><h3>משתמשים</h3><p>הרשמה, כניסה ויציאה עם מייל וסיסמה. Supabase שומר את הרשימה.</p></div>
+      <div class="card acc"><div class="icon">🛡️</div><h3>השומר (RLS)</h3><p>כלל שבודק בכל בקשה: האם המשימה הזו שייכת למי שמבקש אותה?</p></div>
+    </div>
+    <p class="hint">⚡ את כל הקוד Claude כותב. אתם עושים שלושה דברים: פותחים פרויקט, מעתיקים שני ערכים, ומדביקים פקודה אחת.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>RLS הוא קיצור של Row Level Security: אבטחה ברמת השורה. כל שורה בטבלה ״יודעת״ למי היא שייכת.</li></ul></aside>
+</section>
+
+<section class="slide workshop" data-mod="3">
+  <div class="kicker"><span class="badge work">איך עושים</span> · בממשק של Supabase</div>
+  <h2>פותחים פרויקט ב-Supabase, ומעתיקים שני ערכים</h2>
+  <div class="body">
+    <ol class="steps sm" style="margin-top:12px">
+      <li>ב-<span class="en">supabase.com/dashboard</span> לוחצים <strong>New project</strong>, ונותנים לו את השם <span class="en">my-tasks</span></li>
+      <li>סיסמה למסד הנתונים: לוחצים <strong>Generate</strong> ושומרים אותה. אזור: הקרוב אליכם</li>
+      <li>מחכים כדקה, ולוחצים <strong>Connect</strong> בראש המסך</li>
+      <li>מעתיקים לפתק שני ערכים: <strong>Project URL</strong> ו<strong>המפתח הציבורי</strong> (publishable או anon)</li>
+    </ol>
+    <div class="grid g2 mt tight">
+      <div class="card"><h3>✅ המפתח הציבורי</h3><p>מותר שיהיה באתר. הוא כמו כתובת של בניין: כולם רואים אותה, אבל השומר מחליט מי נכנס.</p></div>
+      <div class="card" style="border-color:var(--red)"><h3>⛔ המפתח הסודי (secret)</h3><p>מפתח מאסטר שעוקף את השומר. לא מעתיקים אותו לשום מקום.</p></div>
+    </div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-5 דק׳</p><ul><li>בפרויקטים חדשים המפתחות נקראים publishable ו-secret. בפרויקטים ישנים: anon ו-service_role. התפקיד זהה.</li><li>[לוודא את שמות הכפתורים העדכניים בממשק של Supabase]</li></ul></aside>
+</section>
+
+<section class="slide workshop" data-mod="3">
+  <div class="kicker"><span class="badge work">תרגיל</span> · הטבלה והשומר</div>
+  <h2>תרגיל: Claude כותב טבלה, אתם מדביקים</h2>
+  <div class="body pc">
+    <div class="lbl">1 · ב-Claude Code</div>
+    <div class="code he xs"><button class="copy">העתק</button>כתוב לי פקודת SQL ל-Supabase שיוצרת טבלה בשם tasks: לכל משימה יש מזהה, המשתמש שיצר אותה, הטקסט, האם בוצעה, ותאריך יצירה. הפעל Row Level Security, והוסף כלל שכל משתמש יכול לראות, להוסיף, לשנות ולמחוק רק את המשימות שלו. תן לי את הפקודה בבלוק אחד, והסבר במשפט אחד מה כל חלק עושה.</div>
+    <div class="lbl">2 · ב-Supabase: SQL Editor ← New query ← מדביקים את הפקודה ← Run</div>
+    <div class="lbl">3 · בודקים: Table Editor ← רואים טבלה tasks, ולידה סימון שה-RLS מופעל</div>
+    <div class="done-when" style="margin-top:14px;font-size:24px;padding:14px 24px">✅ סיימתם כש: יש ב-Supabase טבלה tasks, ו-Supabase לא מציג לידה אזהרה.</div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-8 דק׳</p><ul><li>למה מדביקים ידנית: Claude בענן לא מחובר ל-Supabase שלכם. ככה גם רואים בדיוק מה רץ.</li><li>אם Supabase מציג אזהרה שה-RLS כבוי: עוצרים ומדביקים ל-Claude את האזהרה.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="3">
+  <div class="kicker"><span class="mod">Supabase</span> · השקף הכי חשוב בשיעור</div>
+  <h2>השומר (RLS): כל אחד רואה רק את שלו</h2>
+  <div class="body">
+    <div class="grid g3">
+      <div class="card"><div class="icon">🏷️</div><h3>כל משימה מסומנת</h3><p>כשמשתמש מוסיף משימה, נשמר לידה גם מי הוסיף אותה.</p></div>
+      <div class="card"><div class="icon">🚪</div><h3>השומר דולק</h3><p>מרגע שה-RLS מופעל, אף אחד לא רואה כלום, חוץ ממה שכלל מתיר.</p></div>
+      <div class="card acc"><div class="icon">📜</div><h3>הכלל</h3><p>״מותר לראות ולשנות משימה רק אם אתה מי שהוסיף אותה״.</p></div>
+    </div>
+    <p class="hint">⚠️ שתי טעויות: <strong>השומר כבוי</strong> = כל אחד רואה את המשימות של כולם. <strong>השומר דולק בלי כלל</strong> = אף אחד לא רואה כלום, והרשימה תמיד ריקה.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-4 דק׳</p><ul><li>למה זה כל כך חשוב: האתר מדבר עם Supabase ישירות מהדפדפן של המשתמש. אם אין שומר, מי שמבין קצת יכול לבקש את כל הנתונים.</li><li>Supabase מציג אזהרה בממשק על טבלה בלי RLS. אם רואים אזהרה, עוצרים ומתקנים.</li></ul></aside>
+</section>
+
+<section class="slide workshop" data-mod="3">
+  <div class="kicker"><span class="badge work">תרגיל</span> · מחברים הכול</div>
+  <h2>תרגיל: הרשמה, כניסה, ומשימות שנשמרות</h2>
+  <div class="body pc">
+    <div class="lbl">1 · ב-Claude Code</div>
+    <div class="code he xs"><button class="copy">העתק</button>חבר את האפליקציה ל-Supabase: מסך הרשמה וכניסה עם מייל וסיסמה, כפתור יציאה, ומי שלא נכנס רואה רק את מסך הכניסה. החלף את המשימות לדוגמה בטבלה tasks. את הכתובת והמפתח הציבורי קרא ממשתני סביבה, ואל תכתוב אותם בקוד. תגיד לי בדיוק אילו שמות של משתני סביבה להגדיר ב-Cloudflare, ופתח Pull Request.</div>
+    <div class="lbl">2 · ב-Cloudflare: הפרויקט ← Settings ← Variables and Secrets ← מוסיפים את שני המשתנים, עם הערכים מהפתק</div>
+    <div class="lbl">3 · ב-Supabase: Authentication ← URL Configuration ← Site URL = כתובת ה-‎.pages.dev שלכם</div>
+    <div class="done-when" style="margin-top:14px;font-size:24px;padding:14px 24px">✅ סיימתם כש: בכתובת התצוגה המקדימה של ה-Pull Request אפשר להירשם ולהוסיף משימה, והיא נשארת אחרי רענון.</div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-12 דק׳</p><ul><li>משתני סביבה הם ״פתקים״ ש-Cloudflare מעביר לאתר בזמן הבנייה. ככה הערכים לא כתובים בקוד ב-GitHub.</li><li>מגדירים את המשתנים גם ל-Production וגם ל-Preview. אחרי הוספה צריך בנייה חדשה: ב-Deployments ← Retry deployment.</li><li>Site URL: הכתובת שאליה Supabase מחזיר משתמשים אחרי אישור במייל. כדאי להוסיף גם ב-Redirect URLs את https://*.my-tasks.pages.dev/** כדי שגם התצוגות המקדימות יעבדו.</li><li>לשיעור אפשר לכבות את אישור המייל: Authentication ← Sign In / Providers ← Email ← Confirm email. באפליקציה אמיתית משאירים דולק.</li><li>כתובת התצוגה המקדימה מופיעה ב-Pull Request ב-GitHub, בתגובה של Cloudflare. [לוודא]</li></ul></aside>
+</section>
+
+<section class="slide workshop" data-mod="3">
+  <div class="kicker"><span class="badge work">תרגיל</span> · בודקים את השומר</div>
+  <h2>תרגיל: שני משתמשים, שתי רשימות</h2>
+  <div class="body">
+    <ol class="steps sm" style="margin-top:12px">
+      <li>בכתובת התצוגה המקדימה: נרשמים במשתמש ראשון, ומוסיפים שתי משימות</li>
+      <li>פותחים חלון גלישה בסתר, ונרשמים במשתמש שני עם מייל אחר</li>
+      <li>בודקים: המשתמש השני רואה רשימה ריקה, ולא את המשימות של הראשון</li>
+      <li>הכול עובד? חוזרים ל-Pull Request ב-GitHub ולוחצים <strong>Merge</strong></li>
+    </ol>
+    <div class="done-when">✅ סיימתם כש: כל משתמש רואה רק את המשימות שלו, גם בכתובת הראשית של האתר.</div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-6 דק׳</p><ul><li>זו הבדיקה שהכי חשוב לא לדלג עליה. אפליקציה שמראה נתונים של אחרים היא התקלה הכי חמורה שיכולה לקרות.</li><li>שימו לב לסדר: בודקים בתצוגה המקדימה, ורק אז מאשרים. זה מחזור העבודה של השלב הבא.</li></ul></aside>
+</section>
+
+<!-- ===================== 07 ===================== -->
 <section class="slide divider" data-mod="7">
   <div class="num">07</div>
-  <h1>מחזור העבודה</h1>
-  <p class="lead">מעכשיו כל שיפור עובר באותה דרך: מבקשים, בודקים במחשב, מעלים, והאתר מתעדכן לבד.</p>
+  <h1>משפרים</h1>
+  <p class="lead">מעכשיו כל שיפור עובר באותה דרך: מבקשים, בודקים בתצוגה המקדימה, ומאשרים.</p>
   <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>האפליקציה באוויר. עכשיו לומדים איך משפרים אותה בלי לשבור את מה שעובד.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="7">
-  <div class="kicker"><span class="mod">מחזור העבודה</span> · חמישה צעדים שחוזרים על עצמם</div>
-  <h2>איך מוסיפים פיצ׳ר בלי לשבור את האתר</h2>
+  <div class="kicker"><span class="mod">מחזור העבודה</span> · ארבעה צעדים שחוזרים על עצמם</div>
+  <h2>איך מוסיפים שיפור, בלי לשבור את האתר</h2>
   <div class="body">
     <div class="flow g">
-      <div class="step"><b>1 · ענף חדש</b><span>עותק נפרד לשינוי</span></div><div class="arrow">←</div>
-      <div class="step"><b>2 · מבקשים</b><span>שינוי אחד, ברור</span></div><div class="arrow">←</div>
-      <div class="step"><b>3 · בודקים במחשב</b><span>ב-localhost</span></div><div class="arrow">←</div>
-      <div class="step"><b>4 · Pull Request</b><span>Cloudflare יוצר כתובת תצוגה מקדימה</span></div><div class="arrow">←</div>
-      <div class="step ro"><b>5 · ממזגים</b><span>האתר הראשי מתעדכן</span></div>
+      <div class="step"><b>1 · מבקשים</b><span>שינוי אחד, ברור, עם ״פתח Pull Request״</span></div><div class="arrow">←</div>
+      <div class="step"><b>2 · Claude מציע</b><span>הצעת שינוי ב-GitHub</span></div><div class="arrow">←</div>
+      <div class="step"><b>3 · בודקים</b><span>בכתובת התצוגה המקדימה</span></div><div class="arrow">←</div>
+      <div class="step ro"><b>4 · מאשרים</b><span>Merge, והאתר מתעדכן</span></div>
     </div>
     <div class="grid g2 mt">
-      <div class="card"><h3>🌿 למה ענף (branch)?</h3><p>השינוי נבנה בצד. האתר שהמשתמשים רואים לא משתנה עד שאתם ממזגים.</p></div>
-      <div class="card acc"><h3>👀 תצוגה מקדימה</h3><p>לכל Pull Request Cloudflare מפרסם כתובת נפרדת. בודקים בה לפני שממזגים.</p></div>
+      <div class="card"><h3>👍 משהו לא טוב?</h3><p>לא מאשרים. כותבים ל-Claude מה לתקן, והוא מעדכן את אותה הצעה.</p></div>
+      <div class="card acc"><h3>🛟 אישרתם ושבר משהו?</h3><p>מבקשים: ״בטל את השינוי האחרון ופתח Pull Request״. GitHub זוכר כל גרסה.</p></div>
     </div>
   </div>
-  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>בפרויקט אישי קטן אפשר גם לעבוד ישר על הענף הראשי. אבל ברגע שיש משתמשים אמיתיים, ענף + תצוגה מקדימה חוסכים תקלות.</li><li>שינוי במסד הנתונים (עמודה חדשה) משפיע מיד גם על האתר החי. לכן מוסיפים עמודות בזהירות, ולא מוחקים עמודות קיימות.</li></ul></aside>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>האתר הראשי לא משתנה עד שאתם מאשרים. זה מה שנותן ביטחון לנסות דברים.</li><li>שינוי בטבלה ב-Supabase (למשל עמודה חדשה) משפיע מיד גם על האתר הראשי. לכן מוסיפים עמודות בזהירות, ולא מוחקים עמודות קיימות.</li></ul></aside>
 </section>
 
 <section class="slide workshop" data-mod="7">
-  <div class="kicker"><span class="badge work">תרגיל</span> · פיצ׳ר שלם, מקצה לקצה</div>
+  <div class="kicker"><span class="badge work">תרגיל</span> · שיפור שלם, מההתחלה עד הסוף</div>
   <h2>תרגיל: מוסיפים תאריך יעד לכל משימה</h2>
   <div class="body pc">
-    <div class="lbl">1 · הבקשה</div>
-    <div class="code he xs"><button class="copy">העתק</button>פיצ׳ר חדש: תאריך יעד לכל משימה. צור ענף חדש בשם due-date. כתוב לי SQL שמוסיף עמודה due_date (תאריך, לא חובה) לטבלה tasks, ועצור עד שאריץ אותו ב-Supabase. אחר כך הוסף בחירת תאריך בטופס, הצג את התאריך ליד כל משימה, ומיין לפי תאריך. תגיד לי מה לבדוק ב-localhost.</div>
-    <div class="lbl">2 · אחרי שבדקתם במחשב</div>
-    <div class="code he xs"><button class="copy">העתק</button>עשה commit ו-push לענף due-date, ופתח Pull Request עם תיאור קצר של השינוי. אל תמזג: אני אבדוק בכתובת התצוגה המקדימה ואמזג בעצמי.</div>
-    <div class="done-when" style="margin-top:14px;font-size:24px;padding:14px 24px">✅ סיימתם כש: התאריך מופיע בכתובת התצוגה המקדימה, מיזגתם, והוא מופיע גם באתר הראשי.</div>
+    <div class="lbl">1 · ב-Claude Code</div>
+    <div class="code he xs"><button class="copy">העתק</button>שיפור חדש: תאריך יעד לכל משימה. קודם כתוב לי פקודת SQL שמוסיפה לטבלה tasks עמודה של תאריך יעד (לא חובה), ועצור עד שאגיד שהרצתי אותה ב-Supabase. אחר כך הוסף בחירת תאריך בטופס, הצג את התאריך ליד כל משימה, ומיין לפי תאריך. ודא שהבנייה עוברת, ופתח Pull Request.</div>
+    <div class="lbl">2 · ב-Supabase: SQL Editor ← מדביקים ← Run ← כותבים ל-Claude ״הרצתי״</div>
+    <div class="lbl">3 · ב-GitHub: פותחים את התצוגה המקדימה, בודקים, ולוחצים Merge</div>
+    <div class="done-when" style="margin-top:14px;font-size:24px;padding:14px 24px">✅ סיימתם כש: התאריך מופיע באתר הראשי, ליד כל משימה.</div>
   </div>
-  <aside class="notes"><p class="time">⏱ כ-12 דק׳</p><ul><li>את כתובת התצוגה המקדימה Cloudflare כותב כתגובה ב-Pull Request, או שרואים אותה ב-Deployments.</li><li>מיזוג: ב-GitHub, בדף ה-Pull Request ← Merge. Cloudflare מזהה ומפרסם לאתר הראשי.</li><li>מי שסיים מוקדם: פיצ׳ר נוסף לבחירתו, באותו מחזור. למשל: סינון ״הצג רק משימות פתוחות״.</li></ul></aside>
+  <aside class="notes"><p class="time">⏱ כ-12 דק׳</p><ul><li>זה כל מה שלמדנו בתרגיל אחד: בקשה ברורה, Supabase, הצעת שינוי, תצוגה מקדימה ואישור.</li><li>מי שסיים מוקדם: שיפור נוסף לבחירתו, באותה דרך. למשל: ״הצג רק משימות פתוחות״.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="7">
@@ -487,47 +503,47 @@ create policy "own tasks" on tasks for all
   <h2>שש תקלות נפוצות, ואיך מתקנים</h2>
   <div class="body">
     <div class="ex-grid g3x tight">
-      <div class="ex"><b>🔑 ״supabaseUrl is required״</b><span>המשתנה לא הגיע לאפליקציה. בודקים שהשם מתחיל ב-VITE_, ומפעילים מחדש את שרת הפיתוח.</span></div>
-      <div class="ex"><b>☁️ עובד במחשב, לא באתר</b><span>חסרים משתני סביבה ב-Cloudflare. מוסיפים ב-Settings, ואז Retry deployment.</span></div>
-      <div class="ex"><b>📭 הרשימה תמיד ריקה</b><span>RLS דולק בלי מדיניות מתאימה. מבקשים מ-Claude לבדוק את ה-policy.</span></div>
-      <div class="ex"><b>👀 רואים משימות של אחרים</b><span>RLS כבוי. מדליקים מיד ומוסיפים מדיניות. זו התקלה הכי חמורה.</span></div>
-      <div class="ex"><b>🔁 אישור מייל מחזיר ל-localhost</b><span>Site URL ב-Supabase לא עודכן לכתובת של האתר.</span></div>
-      <div class="ex"><b>🔨 Build failed</b><span>מעתיקים את הלוג מ-Cloudflare ומדביקים ל-Claude: ״הבנייה נכשלה, הנה הלוג. מה הבעיה?״</span></div>
+      <div class="ex"><b>🔨 הבנייה ב-Cloudflare נכשלה</b><span>מעתיקים את ההודעה מ-Cloudflare ומדביקים ל-Claude: ״הבנייה נכשלה, מה לתקן?״</span></div>
+      <div class="ex"><b>⚪ האתר נפתח ריק</b><span>חסרים משתני הסביבה ב-Cloudflare. מוסיפים, ולוחצים Retry deployment.</span></div>
+      <div class="ex"><b>📭 הרשימה תמיד ריקה</b><span>השומר דולק בלי כלל. מבקשים מ-Claude לבדוק את כללי ה-RLS.</span></div>
+      <div class="ex"><b>👀 רואים משימות של אחרים</b><span>השומר כבוי. מדליקים מיד. זו התקלה הכי חמורה.</span></div>
+      <div class="ex"><b>📧 נרשמתי ולא מצליח להיכנס</b><span>אישור המייל דולק. מאשרים במייל, או מכבים אותו לשיעור.</span></div>
+      <div class="ex"><b>🤷 השינוי לא מופיע באתר</b><span>לא לחצתם Merge, או שהבנייה עוד רצה. בודקים ב-Cloudflare ← Deployments.</span></div>
     </div>
-    <p class="hint">⚡ הכלל: תמיד מדביקים ל-Claude את הודעת השגיאה המלאה, ואומרים איפה היא הופיעה (דפדפן, טרמינל או Cloudflare).</p>
+    <p class="hint">⚡ הכלל: תמיד מדביקים ל-Claude את הודעת השגיאה המלאה, ואומרים איפה ראיתם אותה.</p>
   </div>
-  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>שגיאות בדפדפן רואים בכלי המפתחים: F12 ← Console.</li><li>הלוג של Cloudflare: Workers &amp; Pages ← הפרויקט ← Deployments ← הבנייה שנכשלה.</li></ul></aside>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>צילום מסך של השגיאה עובד מצוין. לא צריך להבין אותה, רק להעביר אותה ל-Claude.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="2">
   <div class="kicker"><span class="mod">דף עזר</span> · כל השיעור בעמוד אחד</div>
-  <h2>הסדר המלא, מהתיקייה הריקה ועד האתר</h2>
+  <h2>הסדר המלא, מחשבון ריק ועד אפליקציה באוויר</h2>
   <div class="body">
     <table class="cmp sm">
       <tr><th>שלב</th><th>מה עושים</th><th>איפה</th></tr>
-      <tr><td>1 · הכנות</td><td>Claude בודק כלים, מתחברים ל-gh</td><td>Claude Code</td></tr>
-      <tr><td>2 · תוכנית</td><td>plan mode ← PLAN.md ו-CLAUDE.md</td><td>Claude Code</td></tr>
-      <tr><td>3 · מסך ראשון</td><td>שלד Vite + React, נתונים לדוגמה</td><td>Claude Code + localhost</td></tr>
-      <tr><td>4 · נתונים</td><td>פרויקט, מפתחות, טבלה + RLS, התחברות</td><td>Supabase + Claude Code</td></tr>
-      <tr><td>5 · גיבוי</td><td>בדיקת סודות ← ריפו פרטי ← push</td><td>Claude Code + GitHub</td></tr>
-      <tr><td>6 · פרסום</td><td>Connect to Git, משתני סביבה, Site URL</td><td>Cloudflare + Supabase</td></tr>
-      <tr><td>7 · שיפורים</td><td>ענף ← בדיקה ← Pull Request ← מיזוג</td><td>כל הארבעה</td></tr>
+      <tr><td>1 · חשבונות</td><td>נרשמים לארבעה אתרים</td><td>הדפדפן</td></tr>
+      <tr><td>2 · תיקייה</td><td>ריפו פרטי my-tasks עם README</td><td>GitHub</td></tr>
+      <tr><td>3 · תוכנית ומסך</td><td>תוכנית ← מסך ראשון ← Pull Request ← Merge</td><td>Claude Code + GitHub</td></tr>
+      <tr><td>4 · באוויר</td><td>Connect to Git, הגדרות בנייה, כתובת ‎.pages.dev</td><td>Cloudflare</td></tr>
+      <tr><td>5 · נתונים</td><td>פרויקט ← שני ערכים ← טבלה עם שומר (RLS)</td><td>Supabase + Claude Code</td></tr>
+      <tr><td>6 · משתמשים</td><td>הרשמה וכניסה, משתני סביבה, Site URL</td><td>כל הארבעה</td></tr>
+      <tr><td>7 · שיפורים</td><td>בקשה ← Pull Request ← תצוגה מקדימה ← Merge</td><td>Claude Code + GitHub</td></tr>
     </table>
   </div>
-  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>זה השקף לצלם. מי שיבנה אפליקציה שנייה בבית עובר על הטבלה הזו לפי הסדר.</li></ul></aside>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>זה השקף לצלם. מי שבונה אפליקציה שנייה בבית עובר על הטבלה הזו לפי הסדר.</li></ul></aside>
 </section>
 
 <section class="slide" data-mod="2">
   <div class="kicker"><span class="mod">סיכום</span> · מה עכשיו יש לכם</div>
-  <h2>אפליקציה אמיתית, בכתובת אמיתית</h2>
+  <h2>אפליקציה אמיתית, בלי לכתוב שורת קוד</h2>
   <div class="body">
     <div class="machine">
-      <span class="part on">🤖 קוד מ-Claude Code</span><span class="part on">🗄️ נתונים ב-Supabase</span><span class="part on">🛡️ פרטיות עם RLS</span>
-      <span class="part on">📦 גיבוי ב-GitHub</span><span class="part on">☁️ אתר ב-Cloudflare</span><span class="part on">🔁 עדכון בכל push</span>
+      <span class="part on">🤖 קוד מ-Claude Code</span><span class="part on">📦 תיקייה ב-GitHub</span><span class="part on">☁️ כתובת ב-Cloudflare</span>
+      <span class="part on">🗄️ נתונים ב-Supabase</span><span class="part on">🛡️ שומר (RLS)</span><span class="part on">🔁 שיפורים באישור שלכם</span>
     </div>
     <div class="implication mt"><strong>הצעד הבא:</strong> החליפו את ״משימות״ במשהו שאתם באמת צריכים, ובנו אותו מחדש לפי דף העזר. אותם שבעה שלבים, אפליקציה אחרת.</div>
   </div>
-  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>רעיונות לאפליקציה הבאה: הרשמה לאירוע, רשימת ספקים, מעקב אימונים, ניהול השאלות ציוד.</li><li>שאלות מהקהל.</li></ul></aside>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>רעיונות לאפליקציה הבאה: הרשמה לאירוע, רשימת ספקים, מעקב אימונים, השאלת ציוד במשרד.</li><li>שאלות מהקהל.</li></ul></aside>
 </section>
 
 </div>
