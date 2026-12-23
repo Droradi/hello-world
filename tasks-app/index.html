@@ -16,7 +16,7 @@
     <div class="cover-text">
       <div class="kicker">שיעור מעשי</div>
       <h1>בונים אפליקציית משימות עם Claude Code</h1>
-      <p class="lead">ארבע מערכות, ומשימה אחת צעד אחר צעד: אפליקציה עם התחברות ונתונים, בכתובת אמיתית.</p>
+      <p class="lead">בונים אפליקציה צעד אחר צעד, ואז מעמיקים: סוכנים, CLAUDE.md, Skills ו-MCP.</p>
     </div>
     <div class="cc-mascot" data-say="היום בונים|ומעלים לאוויר|בלי לכתוב קוד לבד"></div>
   </div>
@@ -42,15 +42,19 @@
   <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>היכרות קצרה לפני שמתחילים.</li></ul></aside>
 </section><section class="slide" data-mod="2">
   <div class="kicker"><span class="mod">המפה</span> · מה עושים היום</div>
-  <h2>שני חלקים: מה זה, ומשימה</h2>
+  <h2>בונים, ואז מעמיקים</h2>
   <div class="body">
     <div class="tl compact">
       <div class="it m2"><span class="t">01</span><span class="n">מה זה: ארבע המערכות, ומה כל אחת עושה</span><span class="badge">הסבר</span></div>
       <div class="it m3"><span class="t">02</span><span class="n">המשימה: אפליקציית משימות אישית, ב-9 שלבים</span><span class="badge work">עושים</span></div>
-      <div class="it m1"><span class="t">03</span><span class="n">מהמשימה למוצר: אותו מתכון, כל רעיון</span><span class="badge">הסבר</span></div>
+      <div class="it m2"><span class="t">03</span><span class="n">סוכן: הלולאה, הכלים, וסוכני משנה</span><span class="badge work">הסבר ותרגיל</span></div>
+      <div class="it m4"><span class="t">04</span><span class="n">CLAUDE.md: הזיכרון של הפרויקט</span><span class="badge work">הסבר ותרגיל</span></div>
+      <div class="it m3"><span class="t">05</span><span class="n">Skills: מתכונים למשימות שחוזרות</span><span class="badge work">הסבר ותרגיל</span></div>
+      <div class="it m1"><span class="t">06</span><span class="n">MCP ועוד: חיבור לכלים, ותרגיל מסכם</span><span class="badge work">הסבר ותרגיל</span></div>
+      <div class="it m2"><span class="t">07</span><span class="n">מהמשימה למוצר: אותו מתכון, כל רעיון</span><span class="badge">הסבר</span></div>
     </div>
   </div>
-  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>רוב הזמן הולך למשימה. ההסבר קצר, ומספיק כדי להבין מה עושים בכל שלב.</li><li>לא מתקינים כלום. הכול עובד מהדפדפן.</li></ul></aside>
+  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>קודם בונים את האפליקציה. אחר כך מעמיקים, וכל פרק נגמר בתרגיל על אותה אפליקציה.</li><li>לא מתקינים כלום. הכול עובד מהדפדפן.</li></ul></aside>
 </section>
 
 <section class="slide divider" data-mod="2">
@@ -323,8 +327,499 @@
   <aside class="notes"><p class="time">⏱ כ-10 דק׳</p><ul><li>עוד רעיונות: קטגוריות, מצב כהה, מונה ״כמה נשארו״.</li><li>שינוי בטבלה ב-Supabase משפיע מיד גם על האתר הראשי. מוסיפים עמודות, לא מוחקים.</li></ul></aside>
 </section>
 
-<section class="slide divider" data-mod="1">
+<section class="slide divider" data-mod="2">
   <div class="num">03</div>
+  <h1>סוכן</h1>
+  <p class="lead">מה Claude Code באמת: מודל עם ידיים, זיכרון ולולאה. ואיך מפעילים כמה סוכנים במקביל.</p>
+  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>עד עכשיו השתמשנו ב-Claude Code. מכאן מבינים איך הוא עובד, ואיך מקבלים ממנו יותר.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="2">
+  <div class="kicker"><span class="mod">מה זה סוכן</span> · ההגדרה</div>
+  <h2>סוכן = מודל + 4 דברים שעוטפים אותו</h2>
+  <div class="body">
+    <div class="ex-grid g3x">
+      <div class="ex"><b>🧠 מודל</b><span>המוח: חושב ומחליט. לבד הוא רק מדבר.</span></div>
+      <div class="ex"><b>📜 הוראות</b><span>מי הוא, מה המטרה ומה אסור. אצלנו: הבקשה ו-CLAUDE.md.</span></div>
+      <div class="ex"><b>🛠️ כלים</b><span>הידיים: לקרוא קבצים, לכתוב, לחפש, להריץ פקודות.</span></div>
+      <div class="ex"><b>📌 זיכרון</b><span>מה שנשאר בין שיחות: קבצים, ו-CLAUDE.md.</span></div>
+      <div class="ex"><b>🔁 לולאה</b><span>חושב, פועל, בודק, וחוזר, עד שהמשימה גמורה.</span></div>
+      <div class="ex"><b>= Claude Code</b><span>כל החמישה ביחד, מוכנים לעבודה.</span></div>
+    </div>
+    <p class="hint">⚡ צ׳אט רגיל = מודל בלי ידיים ובלי זיכרון.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>זו ההגדרה שכדאי לזכור. כל פרק בהמשך משפר רכיב אחד: Context ו-CLAUDE.md משפרים הוראות וזיכרון, Skills ו-MCP מוסיפים כלים.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="2">
+  <div class="kicker"><span class="mod">מודל וסוכן</span> · מנוע ורכב</div>
+  <h2>המודל הוא המנוע. Claude Code הוא הרכב.</h2>
+  <div class="body">
+    <div class="vs">
+      <div class="vs-card">
+        <div class="vs-label">המודל (Claude)</div>
+        <h3>המנוע</h3>
+        <p>אותו מנוע שאתם מכירים מ-claude.ai. לבד הוא יכול רק לדבר.</p>
+      </div>
+      <div class="vs-arrow">←</div>
+      <div class="vs-card dark">
+        <div class="vs-label">המעטפת (Claude Code)</div>
+        <h3>הרכב</h3>
+        <p>נותנת למנוע הגה, גלגלים ובלמים: גישה לקבצים, כלים, הרשאות וזיכרון.</p>
+      </div>
+    </div>
+    <p class="hint mt">⚡ לכן היום לא לומדים ״לדבר יפה עם AI״. לומדים לנהוג ברכב.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>המעטפת נקראת באנגלית Harness. היא מה שהופך מודל שמדבר לסוכן שעושה.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="2">
+  <div class="kicker"><span class="mod">הלולאה</span> · ככה סוכן עובד</div>
+  <h2>חושב, פועל, בודק, וחוזר</h2>
+  <div class="body">
+    <div class="flow g">
+      <div class="step"><b>1 · חושב</b><span>מה צריך לעשות עכשיו?</span></div><div class="arrow">←</div>
+      <div class="step"><b>2 · פועל</b><span>קורא קובץ, מחפש, כותב</span></div><div class="arrow">←</div>
+      <div class="step"><b>3 · בודק</b><span>מה יצא? זה עבד?</span></div><div class="arrow">←</div>
+      <div class="step ro"><b>4 · חוזר</b><span>עד שהמשימה גמורה</span></div>
+    </div>
+    <div class="example mt"><div class="who">לדוגמה: ״תוסיף מונה: כמה משימות נשארו״</div><p>מחפש את קובץ הרשימה ← קורא אותו ← מוסיף מונה ← מריץ בנייה ← רואה שגיאה ← מתקן ← מריץ שוב ← עובד. <strong>אתם כתבתם משפט אחד.</strong></p></div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>ההבדל הגדול מצ׳אט: Claude Code מריץ ובודק בעצמו, ולא רק כותב ומקווה.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="2">
+  <div class="kicker"><span class="mod">כלים</span> · הידיים של הסוכן</div>
+  <h2>הכלים שיש ל-Claude בידיים</h2>
+  <div class="body">
+    <div class="ex-grid g3x">
+      <div class="ex"><b>📖 Read</b><span>קורא קבצים: קוד, PDF, טבלאות, תמונות.</span></div>
+      <div class="ex"><b>✏️ Write, Edit</b><span>יוצר קבצים חדשים ועורך קיימים, במקום שתעתיקו.</span></div>
+      <div class="ex"><b>🔍 Search</b><span>מוצא קבצים ומילים בתוך הפרויקט, גם כשיש מאות.</span></div>
+      <div class="ex"><b>⌨️ Bash</b><span>מריץ פקודות: מפעיל את האתר, בודק, מתקין.</span></div>
+      <div class="ex"><b>🌐 Web</b><span>מחפש ברשת וקורא דפים, למשל תיעוד עדכני.</span></div>
+      <div class="ex"><b>✅ ואתם מאשרים</b><span>פעולה רגישה מחכה לאישור שלכם.</span></div>
+    </div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>בהמשך נוסיף לו עוד כלים: Skills ו-MCP.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="2">
+  <div class="kicker"><span class="mod">סוכני משנה</span> · Subagents</div>
+  <h2>סוכני משנה: Claude שולח עוזרים</h2>
+  <div class="body">
+    <div class="grid g3">
+      <div class="card"><div class="icon">❓</div><h3>מה זה</h3><p>סוכן נוסף ש-Claude שולח למשימת צד. יש לו שולחן עבודה נקי משלו, והוא מחזיר רק סיכום קצר.</p></div>
+      <div class="card"><div class="icon">💡</div><h3>למה צריך</h3><p>כמה בדיקות במקביל, השיחה הראשית נשארת נקייה, ולכל תפקיד יש מומחה.</p></div>
+      <div class="card acc"><div class="icon">🙋</div><h3>מה אתם עושים</h3><p>מבקשים במילים: ״הפעל סוכן משנה ש...״. או שומרים סוכן קבוע בקובץ, ומשתמשים בו שוב.</p></div>
+    </div>
+    <div class="example mt"><div class="who">בדימוי</div><p>כמו <strong>מנהל עבודה</strong> ששולח בודק בטיחות וחשמלאי במקביל, ומקבל מכל אחד דוח של עמוד אחד.</p></div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>למה שולחן נקי חשוב: סוכן משנה יכול לקרוא עשרות קבצים, ולשיחה הראשית חוזר רק הסיכום.</li><li>ההבדל מ-Skill: Skill הוא מתכון ש-Claude עצמו מבצע. סוכן משנה הוא עובד נפרד, עם שולחן משלו.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="2">
+  <div class="kicker"><span class="mod">סוכני משנה</span> · סוכן קבוע</div>
+  <h2>סוכן קבוע: קובץ אחד בתיקייה</h2>
+  <div class="body">
+    <div class="grid g2">
+      <div class="code xs" dir="ltr" style="white-space:pre-line">---
+name: security-reviewer
+description: Reviews security before a Pull Request. Use after any change to data, login or Supabase.
+tools: Read, Grep, Glob
+---
+You review a Supabase app.
+1. Every table has RLS and the right rules.
+2. No secret key in the code.
+3. A logged-out user sees nothing.
+Report in Hebrew: problem, severity, fix.
+Never change files.</div>
+      <div class="ex-grid tight" style="grid-template-columns:1fr">
+        <div class="ex"><b>name</b><span>השם של הסוכן</span></div>
+        <div class="ex"><b>description</b><span>מתי Claude שולח אותו. כמו ב-Skill, זה החלק הכי חשוב</span></div>
+        <div class="ex"><b>tools</b><span>מה מותר לו. כאן רק לקרוא ולחפש, לא לשנות</span></div>
+        <div class="ex"><b>הוראות</b><span>מה לבדוק, ואיך להחזיר תשובה</span></div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>הקובץ יושב ב-‎.claude/agents/security-reviewer.md, בתוך הריפו. כל מי שעובד על הפרויקט מקבל אותו.</li><li>לא כותבים אותו לבד: מבקשים מ-Claude ליצור אותו (בתרגיל הבא).</li></ul></aside>
+</section>
+
+<section class="slide workshop" data-mod="2">
+  <div class="kicker"><span class="badge work">תרגיל 1</span> · סוכני משנה ב-my-tasks</div>
+  <h2>תרגיל: שני סוכנים בודקים את האפליקציה</h2>
+  <div class="body pc">
+    <div class="lbl">1 · ב-Claude Code, בריפו my-tasks</div>
+    <div class="code he xs"><button class="copy">העתק</button>הפעל שני סוכני משנה במקביל, ואל תשנה אף קובץ. הראשון בודק אבטחה: RLS בטבלה tasks, מפתחות בקוד, ומה רואה מי שלא נכנס. השני בודק את המסך בטלפון: גדלים, כפתורים, עברית ומימין לשמאל. בסוף סכם בטבלה אחת: בעיה, חומרה, ואיך מתקנים.</div>
+    <div class="lbl">2 · הופכים את בודק האבטחה לקבוע</div>
+    <div class="code he xs"><button class="copy">העתק</button>צור סוכן משנה קבוע בשם security-reviewer בתיקייה ‎.claude/agents. הוא בודק אבטחה לפני כל Pull Request, ולא משנה קבצים. פתח Pull Request.</div>
+    <div class="lbl">3 · ב-GitHub: Merge</div>
+    <div class="done-when" style="margin-top:14px;font-size:24px;padding:14px 24px">✅ סיימתם כש: קיבלתם טבלת ממצאים, והקובץ security-reviewer.md נמצא בריפו.</div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-12 דק׳</p><ul><li>שימו לב בזמן הריצה: רואים את שני הסוכנים עובדים, וכל אחד מחזיר דוח.</li><li>מצאו בעיה חמורה? ״תקן את בעיה מספר [X], ופתח Pull Request״.</li></ul></aside>
+</section>
+
+<section class="slide divider" data-mod="4">
+  <div class="num">04</div>
+  <h1>CLAUDE.md</h1>
+  <p class="lead">הזיכרון הקבוע של הפרויקט: Claude קורא אותו בתחילת כל שיחה.</p>
+  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>עד עכשיו חזרנו בכל בקשה על אותם דברים: עברית, Pull Request, SQL לפני שינוי. CLAUDE.md חוסך את זה.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="4">
+  <div class="kicker"><span class="mod">CLAUDE.md</span> · מה זה ולמה צריך</div>
+  <h2>CLAUDE.md: דף ההכרות של הפרויקט</h2>
+  <div class="body">
+    <div class="grid g3">
+      <div class="card"><div class="icon">❓</div><h3>מה זה</h3><p>קובץ טקסט רגיל בשם CLAUDE.md בתיקייה הראשית. Claude קורא אותו בתחילת כל שיחה.</p></div>
+      <div class="card"><div class="icon">💡</div><h3>למה צריך</h3><p>בלעדיו, כל שיחה מתחילה מדף חלק, ומסבירים שוב: מה הפרויקט, איך לדבר, ומה אסור.</p></div>
+      <div class="card acc"><div class="icon">🙋</div><h3>מה אתם עושים</h3><p>כותבים אותו פעם אחת, בעברית רגילה, ומוסיפים חוק כל פעם שמתקנים את Claude.</p></div>
+    </div>
+    <div class="example mt"><div class="who">בדימוי</div><p>כמו <strong>דף הכרות שנותנים לעובד חדש</strong> ביום הראשון. Claude קורא אותו לפני שהוא עושה משהו.</p></div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>.md הוא קובץ טקסט עם עיצוב קל: # לכותרת, - לתבליט, ** להדגשה. בלי קוד.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="4">
+  <div class="kicker"><span class="mod">CLAUDE.md</span> · מה כותבים בו</div>
+  <h2>חמישה סעיפים, ומתחילים משלושה</h2>
+  <div class="body">
+    <table class="cmp">
+      <tr><th>סעיף</th><th>מה כותבים</th><th>לדוגמה</th></tr>
+      <tr><td>01 · מה הפרויקט</td><td>מה האפליקציה עושה ולמי</td><td>״ניהול משימות אישיות, בעיקר מהטלפון״</td></tr>
+      <tr><td>02 · ממה הוא בנוי</td><td>הכלים שהפרויקט משתמש בהם</td><td>״Supabase לנתונים, Cloudflare לפרסום״</td></tr>
+      <tr><td>03 · איך לדבר איתי</td><td>שפה, אורך, רמת הסבר</td><td>״עברית, קצר, אני לא מתכנת״</td></tr>
+      <tr><td>04 · חוקים</td><td>מה תמיד, ומה אף פעם</td><td>״שינוי בטבלה: קודם SQL, ועצור״</td></tr>
+      <tr><td>05 · איך בודקים</td><td>מה לעשות לפני שמסיימים</td><td>״ודא שהאתר עולה בלי שגיאות״</td></tr>
+    </table>
+    <p class="hint">⚡ מתחילים בסעיפים 01, 03 ו-04, ומוסיפים עם הזמן.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>כלל אצבע: CLAUDE.md קצר. אם הוא ארוך מעמוד, מפצלים לקבצים ומפנים אליהם: ״לפני שינוי עיצוב, קרא את design.md״.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="4">
+  <div class="kicker"><span class="mod">CLAUDE.md</span> · ההבדל שעושה הבדל</div>
+  <h2>חוק גרוע מול חוק טוב</h2>
+  <div class="body">
+    <div class="grid g2">
+      <div class="card"><h3>❌ מעורפל</h3><p>״תהיה מועיל״ · ״תכתוב קוד טוב״ · ״תהיה זהיר״ · ״תעשה עיצוב יפה״</p></div>
+      <div class="card acc"><h3>✅ ספציפי</h3><p>״עברית תמיד, גם אם שאלתי באנגלית״ · ״אל תמחק קבצים בלי לשאול״ · ״כפתורים בצבע הראשי בלבד״ · ״בסוף כל שינוי, הסבר במשפט אחד מה שינית״</p></div>
+    </div>
+    <div class="example mt"><div class="who">הבדיקה</div><p>האם <strong>מישהו אחר היה מבין בדיוק מה לעשות</strong>? ואפשר לבדוק אם החוק נשמר? אם לא, החוק מעורפל.</p></div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>הטעות הכי נפוצה: חוקים מעורפלים. Claude לא יודע מה ״יפה״ אצלכם.</li><li>לעולם לא כותבים ב-CLAUDE.md סיסמאות או מפתחות.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="4">
+  <div class="kicker"><span class="mod">CLAUDE.md</span> · איך זה נראה</div>
+  <h2>ככה נראה CLAUDE.md קצר</h2>
+  <div class="body">
+    <div class="code he" dir="rtl" style="white-space:pre-line;text-align:right;font-size:25px;line-height:1.55;padding:28px 36px"># הפרויקט
+my-tasks: ניהול משימות אישיות. המשתמשים נכנסים בעיקר מהטלפון.
+נתונים והתחברות ב-Supabase (טבלה tasks). פרסום ב-Cloudflare Pages.
+
+# איך לדבר איתי
+עברית. קצר. אני לא מתכנת: הסבר במילים פשוטות.
+
+# חוקים
+- קודם תוכנית, אחר כך קוד, בכל שינוי גדול
+- שינוי בטבלה: קודם תן לי SQL, ועצור עד שאריץ
+- כל טבלה חדשה ב-Supabase: עם RLS
+- כל שינוי נגמר ב-Pull Request, עם הסבר איך לבדוק</div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>שימו לב: אלה בדיוק הדברים שחזרנו עליהם בכל בקשה במשימה. עכשיו כותבים אותם פעם אחת.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="4">
+  <div class="kicker"><span class="mod">CLAUDE.md</span> · איפה הזיכרון יושב</div>
+  <h2>שלוש שכבות של זיכרון</h2>
+  <div class="body">
+    <div class="grid g3">
+      <div class="card acc"><div class="icon">📁</div><h3>פרויקט</h3><p>CLAUDE.md בתיקייה הראשית. חי עם הפרויקט, וכל מי שעובד עליו מקבל אותו.</p></div>
+      <div class="card"><div class="icon">👤</div><h3>אישי</h3><p>CLAUDE.md במחשב שלכם (בתיקייה ‎~/.claude). נכון לכל הפרויקטים שלכם.</p></div>
+      <div class="card"><div class="icon">📝</div><h3>אוטומטי</h3><p>הערות ש-Claude כותב לעצמו תוך כדי עבודה.</p></div>
+    </div>
+    <p class="hint">⚡ כלל אצבע: מה שנוגע לפרויקט ← בתיקייה. מה שנוגע אליכם (שפה, סגנון) ← אישי.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>בענן (claude.ai/code) עובד רק ה-CLAUDE.md שבריפו. לכן שם כותבים הכול בקובץ של הפרויקט.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="4">
+  <div class="kicker"><span class="mod">בקשה ומנעול</span> · מה Claude עושה בלי לשאול</div>
+  <h2>CLAUDE.md מבקש. ההרשאות אוכפות.</h2>
+  <div class="body">
+    <table class="cmp">
+      <tr><th>מצב</th><th>מה Claude עושה</th><th>מתי</th></tr>
+      <tr><td>Plan</td><td>חוקר ומציע תוכנית. לא משנה כלום</td><td>משימה גדולה, פרויקט חדש</td></tr>
+      <tr><td>Default</td><td>מבקש אישור לפני כל עריכה או פקודה</td><td>כשרוצים לעקוב אחרי כל צעד</td></tr>
+      <tr><td>Accept Edits</td><td>עורך קבצים בלי לשאול כל פעם</td><td>סבב שינויים שאתם סומכים עליו</td></tr>
+      <tr><td>Auto</td><td>מריץ גם פקודות, עם בדיקת בטיחות ברקע</td><td>עבודה ארוכה, בחלק מהתוכניות</td></tr>
+    </table>
+    <p class="hint">⚡ ״אל תמחק קבצים״ ב-CLAUDE.md היא בקשה. מנעול אמיתי מגדירים בהרשאות. בוחרים מצב ליד תיבת ההקלדה (במחשב: Shift+Tab).</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>יש גם מצב שעוקף את כל הבדיקות (bypassPermissions). לא משתמשים בו.</li><li>[לוודא את שמות המצבים העדכניים]</li></ul></aside>
+</section>
+
+<section class="slide workshop" data-mod="4">
+  <div class="kicker"><span class="badge work">תרגיל 2</span> · CLAUDE.md ל-my-tasks</div>
+  <h2>תרגיל: כותבים CLAUDE.md, ובודקים שהוא עובד</h2>
+  <div class="body pc">
+    <div class="lbl">1 · ב-Claude Code</div>
+    <div class="code he sm"><button class="copy">העתק</button>ראיין אותי כדי לכתוב CLAUDE.md לפרויקט my-tasks. שאל שאלה אחת בכל פעם: למי האפליקציה, איך לדבר איתי, מה תמיד לעשות ומה אף פעם. קרא גם את הקבצים בריפו כדי להשלים פרטים. בסוף כתוב קובץ קצר וספציפי, ופתח Pull Request.</div>
+    <div class="lbl">2 · ב-GitHub: קוראים את הקובץ ב-Files changed ← מתקנים חוק מעורפל ← Merge</div>
+    <div class="lbl">3 · שיחה חדשה, בלי להזכיר חוקים: ״תוסיף כפתור שמוחק את כל המשימות שבוצעו״</div>
+    <div class="done-when" style="margin-top:14px;font-size:24px;padding:14px 24px">✅ סיימתם כש: Claude פעל לפי החוקים בעצמו: הציג תוכנית, ענה בעברית, ופתח Pull Request.</div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-12 דק׳</p><ul><li>השיחה החדשה היא הבדיקה: אם Claude לא פעל לפי חוק, החוק כנראה מעורפל. מתקנים ומנסים שוב.</li><li>מכאן ההרגל: כל פעם שמתקנים את Claude, אומרים ״תוסיף את זה כחוק ל-CLAUDE.md״.</li></ul></aside>
+</section>
+
+<section class="slide divider" data-mod="3">
+  <div class="num">05</div>
+  <h1>Skills</h1>
+  <p class="lead">מתכון קבוע למשימה שחוזרת: מקלידים שם אחד, והעבודה נעשית אותו דבר כל פעם.</p>
+  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>במשימה עשינו את מחזור השיפור ידנית. עכשיו הופכים אותו ל-Skill.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="3">
+  <div class="kicker"><span class="mod">Skills</span> · מה זה ולמה צריך</div>
+  <h2>Skill הוא כרטיס מתכון</h2>
+  <div class="body">
+    <div class="grid g3">
+      <div class="card"><div class="icon">❓</div><h3>מה זה</h3><p>הוראות קבועות למשימה אחת, שנשמרות בתיקייה עם שם ותיאור קצר.</p></div>
+      <div class="card"><div class="icon">💡</div><h3>למה צריך</h3><p>במקום לחפש את הבקשה הישנה, להעתיק ולתקן, מקלידים שם אחד, והעבודה מתבצעת אותו דבר כל פעם.</p></div>
+      <div class="card acc"><div class="icon">🙋</div><h3>מה אתם עושים</h3><p>עושים משימה פעם אחת עם Claude, ואומרים לו: ״תהפוך את זה ל-Skill״.</p></div>
+    </div>
+    <div class="example mt"><div class="who">בדימוי</div><p>כמו <strong>כרטיס מתכון במגירה</strong>: Claude רואה רק את שם הכרטיס. את המתכון המלא הוא פותח רק כשצריך.</p></div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>לכן אפשר להחזיק הרבה Skills בלי למלא את השולחן: רק התיאור הקצר תופס מקום.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="3">
+  <div class="kicker"><span class="mod">Skills</span> · מה ההבדל</div>
+  <h2>CLAUDE.md מול Skill</h2>
+  <div class="body">
+    <table class="cmp">
+      <tr><th></th><th>CLAUDE.md</th><th>Skill</th></tr>
+      <tr><td>מה יש בו</td><td>מה הפרויקט, איך לדבר, חוקים קבועים</td><td>צעדים של משימה אחת</td></tr>
+      <tr><td>מתי Claude קורא</td><td>תמיד, בתחילת כל שיחה</td><td>רק כשצריך</td></tr>
+      <tr><td>איך בנוי</td><td>קובץ אחד</td><td>תיקייה עם קובץ SKILL.md</td></tr>
+      <tr><td>בדימוי</td><td>דף הכרות לעובד חדש</td><td>כרטיס מתכון</td></tr>
+    </table>
+    <p class="hint">⚡ CLAUDE.md: מה נכון תמיד. Skill: משימה שעושים לפעמים, בצעדים קבועים.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>דוגמאות ל-Skills בפרויקט אפליקציה: ״בדיקה לפני פרסום״, ״הוספת טבלה ב-Supabase״, ״תיאור שינויים למשתמשים״.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="3">
+  <div class="kicker"><span class="mod">Skills</span> · מבפנים</div>
+  <h2>תיקייה, קובץ אחד, ושורת תיאור</h2>
+  <div class="body">
+    <div class="grid g2">
+      <div class="code xs" dir="ltr" style="white-space:pre-line">---
+name: pre-launch-check
+description: Check the app before publishing. Use when I say "check before launch".
+---
+1. Run the app and list any errors.
+2. Check every page on a phone-size screen.
+3. Check that every Supabase table has RLS.
+4. Write a short report: what works, what to fix.</div>
+      <div class="ex-grid tight" style="grid-template-columns:1fr">
+        <div class="ex"><b>name</b><span>השם, שהופך לפקודה: /pre-launch-check</span></div>
+        <div class="ex"><b>description</b><span>השורה ש-Claude קורא כדי להחליט מתי להפעיל. החלק הכי חשוב.</span></div>
+        <div class="ex"><b>הוראות</b><span>מה לעשות, צעד אחרי צעד. אפשר בעברית.</span></div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>הקובץ יושב ב-‎.claude/skills/pre-launch-check/SKILL.md. אפשר לצרף לתיקייה גם דוגמאות וקבצי עזר.</li><li>אין קסם: Skill הוא קבצים רגילים שאפשר לפתוח, לערוך ולשלוח לחבר.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="3">
+  <div class="kicker"><span class="mod">Skills</span> · איך מפעילים</div>
+  <h2>שתי דרכים להפעיל Skill</h2>
+  <div class="body">
+    <div class="vs">
+      <div class="vs-card">
+        <div class="vs-label">אתם קוראים לו</div>
+        <h3>/pre-launch-check</h3>
+        <p>מקלידים / ואת השם, וזה רץ.</p>
+      </div>
+      <div class="vs-arrow">←</div>
+      <div class="vs-card dark">
+        <div class="vs-label">Claude מזהה לבד</div>
+        <h3>״תבדוק שהכול מוכן לפרסום״</h3>
+        <p>הבקשה מתאימה לתיאור, אז Claude פותח את ה-Skill בעצמו.</p>
+      </div>
+    </div>
+    <p class="hint mt">⚡ לכן כותבים בתיאור את המילים שאתם באמת אומרים, ולא ״כלי לבדיקת איכות״.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>נסו עכשיו: הקלידו / בתיבת ההקלדה וגללו. כל מה שמופיע שם כבר מוכן לשימוש.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="3">
+  <div class="kicker"><span class="mod">Skills</span> · שישה כללים</div>
+  <h2>איך בונים Skill טוב</h2>
+  <div class="body">
+    <div class="ex-grid g3x tight">
+      <div class="ex"><b>1 · מעבודה אמיתית</b><span>עושים את המשימה פעם אחת, ואז: ״תהפוך את זה ל-Skill״.</span></div>
+      <div class="ex"><b>2 · עם דוגמאות</b><span>תוצרים שאהבתם, ולמה. Claude לומד מדוגמה, לא מהסבר.</span></div>
+      <div class="ex"><b>3 · כל תיקון נהיה חוק</b><span>״תוסיף את זה ל-Skill״. אחרת תתקנו אותו דבר מחר.</span></div>
+      <div class="ex"><b>4 · תיאור שאומר מתי</b><span>המילים שאתם באמת כותבים כשאתם צריכים אותו.</span></div>
+      <div class="ex"><b>5 · חוקים, לא בקשות</b><span>״תמיד בדוק בטלפון״ עדיף על ״תבדוק טוב״.</span></div>
+      <div class="ex"><b>6 · תפקיד אחד</b><span>Skill לבדיקה, Skill לפרסום. כל אחד קטן וברור.</span></div>
+    </div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>הכלל הכי חשוב הוא הראשון: לא כותבים Skill מתיאוריה.</li></ul></aside>
+</section>
+
+<section class="slide workshop" data-mod="3">
+  <div class="kicker"><span class="badge work">תרגיל 3</span> · ה-Skill הראשון של my-tasks</div>
+  <h2>תרגיל: Skill שמוסיף שיפור, באותם צעדים כל פעם</h2>
+  <div class="body pc">
+    <div class="lbl">1 · ב-Claude Code</div>
+    <div class="code he sm"><button class="copy">העתק</button>צור Skill בתיקייה ‎.claude/skills בשם add-feature, שמוסיף שיפור לאפליקציה בצעדים קבועים: 1. מציג תוכנית קצרה ומחכה לאישור. 2. אם צריך לשנות טבלה, נותן SQL ועוצר עד שאריץ. 3. בונה, ומוודא שהבנייה עוברת. 4. פותח Pull Request עם הסבר בעברית איך לבדוק. הוא פועל כשאני כותב ״שיפור חדש״. פתח Pull Request.</div>
+    <div class="lbl">2 · ב-GitHub: Merge ← שיחה חדשה ← מקלידים: /add-feature תאריך יעד לכל משימה</div>
+    <div class="done-when" style="margin-top:14px;font-size:24px;padding:14px 24px">✅ סיימתם כש: Claude עבר על ארבעת הצעדים לפי הסדר, ועצר לפני ה-SQL.</div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-12 דק׳</p><ul><li>אחרי ש-Claude מציג SQL: מריצים ב-Supabase (SQL Editor), וכותבים לו ״הרצתי״.</li><li>נסו גם בלי לוכסן: ״שיפור חדש: סינון למשימות שבוצעו״. Claude אמור לזהות את ה-Skill לבד.</li><li>משהו לא עבד כמו שרציתם? ״תוסיף את זה כחוק ל-Skill״.</li></ul></aside>
+</section>
+
+<section class="slide divider" data-mod="1">
+  <div class="num">06</div>
+  <h1>MCP ועוד</h1>
+  <p class="lead">מחברים את Claude לכלים שלכם, ועוד כמה כלים ששווה להכיר.</p>
+  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>עד עכשיו העתקנו SQL ל-Supabase ידנית. עם MCP, Claude מסתכל שם בעצמו.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="1">
+  <div class="kicker"><span class="mod">MCP</span> · מה זה ולמה צריך</div>
+  <h2>MCP: חיבור בין Claude לכלים שלכם</h2>
+  <div class="body">
+    <div class="grid g3">
+      <div class="card"><div class="icon">❓</div><h3>מה זה</h3><p>דרך סטנדרטית לחבר את Claude לשירותים אחרים: Supabase, GitHub, Gmail, יומן, Figma.</p></div>
+      <div class="card"><div class="icon">💡</div><h3>למה צריך</h3><p>בלי חיבור, Claude רואה רק את התיקייה. אתם מעתיקים לו מידע ידנית, ומדביקים בחזרה.</p></div>
+      <div class="card acc"><div class="icon">🙋</div><h3>מה אתם עושים</h3><p>מחברים שירות פעם אחת, ואז פשוט מבקשים בעברית.</p></div>
+    </div>
+    <div class="example mt"><div class="who">בדימוי</div><p>MCP הוא <strong>מתרגם ששומר על המפתחות</strong>: Claude מדבר בעברית, MCP מתרגם לשפה של הכלי, וקובע מה מותר: לקרוא, לכתוב באישור, או אסור.</p></div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>MCP הוא תקן פתוח. Claude, ChatGPT, VS Code ו-Cursor תומכים בו: בונים חיבור פעם אחת, ועובד בכל מקום.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="1">
+  <div class="kicker"><span class="mod">MCP</span> · למי שבונה מוצרים</div>
+  <h2>חיבורים שחוסכים הכי הרבה עבודה</h2>
+  <div class="body">
+    <div class="ex-grid g3x">
+      <div class="ex"><b>🗄️ Supabase</b><span>Claude יוצר טבלאות ובודק נתונים בעצמו, בלי שתעתיקו SQL.</span></div>
+      <div class="ex"><b>🐙 GitHub</b><span>קורא משימות פתוחות, פותח Pull Request ומגיב להערות.</span></div>
+      <div class="ex"><b>🎨 Figma</b><span>הופך עיצוב למסך עובד, לפי מה שמצויר.</span></div>
+      <div class="ex"><b>🌐 דפדפן</b><span>פותח את האתר שבנה, לוחץ ובודק שהכול עובד.</span></div>
+      <div class="ex"><b>✉️ Gmail ויומן</b><span>״סכם את המיילים מהלקוח, ותציע מועד לפגישה״.</span></div>
+      <div class="ex"><b>📋 monday</b><span>״כל באג שמצאת, תפתח כפריט בבורד״.</span></div>
+    </div>
+    <p class="hint">⚡ הכוח האמיתי: כמה חיבורים בבקשה אחת. ״קרא את הבאג ב-GitHub, תקן, ועדכן ב-monday״.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>זה מה ש-Lovable לא נותן: Claude עובד גם מחוץ לאתר, בכל הכלים שלכם.</li><li>[לוודא אילו חיבורים זמינים בתוכנית של המשתתפים]</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="1">
+  <div class="kicker"><span class="mod">MCP</span> · איך מחברים</div>
+  <h2>שתי דרכים לחבר</h2>
+  <div class="body">
+    <div class="vs">
+      <div class="vs-card dark">
+        <div class="vs-label">כלי פופולרי</div>
+        <h3>Connector בלחיצה</h3>
+        <p>ב-claude.ai: Settings ← Connectors ← בוחרים כלי ← Connect ← מתחברים בדפדפן. הוא זמין גם ב-Claude Code.</p>
+      </div>
+      <div class="vs-arrow">←</div>
+      <div class="vs-card">
+        <div class="vs-label">שרת עם כתובת</div>
+        <h3>פקודה אחת</h3>
+        <p>מקבלים כתובת מהתיעוד של הכלי, ומבקשים מ-Claude: ״חבר את שרת ה-MCP הזה: [כתובת]״.</p>
+      </div>
+    </div>
+    <p class="hint mt">⚡ בודקים שהחיבור עובד עם /mcp. התשובה מ-Claude מסומנת בשם הכלי.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>הפקודה הידנית: claude mcp add --transport http [שם] [כתובת]. רק למי שעובד בטרמינל.</li><li>[לוודא את מיקום ה-Connectors בממשק העדכני]</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="1">
+  <div class="kicker"><span class="mod">MCP</span> · זהירות</div>
+  <h2>מחברים רק כלים שסומכים עליהם</h2>
+  <div class="body">
+    <div class="grid g3">
+      <div class="card"><div class="icon">🔑</div><h3>פועל בשמכם</h3><p>חיבור יכול לקרוא, לשלוח מייל או למחוק, עם ההרשאות שלכם.</p></div>
+      <div class="card"><div class="icon">🪤</div><h3>תוכן מבחוץ</h3><p>מייל או דף אינטרנט יכולים להכיל הוראות שמנסות לבלבל את Claude.</p></div>
+      <div class="card acc"><div class="icon">🛡️</div><h3>ההגנה</h3><p>מקור מוכר, הרשאה מינימלית, ו-Claude שואל לפני כל פעולה שקשה לבטל.</p></div>
+    </div>
+    <p class="hint">⚠️ לתרגול: חשבון אישי או פרויקט בדיקה. לא חשבון עבודה עם מידע רגיש.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>הניסיון לבלבל את Claude דרך תוכן נקרא prompt injection.</li><li>טיפ: ב-CLAUDE.md כותבים ״לפני כל שליחה, מחיקה או פרסום, עצור ותראה לי״.</li></ul></aside>
+</section>
+
+<section class="slide workshop" data-mod="1">
+  <div class="kicker"><span class="badge work">תרגיל 4</span> · MCP ב-my-tasks</div>
+  <h2>תרגיל: Claude מסתכל ב-Supabase בעצמו</h2>
+  <div class="body pc">
+    <div class="lbl">1 · ב-claude.ai: Settings ← Connectors ← Supabase ← Connect ← מאשרים גישה</div>
+    <div class="lbl">2 · ב-Claude Code: בודקים שהחיבור מופיע (/mcp)</div>
+    <div class="code he sm"><button class="copy">העתק</button>השתמש בחיבור ל-Supabase, ואל תשנה כלום: אילו טבלאות יש בפרויקט my-tasks? האם RLS פעיל בכולן, ומה הכללים? כמה משימות יש לכל משתמש? אחר כך הצע עמודת priority לטבלה tasks: הראה לי את ה-SQL, ועצור לאישור.</div>
+    <div class="done-when" style="margin-top:14px;font-size:24px;padding:14px 24px">✅ סיימתם כש: קיבלתם תשובה מה-Supabase האמיתי בלי להעתיק כלום, ו-Claude עצר לפני השינוי.</div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-12 דק׳</p><ul><li>זה ההבדל מהמשימה: שם העתקנו SQL ידנית. עכשיו Claude רואה את הטבלה בעצמו.</li><li>בחיבור הראשון עדיף להגביל לקריאה בלבד, אם יש אפשרות.</li><li>[לוודא שחיבור Supabase זמין ב-Connectors ועובד ב-Claude Code בענן. אם לא: עושים את התרגיל עם חיבור אחר, למשל יומן]</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="1">
+  <div class="kicker"><span class="mod">ועוד</span> · ששווה להכיר</div>
+  <h2>עוד שישה דברים ש-Claude Code יודע</h2>
+  <div class="body">
+    <div class="ex-grid g3x">
+      <div class="ex"><b>🗺️ Plan Mode</b><span>Claude חוקר ומתכנן, ולא נוגע בכלום עד שאתם מאשרים.</span></div>
+      <div class="ex"><b>🪝 Hooks</b><span>פעולה שקורית לבד בכל פעם, למשל ״אחרי כל שינוי, הרץ בנייה״.</span></div>
+      <div class="ex"><b>🧩 Plugins</b><span>חבילה של Skills, סוכנים ו-MCP. מתקינים בפעם אחת, ומשתפים עם הצוות.</span></div>
+      <div class="ex"><b>📸 תמונות</b><span>מדביקים צילום מסך של באג או של עיצוב, ו-Claude עובד ממנו.</span></div>
+      <div class="ex"><b>🧹 שולחן נקי</b><span>/compact מסכם את השיחה, /clear מתחיל מחדש. משימה אחת, שיחה אחת.</span></div>
+      <div class="ex"><b>📱 מהטלפון</b><span>אותה שיחה ממשיכה באפליקציית Claude, גם בדרך.</span></div>
+    </div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>Hooks ו-Plugins הם לשלב הבא. היום מספיק לדעת שהם קיימים.</li><li>צילום מסך הוא הדרך הכי מהירה לדווח על באג: ״זה מה שאני רואה, תקן״.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="2">
+  <div class="kicker"><span class="mod">הכול ביחד</span> · איך הכלים מתחברים</div>
+  <h2>כל כלי משפר חלק אחר בסוכן</h2>
+  <div class="body">
+    <table class="cmp">
+      <tr><th>חלק בסוכן</th><th>מה משתפר</th><th>הכלי</th></tr>
+      <tr><td>🧠 מודל ולולאה</td><td>עובד, בודק ומתקן בעצמו</td><td>Claude Code, עם Plan Mode</td></tr>
+      <tr><td>👥 עוזרים</td><td>בדיקות במקביל, בשולחן נקי</td><td>סוכני משנה</td></tr>
+      <tr><td>📌 זיכרון</td><td>מכיר את הפרויקט בכל שיחה</td><td>CLAUDE.md</td></tr>
+      <tr><td>🔁 משימות חוזרות</td><td>אותם צעדים, כל פעם</td><td>Skills</td></tr>
+      <tr><td>🛠️ כלים</td><td>עובד גם מחוץ לריפו</td><td>MCP</td></tr>
+    </table>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>חוזרים להגדרה: סוכן = מודל + הוראות + כלים + זיכרון + לולאה. עכשיו כל רכיב בשליטתכם.</li></ul></aside>
+</section>
+
+<section class="slide workshop" data-mod="2">
+  <div class="kicker"><span class="badge work">תרגיל 5</span> · הכול ביחד</div>
+  <h2>תרגיל מסכם: שיפור אחד, כל הכלים</h2>
+  <div class="body pc">
+    <div class="flow g">
+      <div class="step"><b>Skill</b><span>מוביל את הצעדים</span></div><div class="arrow">←</div>
+      <div class="step"><b>CLAUDE.md</b><span>עברית, SQL קודם, PR</span></div><div class="arrow">←</div>
+      <div class="step"><b>MCP</b><span>בודק את הטבלה</span></div><div class="arrow">←</div>
+      <div class="step ro"><b>סוכן משנה</b><span>בודק אבטחה</span></div>
+    </div>
+    <div class="code he sm"><button class="copy">העתק</button>/add-feature עדיפות לכל משימה: גבוהה, בינונית או נמוכה, ומיון לפיה. בדוק את הטבלה דרך החיבור ל-Supabase, ולפני ה-Pull Request הפעל את security-reviewer.</div>
+    <div class="lbl">בודקים בתצוגה המקדימה ← Merge</div>
+    <div class="done-when" style="margin-top:14px;font-size:24px;padding:14px 24px">✅ סיימתם כש: יש עדיפות למשימות באתר, ובדוח של security-reviewer אין בעיה חמורה.</div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-15 דק׳</p><ul><li>בזמן הריצה עוצרים ומצביעים: איפה ה-Skill, איפה CLAUDE.md, איפה MCP, איפה סוכן המשנה.</li><li>שורה אחת שלכם הפעילה ארבעה כלים. זה ההבדל בין צ׳אט לסוכן.</li></ul></aside>
+</section>
+
+<section class="slide divider" data-mod="1">
+  <div class="num">07</div>
   <h1>מהמשימה למוצר</h1>
   <p class="lead">אותו מתכון עובד לכל רעיון. משתנים רק הבקשה והטבלה.</p>
   <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>עכשיו כל אחד יכול לבנות מוצר משלו, באותם תשעה שלבים.</li></ul></aside>
