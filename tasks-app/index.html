@@ -45,7 +45,7 @@
   <h2>בונים, ואז מעמיקים</h2>
   <div class="body">
     <div class="tl compact">
-      <div class="it m2"><span class="t">01</span><span class="n">מה זה: ארבע המערכות, ומה כל אחת עושה</span><span class="badge">הסבר</span></div>
+      <div class="it m2"><span class="t">01</span><span class="n">מה צריך כדי לבנות אפליקציה עם Claude</span><span class="badge">הסבר</span></div>
       <div class="it m3"><span class="t">02</span><span class="n">המשימה: אפליקציית משימות אישית, ב-9 שלבים</span><span class="badge work">עושים</span></div>
       <div class="it m4"><span class="t">03</span><span class="n">CLAUDE.md: הזיכרון של הפרויקט</span><span class="badge work">הסבר ומשימה</span></div>
       <div class="it m3"><span class="t">04</span><span class="n">Skills: מתכונים למשימות שחוזרות</span><span class="badge work">הסבר ומשימה</span></div>
@@ -59,8 +59,8 @@
 
 <section class="slide divider" data-mod="2">
   <div class="num">01</div>
-  <h1>מה זה</h1>
-  <p class="lead">ארבע מערכות. כל אחת עושה דבר אחד.</p>
+  <h1>מה צריך כדי לבנות<br>אפליקציה עם Claude</h1>
+  <p class="lead">ארבע מערכות שבונות את האפליקציה, ועוד מעטפת אחת שגורמת ל-Claude לעבוד טוב.</p>
   <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>שקף לכל מערכת: מה זה, למה צריך, ומה אתם עושים בה.</li></ul></aside>
 </section>
 
@@ -142,14 +142,19 @@
 
 <section class="slide" data-mod="2">
   <div class="kicker"><span class="mod">ועוד דבר אחד</span> · החלק החמישי</div>
-  <h2>ועוד משהו אחד: AI Harness</h2>
+  <h2>ועוד משהו אחד: AI Harness ו-Agents</h2>
   <div class="body">
     <div class="grid g3">
-      <div class="card"><div class="icon">❓</div><h3>מה זה</h3><p>המעטפת סביב Claude: מה הוא יודע על הפרויקט, באילו מתכונים ועוזרים הוא משתמש, ולאילו כלים הוא מחובר.</p></div>
+      <div class="card"><div class="icon">❓</div><h3>מה זה</h3><p>המעטפת סביב Claude: מה הוא יודע, באילו מתכונים ועוזרים (Agents) הוא משתמש, ולאילו כלים הוא מחובר.</p></div>
       <div class="card"><div class="icon">💡</div><h3>למה צריך</h3><p>ארבע המערכות בונות את האפליקציה. ה-Harness קובע כמה טוב Claude בונה אותה, ובלי להסביר הכול מחדש בכל פעם.</p></div>
       <div class="card acc"><div class="icon">🙋</div><h3>מתי</h3><p>קודם בונים את האפליקציה עם ארבע המערכות. אחר כך בונים את ה-Harness, חלק אחרי חלק.</p></div>
     </div>
-    <div class="example mt"><div class="who">בדימוי</div><p>ארבע המערכות הן <strong>המטבח</strong>. ה-Harness הוא <strong>ספר המתכונים, העוזרים והכללים של המטבח</strong>, שגורמים לכל ארוחה לצאת טוב.</p></div>
+    <div class="ex-grid g3x tight mt" style="grid-template-columns:repeat(4,1fr)">
+      <div class="ex"><b>📌 CLAUDE.md</b><span>מה הוא יודע על הפרויקט</span></div>
+      <div class="ex"><b>🔁 Skills</b><span>מתכונים קבועים</span></div>
+      <div class="ex"><b>👥 Agents</b><span>עוזרים שעובדים במקביל</span></div>
+      <div class="ex"><b>🛠️ MCP</b><span>חיבור לכלים אחרים</span></div>
+    </div>
   </div>
   <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>רק מזכירים שזה קיים. מסבירים לעומק בהמשך, אחרי המשימה.</li><li>ה-Harness בנוי מ-CLAUDE.md, Skills, סוכני משנה ו-MCP.</li></ul></aside>
 </section>
@@ -229,6 +234,17 @@
   <aside class="notes"><p class="time">⏱ כ-5 דק׳</p><ul><li>Private: רק אתם רואים את הקוד. האתר עצמו יהיה פתוח לכולם, דרך Cloudflare.</li><li>README הוא שם כדי שהתיקייה לא תהיה ריקה.</li><li>[לוודא את שמות הכפתורים בממשק העדכני של GitHub]</li></ul></aside>
 </section>
 
+<section class="slide" data-mod="4">
+  <div class="kicker"><span class="mod">מעולה!</span> · איפה אנחנו</div>
+  <div class="body" style="display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;height:100%">
+    <div style="font-size:100px;line-height:1">🎉</div>
+    <div style="font-size:76px;font-weight:800;line-height:1.15;color:var(--ink);margin-top:24px">מעולה! עכשיו יש לנו תיקייה</div>
+    <p style="font-size:34px;color:var(--muted,#667);margin-top:22px">היא עוד ריקה, אבל יש לנו איפה לכתוב את הקוד.</p>
+    <div class="machine" style="margin-top:34px;justify-content:center"><span class="part on">✅ 📦 תיקייה</span><span class="part">🧱 קוד</span><span class="part">🌐 כתובת</span><span class="part">🗄️ זיכרון</span></div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>עוצרים רגע לחגוג. מכאן כל שלב מוסיף חלק אחד.</li></ul></aside>
+</section>
+
 <section class="slide workshop" data-mod="3">
   <div class="kicker"><span class="badge work">משימה · 10 דקות</span> · לוקחים את כל מה שלמדתם עד עכשיו</div>
   <h2>תאפיינו את אפליקציית המשימות האידיאלית</h2>
@@ -290,6 +306,17 @@
   <aside class="notes"><p class="time">⏱ כ-8 דק׳</p><ul><li>בדרך כלל התשובה: React (Vite), npm run build, dist.</li><li>המשימות עוד נשמרות רק בדפדפן: בטלפון תראו רשימה ריקה. זה מה ש-Supabase יפתור.</li><li>[לוודא את שמות הכפתורים העדכניים בממשק של Cloudflare]</li></ul></aside>
 </section>
 
+<section class="slide" data-mod="1">
+  <div class="kicker"><span class="mod">מעולה!</span> · איפה אנחנו</div>
+  <div class="body" style="display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;height:100%">
+    <div style="font-size:100px;line-height:1">🚀</div>
+    <div style="font-size:76px;font-weight:800;line-height:1.15;color:var(--ink);margin-top:24px">מעולה! עכשיו יש לנו כתובת באינטרנט</div>
+    <p style="font-size:34px;color:var(--muted,#667);margin-top:22px">האפליקציה באוויר, וכל אחד יכול לפתוח אותה. מה שחסר: זיכרון.</p>
+    <div class="machine" style="margin-top:34px;justify-content:center"><span class="part on">✅ 📦 תיקייה</span><span class="part on">✅ 🧱 קוד</span><span class="part on">✅ 🌐 כתובת</span><span class="part">🗄️ זיכרון</span></div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-1 דק׳</p><ul><li>בקשו מכולם לפתוח את הכתובת בטלפון. עכשיו המשימות נעלמות כשמחליפים מכשיר: זה מה ש-Supabase יפתור.</li></ul></aside>
+</section>
+
 <section class="slide workshop" data-mod="3">
   <div class="kicker"><span class="badge work">שלב 5 מתוך 9</span> · בממשק של Supabase</div>
   <h2>פותחים פרויקט ב-Supabase, ומעתיקים שני ערכים</h2>
@@ -316,25 +343,7 @@
     <div style="font-size:84px;font-weight:800;line-height:1.15;color:var(--ink);margin-top:28px">אילו טבלאות צריך<br>לאפליקציית משימות?</div>
     <p style="font-size:34px;color:var(--muted,#667);margin-top:30px">מה האפליקציה צריכה לזכור? חשבו רגע, לפני שממשיכים.</p>
   </div>
-  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>שואלים את הקהל ונותנים לענות. תשובות נפוצות: טבלת משתמשים, טבלת משימות.</li><li>בשקף הבא: מספיקה טבלה אחת, ומשתמשים Supabase כבר שומר לבד.</li></ul></aside>
-</section>
-
-<section class="slide" data-mod="3">
-  <div class="kicker"><span class="mod">המשימה</span> · התשובה</div>
-  <h2>התשובה: טבלה אחת, tasks</h2>
-  <div class="body">
-    <p class="lead" style="color:var(--ink);max-width:none;font-size:30px">רק טבלה אחת: <strong>tasks</strong>. שורה לכל משימה, ועמודה לכל פרט עליה.</p>
-    <table class="cmp sm">
-      <tr><th>עמודה</th><th>מה שומרים בה</th><th>לדוגמה</th></tr>
-      <tr><td>id</td><td>מספר מזהה של המשימה. נוצר לבד</td><td><span dir="ltr">1f3a…</span></td></tr>
-      <tr><td>title</td><td>מה צריך לעשות</td><td>״לקנות חלב״</td></tr>
-      <tr><td>is_done</td><td>האם המשימה בוצעה</td><td>כן / לא</td></tr>
-      <tr><td>created_at</td><td>מתי נוצרה. נוצר לבד</td><td>24.12, 10:30</td></tr>
-      <tr><td>user_id</td><td>מי יצר אותה. ככה השומר יודע של מי היא</td><td>המשתמש שנכנס</td></tr>
-    </table>
-    <p class="hint">⚡ ומה עם המשתמשים? Supabase כבר שומר אותם ב-Authentication. לא יוצרים להם טבלה.</p>
-  </div>
-  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>כלל אצבע: טבלה לכל סוג של דבר שהאפליקציה שומרת. משימות הן סוג אחד, לכן טבלה אחת.</li><li>אם נוסיף קטגוריות למשימות, תהיה עוד טבלה: categories, ובכל משימה עמודה שמפנה לקטגוריה.</li><li>במוצר אחר שואלים את Claude: ״אילו טבלאות ועמודות האפליקציה שלי צריכה? הסבר בפשטות.״</li></ul></aside>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>שואלים את הקהל ונותנים לענות. תשובות נפוצות: טבלת משתמשים, טבלת משימות.</li><li>התשובה: מספיקה טבלה אחת, tasks, עם העמודות שבבקשה בשקף הבא. את המשתמשים Supabase כבר שומר לבד, ב-Authentication.</li></ul></aside>
 </section>
 
 <section class="slide workshop" data-mod="3">
