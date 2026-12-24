@@ -364,6 +364,63 @@
   <aside class="notes"><p class="time">⏱ כ-10 דק׳</p><ul><li>עוד רעיונות: קטגוריות, מצב כהה, מונה ״כמה נשארו״.</li><li>שינוי בטבלה ב-Supabase משפיע מיד גם על האתר הראשי. מוסיפים עמודות, לא מוחקים.</li></ul></aside>
 </section>
 
+<section class="slide" data-mod="2">
+  <div class="kicker"><span class="mod">נקודת מעבר</span> · מה בנינו, ומה עכשיו</div>
+  <h2>בנינו את היסודות. עכשיו: ה-Harness</h2>
+  <div class="body">
+    <div class="vs">
+      <div class="vs-card">
+        <div class="vs-label">מה כבר יש</div>
+        <h3>היסודות</h3>
+        <p>אפליקציה עובדת באוויר: Claude Code כותב, GitHub שומר, Cloudflare מפרסם, Supabase זוכר.</p>
+      </div>
+      <div class="vs-arrow">←</div>
+      <div class="vs-card dark">
+        <div class="vs-label">מה בונים עכשיו</div>
+        <h3>ה-Harness</h3>
+        <p>המעטפת סביב Claude: מה הוא יודע על הפרויקט, איך הוא עובד, ובמה הוא נעזר.</p>
+      </div>
+    </div>
+    <p class="hint mt">⚡ עד עכשיו כתבנו בכל בקשה את אותם הסברים. מעכשיו Claude יודע אותם לבד.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>זה הרגע לעצור ולהסתכל אחורה: כל אחד בנה אפליקציה אמיתית.</li><li>השאלה עכשיו היא לא ״מה לבנות״, אלא ״איך לגרום ל-Claude לעבוד טוב יותר, בכל פעם״.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="2">
+  <div class="kicker"><span class="mod">Harness</span> · מה זה</div>
+  <h2>מה זה Harness?</h2>
+  <div class="body">
+    <div class="grid g3">
+      <div class="card"><div class="icon">❓</div><h3>מה זה</h3><p>כל מה שעוטף את המודל: הוראות, זיכרון, כלים ועוזרים. Claude Code הוא Harness, ואתם מתאימים אותו לפרויקט שלכם.</p></div>
+      <div class="card"><div class="icon">🚗</div><h3>בדימוי</h3><p>המודל הוא <strong>המנוע</strong>. ה-Harness הוא <strong>הרכב</strong>: הגה, מפה, ארגז כלים ונוסע שעוזר לנווט.</p></div>
+      <div class="card acc"><div class="icon">🙋</div><h3>מה אתם עושים</h3><p>בונים אותו בקבצים רגילים בתוך הריפו. פעם אחת, ומשפרים עם הזמן.</p></div>
+    </div>
+    <div class="ex-grid g3x tight mt" style="grid-template-columns:repeat(4,1fr)">
+      <div class="ex"><b>📌 CLAUDE.md</b><span>הזיכרון</span></div>
+      <div class="ex"><b>🔁 Skills</b><span>המתכונים</span></div>
+      <div class="ex"><b>👥 סוכני משנה</b><span>העוזרים</span></div>
+      <div class="ex"><b>🛠️ MCP</b><span>הידיים לכלים אחרים</span></div>
+    </div>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>Harness באנגלית: רתמה. המילה שמשתמשים בה בעולם הסוכנים למעטפת סביב המודל.</li><li>ארבעת החלקים בשורה התחתונה הם ארבעת הפרקים הבאים. כל פרק נגמר במשימה שבונה את החלק הזה ב-my-tasks.</li></ul></aside>
+</section>
+
+<section class="slide" data-mod="2">
+  <div class="kicker"><span class="mod">Harness</span> · למה זה חשוב</div>
+  <h2>אותו מודל, תוצאה אחרת לגמרי</h2>
+  <div class="body">
+    <table class="cmp">
+      <tr><th></th><th>בלי Harness</th><th>עם Harness</th></tr>
+      <tr><td>כל שיחה</td><td>מסבירים שוב מה הפרויקט ואיך לעבוד</td><td>Claude כבר יודע (CLAUDE.md)</td></tr>
+      <tr><td>משימה חוזרת</td><td>כל פעם יוצא קצת אחרת</td><td>אותם צעדים, כל פעם (Skills)</td></tr>
+      <tr><td>בדיקות</td><td>אתם זוכרים לבדוק, או שוכחים</td><td>עוזר קבוע בודק (סוכני משנה)</td></tr>
+      <tr><td>מידע מכלים</td><td>מעתיקים ומדביקים ידנית</td><td>Claude מסתכל בעצמו (MCP)</td></tr>
+    </table>
+    <p class="hint">⚡ ההבדל בין מי שמקבל מ-Claude תוצאות סבירות, למי שמקבל תוצאות מצוינות, הוא בדרך כלל ה-Harness, לא המודל.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>כולם משתמשים באותו מודל. מה שמבדיל הוא מה שבנו סביבו.</li><li>מתחילים מ-CLAUDE.md, כי הוא הכי פשוט ונותן הכי הרבה מהר.</li></ul></aside>
+</section>
+
 <section class="slide divider" data-mod="4">
   <div class="num">03</div>
   <h1>CLAUDE.md</h1>
