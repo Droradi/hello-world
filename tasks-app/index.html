@@ -272,12 +272,30 @@
   <aside class="notes"><p class="time">⏱ כ-5 דק׳</p><ul><li>בפרויקטים חדשים המפתחות נקראים publishable ו-secret. בישנים: anon ו-service_role.</li><li>[לוודא את שמות הכפתורים העדכניים בממשק של Supabase]</li></ul></aside>
 </section>
 
+<section class="slide" data-mod="3">
+  <div class="kicker"><span class="mod">המשימה</span> · לפני שלב 6</div>
+  <h2>אילו טבלאות צריך לאפליקציית משימות?</h2>
+  <div class="body">
+    <p class="lead" style="color:var(--ink);max-width:none;font-size:30px">רק טבלה אחת: <strong>tasks</strong>. שורה לכל משימה, ועמודה לכל פרט עליה.</p>
+    <table class="cmp sm">
+      <tr><th>עמודה</th><th>מה שומרים בה</th><th>לדוגמה</th></tr>
+      <tr><td>id</td><td>מספר מזהה של המשימה. נוצר לבד</td><td><span dir="ltr">1f3a…</span></td></tr>
+      <tr><td>title</td><td>מה צריך לעשות</td><td>״לקנות חלב״</td></tr>
+      <tr><td>is_done</td><td>האם המשימה בוצעה</td><td>כן / לא</td></tr>
+      <tr><td>created_at</td><td>מתי נוצרה. נוצר לבד</td><td>24.12, 10:30</td></tr>
+      <tr><td>user_id</td><td>מי יצר אותה. ככה השומר יודע של מי היא</td><td>המשתמש שנכנס</td></tr>
+    </table>
+    <p class="hint">⚡ ומה עם המשתמשים? Supabase כבר שומר אותם ב-Authentication. לא יוצרים להם טבלה.</p>
+  </div>
+  <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>כלל אצבע: טבלה לכל סוג של דבר שהאפליקציה שומרת. משימות הן סוג אחד, לכן טבלה אחת.</li><li>אם נוסיף קטגוריות למשימות, תהיה עוד טבלה: categories, ובכל משימה עמודה שמפנה לקטגוריה.</li><li>במוצר אחר שואלים את Claude: ״אילו טבלאות ועמודות האפליקציה שלי צריכה? הסבר בפשטות.״</li></ul></aside>
+</section>
+
 <section class="slide workshop" data-mod="3">
   <div class="kicker"><span class="badge work">שלב 6 מתוך 9</span> · ב-Claude Code, ואז ב-Supabase</div>
   <h2>יוצרים את טבלת המשימות, עם שומר</h2>
   <div class="body pc">
     <div class="lbl">1 · ב-Claude Code</div>
-    <div class="code he sm"><button class="copy">העתק</button>כתוב לי פקודת SQL ל-Supabase שיוצרת טבלה בשם tasks, עם העמודות: כותרת המשימה, האם בוצעה, מתי נוצרה, ומי המשתמש שיצר אותה. הפעל Row Level Security, והוסף כללים שכל משתמש רואה, מוסיף, משנה ומוחק רק את המשימות שלו. תן את הפקודה בבלוק אחד, והסבר במשפט מה כל חלק עושה.</div>
+    <div class="code he sm"><button class="copy">העתק</button>כתוב לי פקודת SQL ל-Supabase שיוצרת טבלה בשם tasks, עם העמודות: id, title (כותרת המשימה), is_done (האם בוצעה), created_at (מתי נוצרה) ו-user_id (מי יצר אותה). הפעל Row Level Security, והוסף כללים שכל משתמש רואה, מוסיף, משנה ומוחק רק את המשימות שלו. תן את הפקודה בבלוק אחד, והסבר במשפט מה כל חלק עושה.</div>
     <div class="lbl">2 · ב-Supabase: SQL Editor ← New query ← מדביקים ← Run</div>
     <div class="done-when" style="margin-top:14px;font-size:24px;padding:14px 24px">✅ סיימתם כש: הטבלה tasks מופיעה ב-Table Editor, בלי אזהרה לידה.</div>
   </div>
